@@ -3,8 +3,6 @@
 #EXTINF:-1 tvg-id="Telefuturo.py@SD" tvg-name="PY | TELEFUTURO " tvg-logo="https://i.imgur.com/6lVrFvb.png" http-referrer="https://www.telefuturo.com.py" group-title="PARAGUAY",Telefuturo (1080p)
 #EXTVLCOPT:http-referrer=https://www.telefuturo.com.py
 http://158.172.217.18:8000/play/a0ns/index.m3u8
-#EXTINF:-1 tvg-id="beINSPORTSXTRA.us@SD" tvg-name="beIN SPORTS XTRA 1" tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="USA",beIN SPORTS XTRA (1080p)
-https://bein-xtra-bein.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="13T.cl@SD" tvg-name="CL | 13 TELESERIES" tvg-logo="https://i.imgur.com/csBNi2L.png" group-title="CHILE",13 Teleseries (720p)
 https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8
 #EXTINF:-1 tvg-id="AMCenEspanol.us@SD"tvg-name="CINE | AMC " tvg-logo="http://redworld.pro:8880/images/14559c93390a442b7e09e33ad58a18a9.jpg" group-title="USA",AMC en Espanol (1080p) 
@@ -27,6 +25,8 @@ http://45.167.1.138:8000/play/a04s
 http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8
 #EXTINF:-1 tvg-id="Bandamax.mx@SD" tvg-name="MX | Bandamax " tvg-logo="http://www.tmsimg.com/assets/s18101_h3_aa.png" group-title="MEXICO",Bandamax (1080p)
 https://streaming.onnethn.com/Bandamax/index.m3u8
+#EXTINF:-1 tvg-id="beINSPORTSXTRA.us@SD" tvg-name="beIN SPORTS XTRA 1" tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="USA",beIN SPORTS XTRA (1080p)
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal11.hn@SD" tvg-name="HN | CANAL 11" tvg-logo="https://www.lyngsat.com/logo/tv/cc/canal_11_hn.png" group-title="HONDURAS",Canal 11 (1080p) [Not 24/7]
 https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/canal11hn/canal11hn.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="canal13.cl" tvg-name="CL | CANAL 13" tvg-logo="http://redworld.pro:8880/images/a67edae422309f893a73707b38e9ca09.png" group-title="CHILE",Canal 13
@@ -432,14 +432,6 @@ http://91.235.165.117:8001/play/a087/index.m3u8
 #EXTINF:-1 tvg-id="VosTV.bo@SD",Vos TV (1080p)
 https://edge.enhdtv.com/vostv/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S02 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xvvFhZsUqgxf2FqzJLyCNqnewaC.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S02 E07
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298333.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S02 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2YfhnDVZDjd4UGGjRupDVBsYxmJ.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S02 E08
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298334.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S02 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tBmYAbymsicnZM5r1LLZvm2uomY.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S02 E09
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298335.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S02 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lC6CqL386ntGwi6jkJCTHPtnrYS.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S02 E10
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298336.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S02 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iJh2GC7fyIQv8V3MYVoVLcUjeIT.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S02 E11
 http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298337.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S03 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8ZvIFsT3GFHjaiZ7JLaDD7co5F3.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S03 E01
@@ -526,20 +518,6 @@ http://nn.nnyx4k.com:8444/richard.castro.alvear/oe1HYAD8F5/157590
 http://nn.nnyx4k.com:8444/richard.castro.alvear/oe1HYAD8F5/157578
 #EXTINF:-1 tvg-id="" tvg-name="ARG - TNT Sports (TV)(720)" tvg-logo="https://i.postimg.cc/7Yn2ddSJ/Proyecto-X-Argentina-(25).png" group-title="ARGENTINA",ARG - TNT Sports (TV)(720)
 http://nn.nnyx4k.com:8444/richard.castro.alvear/oe1HYAD8F5/157584
-#EXTINF:-1 tvg-name="Ant-Man and the Wasp: Quantumania (2023)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lKHy0ntGPdQeFwvNq8gK1D0anEr.jpg" group-title="VOD-UNIVERSO MARVEL",Ant-Man and the Wasp: Quantumania (2023)
-http://nn.nnyx4k.com:8444/movie/richard.castro.alvear/oe1HYAD8F5/3808.mkv
-#EXTINF:-1 tvg-name="Watchmen: Capítulo 2 (2024)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mIYN3HP6U2X7ZkDXT8xM47tXvOx.jpg" group-title="VOD-UNIVERSO DC",Watchmen: Capítulo 2 (2024)
-http://nn.nnyx4k.com:8444/movie/richard.castro.alvear/oe1HYAD8F5/123491.mkv
-#EXTINF:-1 tvg-name="Guasón 2: Folie à Deux (2024)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/i90gQD1ogdrX2EE2bYCtYSuqjRV.jpg" group-title="VOD-UNIVERSO DC",Guasón 2: Folie à Deux (2024)
-http://nn.nnyx4k.com:8444/movie/richard.castro.alvear/oe1HYAD8F5/123492.mkv
-#EXTINF:-1 tvg-name="Deadpool & Wolverine (2024)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6aY3OzCIdxoBMYdiH5s17rWFFFA.jpg" group-title="VOD-UNIVERSO MARVEL",Deadpool & Wolverine (2024)
-http://nn.nnyx4k.com:8444/movie/richard.castro.alvear/oe1HYAD8F5/123493.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Moon Knight S01E04" tvg-logo="https://image.tmdb.org/t/p/w1280/ujPdwFsye9ojzFjPTcJ2yk227K7.jpg" group-title="DISNEY+ (LAT)",Moon Knight S01E04
-http://playstreaming.net/series/loreto36652855/gozocehaxoto/1037990.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Moon Knight S01E05" tvg-logo="https://image.tmdb.org/t/p/w1280/3sFSWqyn3CM7sDJTaLizzrWEhVE.jpg" group-title="DISNEY+ (LAT)",Moon Knight S01E05
-http://playstreaming.net/series/loreto36652855/gozocehaxoto/1037988.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Moon Knight S01E06" tvg-logo="https://image.tmdb.org/t/p/w1280/p1ZZRvqhhdQeHowarTcDC4r2Moy.jpg" group-title="DISNEY+ (LAT)",Moon Knight S01E06
-http://playstreaming.net/series/loreto36652855/gozocehaxoto/1037985.mkv
 #EXTINF:-1 tvg-id="Canal.America.TV.(Argentina).sv" tvg-name="ARG - America TV (TV)" tvg-logo="https://i.postimg.cc/d01r86km/Proyecto-X-Argentina-(1).png" group-title="ARGENTINA",ARG - America TV (TV)(720)
 http://nn.nnyx4k.com:8444/richard.castro.alvear/oe1HYAD8F5/157622
 #EXTINF:-1 tvg-id="" tvg-name="CAN-Sportsnet 360 (M)(720)" tvg-logo="" group-title="CANADA PREMIUM",CAN-Sportsnet 360 (M)(720)
@@ -548,66 +526,6 @@ http://nn.nnyx4k.com:8444/richard.castro.alvear/oe1HYAD8F5/45805
 http://nn.nnyx4k.com:8444/richard.castro.alvear/oe1HYAD8F5/45802
 #EXTINF:-1 tvg-id="Canal.Chilevisión.(CHV).sv" tvg-name="CHI-Chilevision (e)(1080)" tvg-logo="https://1.bp.blogspot.com/-aKKnE5zelf0/XajpwuQbiiI/AAAAAAAAATA/5f4gU1aoAV8DeFtUKrBem58nsrj8P8HHQCLcBGAsYHQ/s200/5.png" group-title="CHILE",CHI-Chilevision (e)(1080)
 http://nn.nnyx4k.com:8444/richard.castro.alvear/oe1HYAD8F5/9899
-#EXTINF:-1 tvg-name="Avatar: Fuego y ceniza (2025)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vHtH4xdcTbaCVftGwaeGFHfOB3p.jpg" group-title="VOD-CIENCIA FICCION",Avatar: Fuego y ceniza (2025)
-http://nn.nnyx4k.com:8444/movie/richard.castro.alvear/oe1HYAD8F5/192151.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvels M.O.D.O.K S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6fnMW8CmXaf1OpXqNvGRBUGAeh5.jpg" group-title="COMEDIA",Marvels M.O.D.O.K S01 E03
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/229335.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvels M.O.D.O.K S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6fnMW8CmXaf1OpXqNvGRBUGAeh5.jpg" group-title="COMEDIA",Marvels M.O.D.O.K S01 E04
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/229336.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvels M.O.D.O.K S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6fnMW8CmXaf1OpXqNvGRBUGAeh5.jpg" group-title="COMEDIA",Marvels M.O.D.O.K S01 E05
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/229337.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvels M.O.D.O.K S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6fnMW8CmXaf1OpXqNvGRBUGAeh5.jpg" group-title="COMEDIA",Marvels M.O.D.O.K S01 E06
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/229338.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvels M.O.D.O.K S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6fnMW8CmXaf1OpXqNvGRBUGAeh5.jpg" group-title="COMEDIA",Marvels M.O.D.O.K S01 E07
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/229339.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvels M.O.D.O.K S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6fnMW8CmXaf1OpXqNvGRBUGAeh5.jpg" group-title="COMEDIA",Marvels M.O.D.O.K S01 E08
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/229340.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvels M.O.D.O.K S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6fnMW8CmXaf1OpXqNvGRBUGAeh5.jpg" group-title="COMEDIA",Marvels M.O.D.O.K S01 E09
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/229341.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvels M.O.D.O.K S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6fnMW8CmXaf1OpXqNvGRBUGAeh5.jpg" group-title="COMEDIA",Marvels M.O.D.O.K S01 E10
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/229342.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pacificador S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hE3LRZAY84fG19a18pzpkZERjTE.jpg" group-title="ZONA HBO MAX",El Pacificador S01 E01
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/229349.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pacificador S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hE3LRZAY84fG19a18pzpkZERjTE.jpg" group-title="ZONA HBO MAX",El Pacificador S01 E02
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/229350.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pacificador S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hE3LRZAY84fG19a18pzpkZERjTE.jpg" group-title="ZONA HBO MAX",El Pacificador S01 E03
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/229351.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pacificador S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hE3LRZAY84fG19a18pzpkZERjTE.jpg" group-title="ZONA HBO MAX",El Pacificador S01 E04
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/232011.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pacificador S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hE3LRZAY84fG19a18pzpkZERjTE.jpg" group-title="ZONA HBO MAX",El Pacificador S01 E05
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/236578.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pacificador S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hE3LRZAY84fG19a18pzpkZERjTE.jpg" group-title="ZONA HBO MAX",El Pacificador S01 E06
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/236574.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pacificador S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hE3LRZAY84fG19a18pzpkZERjTE.jpg" group-title="ZONA HBO MAX",El Pacificador S01 E07
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/241332.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pacificador S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hE3LRZAY84fG19a18pzpkZERjTE.jpg" group-title="ZONA HBO MAX",El Pacificador S01 E08
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/242058.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Made in Abyss S2 E1" tvg-logo="https://image.tmdb.org/t/p/w300/Tgu6E3aMf7sFHFbEIMEjetnpMi.jpg" group-title="SERIES ANIMADAS ⏯️✅",Made in Abyss S2 E1
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/13eb7070-c7b0-4f7f-a785-8c787e81b649.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Made in Abyss S2 E2" tvg-logo="https://image.tmdb.org/t/p/w300/9zzwfmalz3NTOg8VinPEfw9yP4L.jpg" group-title="SERIES ANIMADAS ⏯️✅",Made in Abyss S2 E2
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/2dbcac32-39ab-41fc-a849-e6349616e01c.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Made in Abyss S2 E3" tvg-logo="https://image.tmdb.org/t/p/w300/oSitz0urc3lLA0jjcydAb0aghZ.jpg" group-title="SERIES ANIMADAS ⏯️✅",Made in Abyss S2 E3
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/40b70319-2650-4c58-8fee-eafd4944372d.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Made in Abyss S2 E4" tvg-logo="https://image.tmdb.org/t/p/w300/gTk4LjFDUs6364lm0rGx3Vd3W90.jpg" group-title="SERIES ANIMADAS ⏯️✅",Made in Abyss S2 E4
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/2c90b589-9a45-4bbf-805f-35b0314c488c.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Made in Abyss S2 E5" tvg-logo="https://image.tmdb.org/t/p/w300/yZ6EKwRYyQwokaSGCWp2cifo3PY.jpg" group-title="SERIES ANIMADAS ⏯️✅",Made in Abyss S2 E5
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/1b6e3f1b-7774-4f9c-935c-ae09b6cc2fe6.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Made in Abyss S2 E6" tvg-logo="https://image.tmdb.org/t/p/w300/yhreYys8FDIXv4wM0qeNGYprUZX.jpg" group-title="SERIES ANIMADAS ⏯️✅",Made in Abyss S2 E6
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/3667de90-bd05-4d49-bbf1-bbbb0b28ac18.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Made in Abyss S2 E7" tvg-logo="https://image.tmdb.org/t/p/w300/dMlE6n9tAJXovBUodKEg3nLNDxL.jpg" group-title="SERIES ANIMADAS ⏯️✅",Made in Abyss S2 E7
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/298dd070-bb3b-4370-99b6-d511e220a9e4.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Made in Abyss S2 E8" tvg-logo="https://image.tmdb.org/t/p/w300/kEKArZGftRn9wjLWxZ8yR2WGLwN.jpg" group-title="SERIES ANIMADAS ⏯️✅",Made in Abyss S2 E8
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/593c8edd-548d-43f6-aba6-e81a92d364c1.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Made in Abyss S2 E9" tvg-logo="https://image.tmdb.org/t/p/w300/4LEQtMDgBeFzER4h4VKSDUac9Ic.jpg" group-title="SERIES ANIMADAS ⏯️✅",Made in Abyss S2 E9
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/921af80d-3822-4497-9bf2-47ccb78d99d6.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Made in Abyss S2 E10" tvg-logo="https://image.tmdb.org/t/p/w300/8GabUXcyQmYhfDLJn5vfxlAmNAg.jpg" group-title="SERIES ANIMADAS ⏯️✅",Made in Abyss S2 E10
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/5947e8ce-242b-4fd4-a34d-f1d2177c8a11.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Made in Abyss S2 E11" tvg-logo="https://image.tmdb.org/t/p/w300/1e8qjBDeCbLtiOND3B1TokbkiNc.jpg" group-title="SERIES ANIMADAS ⏯️✅",Made in Abyss S2 E11
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/e9bc6700-2d13-4553-94c8-af2389d6b735.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Made in Abyss S2 E12" tvg-logo="https://image.tmdb.org/t/p/w300/vgMIXKH6cTCsmt6sqOHXrv4UYLQ.jpg" group-title="SERIES ANIMADAS ⏯️✅",Made in Abyss S2 E12
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/001b948a-b1e2-4cea-b1c0-ffa6cbbc9292.mp4
-#EXTINF:-1 tvg-id="Canal.Chilevisión.(CHV).sv" tvg-name="CHI-Chilevisión (720)(M)" tvg-logo="https://1.bp.blogspot.com/-aKKnE5zelf0/XajpwuQbiiI/AAAAAAAAATA/5f4gU1aoAV8DeFtUKrBem58nsrj8P8HHQCLcBGAsYHQ/s200/5.png" group-title="CHILE",CHI-Chilevisión (720)(M)
-http://nn.nnyx4k.com:8444/richard.castro.alvear/oe1HYAD8F5/9901
 #EXTINF:-1 tvg-id="Canal.A&E.(México).sv" tvg-name="CINE - A&E (L)(1080)" tvg-logo="https://1.bp.blogspot.com/-943HqfCPxQg/XaokWqg1OdI/AAAAAAAAAVc/1AoqfgHWi54FdXNpoEWGn20gvUy83YB6QCLcBGAsYHQ/s200/1.png" group-title="CANALES-CINE Y SERIES",CINE - A&E (L)(1080)
 http://nn.nnyx4k.com:8444/richard.castro.alvear/oe1HYAD8F5/9614
 #EXTINF:-1 tvg-id="Atreseries.es" tvg-name="CINE - A3 Series (M)(1080)" tvg-logo="https://1.bp.blogspot.com/-nYXXZBWn3K8/Xbf03udfliI/AAAAAAAAAuQ/TbR_EaUFPp4owroSxx09nXC7CHvvW1q0ACLcBGAsYHQ/s200/58.png" group-title="CANALES-CINE Y SERIES",CINE - A3 Series (M)(1080)
@@ -694,12 +612,8 @@ http://nn.nnyx4k.com:8444/richard.castro.alvear/oe1HYAD8F5/87586
 http://nn.nnyx4k.com:8444/richard.castro.alvear/oe1HYAD8F5/87587
 #EXTINF:-1 tvg-id="" tvg-name="MEX-Azteca 7 (M)(720)" tvg-logo="https://1.bp.blogspot.com/-ie8UXB6UqPM/Xm55jaDr75I/AAAAAAAABjI/653qMC9f1pEKsLM1D_PgRVXhJwRFOlpBACLcBGAsYHQ/s200/31.png" group-title="MEXICO",MEX-Azteca 7 (M)(720)
 http://nn.nnyx4k.com:8444/richard.castro.alvear/oe1HYAD8F5/87569
-#EXTINF:-1 tvg-id="" tvg-name="MEX-Azteca Deportes (L)(720)" tvg-logo="https://i.postimg.cc/sx2Qs4zp/Azteca-Deportes.png" group-title="MEXICO",MEX-Azteca Deportes (L)(720)
-http://nn.nnyx4k.com:8444/richard.castro.alvear/oe1HYAD8F5/87574
 #EXTINF:-1 tvg-id="" tvg-name="MEX-Azteca UNO (L)(720)" tvg-logo="https://1.bp.blogspot.com/-rCbIcWgf8KM/Xm54--dqL2I/AAAAAAAABjA/WfovYd6uNOMJFVGwof8uwuxEN4lHorZ_gCLcBGAsYHQ/s200/30.png" group-title="MEXICO",MEX-Azteca UNO (L)(720)
 http://nn.nnyx4k.com:8444/richard.castro.alvear/oe1HYAD8F5/87576
-#EXTINF:-1 tvg-id="" tvg-name="MEX-BitMe (M)(720)" tvg-logo="https://i.postimg.cc/bNyrXTgr/bitme.png" group-title="MEXICO",MEX-BitMe (M)(720)
-http://nn.nnyx4k.com:8444/richard.castro.alvear/oe1HYAD8F5/87592
 #EXTINF:-1 tvg-id="" tvg-name="ESP - LA 1 (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - LA 1 (M)(720)
 http://nn.nnyx4k.com:8444/richard.castro.alvear/oe1HYAD8F5/162008
 #EXTINF:-1 tvg-id="" tvg-name="ESP - La 2 (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - La 2 (M)(720)
@@ -708,10 +622,204 @@ http://nn.nnyx4k.com:8444/richard.castro.alvear/oe1HYAD8F5/161896
 http://nn.nnyx4k.com:8444/richard.castro.alvear/oe1HYAD8F5/230988
 #EXTINF:-1 tvg-id="" tvg-name="24/7 Comedia - El Chavo del 8 (e)(720)" tvg-logo="https://i.postimg.cc/W4RmmwGr/05-El-Chavo-del-8.png" group-title="24/7 SERIES COMEDIAS",24/7 Comedia - El Chavo del 8 (e)(720)
 http://nn.nnyx4k.com:8444/richard.castro.alvear/oe1HYAD8F5/232244
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Comedia - Big Bang Theory 1 al 6 (e)(720)" tvg-logo="https://i.postimg.cc/SKW6gYV0/19-Big-Bang-Theory-Temporadas-1-6.png" group-title="24/7 SERIES COMEDIAS",24/7 Comedia - Big Bang Theory 1 al 6 (e)(720)
-http://nn.nnyx4k.com:8444/richard.castro.alvear/oe1HYAD8F5/233513
-#EXTINF:-1 tvg-name="Michael (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mB3zisIw3bsQcoDSnvMPAQhjrTM.jpg" group-title="VOD-ESTRENOS 2026",Michael (2026)
-http://nn.nnyx4k.com:8444/movie/richard.castro.alvear/oe1HYAD8F5/196724.mkv
+#EXTINF:-1 tvg-id="" tvg-name="HON-TVC Deportes (L)(720)" tvg-logo="" group-title="HONDURAS",HON-TVC Deportes (L)(720)
+http://nn.nnyx4k.com:8444/richard.castro.alvear/oe1HYAD8F5/10259
+#EXTINF:-1 tvg-id="" tvg-name="MEX-Canal 5 (TV)(720)" tvg-logo="https://1.bp.blogspot.com/-MmJ4TgLhKa0/Xm5o4_B3H8I/AAAAAAAABeQ/b7jztTDAi5g7UDvJLofwH1KNMZmv0OvGwCLcBGAsYHQ/s200/12.png" group-title="MEXICO",MEX-Canal 5 (TV)(720)
+http://nn.nnyx4k.com:8444/richard.castro.alvear/oe1HYAD8F5/87598
+#EXTINF:-1 tvg-id="" tvg-name="MEX-Imagen TV (M)(SD)" tvg-logo="https://1.bp.blogspot.com/-6DGj3EE5_5E/Xm60PTxOCXI/AAAAAAAABmg/m1B-y-CiE-U0Fxwxnvt5OV7nklSDRbsEgCLcBGAsYHQ/s200/43.png" group-title="MEXICO",MEX-Imagen TV (M)(SD)
+http://nn.nnyx4k.com:8444/richard.castro.alvear/oe1HYAD8F5/87615
+#EXTINF:-1 tvg-id="" tvg-name="INF-Nick (M)(720)" tvg-logo="https://1.bp.blogspot.com/-ienC4RYwebg/XbCJ6586sGI/AAAAAAAAAm4/Tnw_2TQefvEA0V1OwlajeJl3hfSo27oEQCLcBGAsYHQ/s200/12.png" group-title="CANALES-INFANTILES",INF-Nick (M)(720)
+http://nn.nnyx4k.com:8444/richard.castro.alvear/oe1HYAD8F5/9871
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S01 E09" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S01 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101459.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S01 E10" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S01 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101460.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S01 E11" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S01 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101461.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S01 E12" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S01 E12
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101462.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S02 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S02 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101463.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S02 E02" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S02 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101464.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S02 E03" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S02 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101465.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S02 E04" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S02 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101466.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S02 E05" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S02 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101467.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S02 E06" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S02 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101468.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S02 E07" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S02 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101469.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S02 E08" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S02 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101470.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S02 E09" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S02 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101471.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S02 E10" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S02 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101472.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S02 E11" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S02 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101473.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S02 E12" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S02 E12
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101474.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S03 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S03 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101475.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S03 E02" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S03 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101476.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S03 E03" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S03 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101477.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S03 E04" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S03 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101478.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S03 E05" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S03 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101479.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S03 E06" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S03 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101480.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S03 E07" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S03 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101481.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S03 E08" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S03 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101482.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S03 E09" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S03 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101483.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S03 E10" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S03 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101484.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S03 E11" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S03 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101485.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S03 E12" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S03 E12
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101486.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S04 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S04 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101487.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S04 E02" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S04 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101488.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S04 E03" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S04 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101489.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S04 E04" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S04 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101490.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S04 E05" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S04 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101491.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S04 E06" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S04 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101492.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S04 E07" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S04 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101493.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S04 E08" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S04 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101494.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S04 E09" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S04 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101495.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S04 E10" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S04 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101496.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S04 E11" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S04 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101497.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S04 E12" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S04 E12
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101498.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S05 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S05 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101499.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S05 E02" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S05 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101500.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S05 E03" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S05 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101501.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S05 E04" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S05 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101502.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S05 E05" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S05 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101503.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S05 E06" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S05 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101504.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S05 E07" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S05 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101505.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S05 E08" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S05 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101506.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S05 E09" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S05 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101507.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S05 E10" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S05 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101508.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S05 E11" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S05 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101509.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S05 E12" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S05 E12
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/101510.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292402.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E02" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292403.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E03" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292404.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E04" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292405.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E05" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292406.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E06" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292407.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E07" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292408.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E08" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292409.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E09" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292410.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E10" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292411.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E11" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292412.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E12" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E12
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292413.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E13" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E13
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292414.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E14" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E14
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292415.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E15" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E15
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292416.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E16" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E16
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292417.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="INVENCIBLE (2021) S04 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zCgPbsPJ7d1qlXVn1cKvTlcob1H.jpg" group-title="ZONA AMAZON PRIME",INVENCIBLE (2021) S04 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/641034.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="INVENCIBLE (2021) S04 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zCgPbsPJ7d1qlXVn1cKvTlcob1H.jpg" group-title="ZONA AMAZON PRIME",INVENCIBLE (2021) S04 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/641035.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="INVENCIBLE (2021) S04 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zCgPbsPJ7d1qlXVn1cKvTlcob1H.jpg" group-title="ZONA AMAZON PRIME",INVENCIBLE (2021) S04 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/642437.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="INVENCIBLE (2021) S04 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zCgPbsPJ7d1qlXVn1cKvTlcob1H.jpg" group-title="ZONA AMAZON PRIME",INVENCIBLE (2021) S04 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/643734.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="INVENCIBLE (2021) S04 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zCgPbsPJ7d1qlXVn1cKvTlcob1H.jpg" group-title="ZONA AMAZON PRIME",INVENCIBLE (2021) S04 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/644866.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="INVENCIBLE (2021) S04 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zCgPbsPJ7d1qlXVn1cKvTlcob1H.jpg" group-title="ZONA AMAZON PRIME",INVENCIBLE (2021) S04 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/646796.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="INVENCIBLE (2021) S04 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zCgPbsPJ7d1qlXVn1cKvTlcob1H.jpg" group-title="ZONA AMAZON PRIME",INVENCIBLE (2021) S04 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/648067.mp4
+#EXTINF:-1 tvg-name="Ant-Man and the Wasp: Quantumania (2023)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lKHy0ntGPdQeFwvNq8gK1D0anEr.jpg" group-title="VOD-UNIVERSO MARVEL",Ant-Man and the Wasp: Quantumania (2023)
+http://nn.nnyx4k.com:8444/movie/richard.castro.alvear/oe1HYAD8F5/3808.mkv
+#EXTINF:-1 tvg-name="Watchmen: Capítulo 2 (2024)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mIYN3HP6U2X7ZkDXT8xM47tXvOx.jpg" group-title="VOD-UNIVERSO DC",Watchmen: Capítulo 2 (2024)
+http://nn.nnyx4k.com:8444/movie/richard.castro.alvear/oe1HYAD8F5/123491.mkv
+#EXTINF:-1 tvg-name="Guasón 2: Folie à Deux (2024)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/i90gQD1ogdrX2EE2bYCtYSuqjRV.jpg" group-title="VOD-UNIVERSO DC",Guasón 2: Folie à Deux (2024)
+http://nn.nnyx4k.com:8444/movie/richard.castro.alvear/oe1HYAD8F5/123492.mkv
+#EXTINF:-1 tvg-name="Deadpool & Wolverine (2024)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6aY3OzCIdxoBMYdiH5s17rWFFFA.jpg" group-title="VOD-UNIVERSO MARVEL",Deadpool & Wolverine (2024)
+http://nn.nnyx4k.com:8444/movie/richard.castro.alvear/oe1HYAD8F5/123493.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvels M.O.D.O.K S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6fnMW8CmXaf1OpXqNvGRBUGAeh5.jpg" group-title="COMEDIA",Marvels M.O.D.O.K S01 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/229335.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvels M.O.D.O.K S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6fnMW8CmXaf1OpXqNvGRBUGAeh5.jpg" group-title="COMEDIA",Marvels M.O.D.O.K S01 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/229336.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvels M.O.D.O.K S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6fnMW8CmXaf1OpXqNvGRBUGAeh5.jpg" group-title="COMEDIA",Marvels M.O.D.O.K S01 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/229337.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvels M.O.D.O.K S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6fnMW8CmXaf1OpXqNvGRBUGAeh5.jpg" group-title="COMEDIA",Marvels M.O.D.O.K S01 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/229338.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvels M.O.D.O.K S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6fnMW8CmXaf1OpXqNvGRBUGAeh5.jpg" group-title="COMEDIA",Marvels M.O.D.O.K S01 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/229339.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvels M.O.D.O.K S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6fnMW8CmXaf1OpXqNvGRBUGAeh5.jpg" group-title="COMEDIA",Marvels M.O.D.O.K S01 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/229340.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvels M.O.D.O.K S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6fnMW8CmXaf1OpXqNvGRBUGAeh5.jpg" group-title="COMEDIA",Marvels M.O.D.O.K S01 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/229341.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvels M.O.D.O.K S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6fnMW8CmXaf1OpXqNvGRBUGAeh5.jpg" group-title="COMEDIA",Marvels M.O.D.O.K S01 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/229342.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pacificador S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hE3LRZAY84fG19a18pzpkZERjTE.jpg" group-title="ZONA HBO MAX",El Pacificador S01 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/229349.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pacificador S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hE3LRZAY84fG19a18pzpkZERjTE.jpg" group-title="ZONA HBO MAX",El Pacificador S01 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/229350.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pacificador S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hE3LRZAY84fG19a18pzpkZERjTE.jpg" group-title="ZONA HBO MAX",El Pacificador S01 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/229351.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pacificador S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hE3LRZAY84fG19a18pzpkZERjTE.jpg" group-title="ZONA HBO MAX",El Pacificador S01 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/232011.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pacificador S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hE3LRZAY84fG19a18pzpkZERjTE.jpg" group-title="ZONA HBO MAX",El Pacificador S01 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/236578.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pacificador S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hE3LRZAY84fG19a18pzpkZERjTE.jpg" group-title="ZONA HBO MAX",El Pacificador S01 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/236574.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pacificador S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hE3LRZAY84fG19a18pzpkZERjTE.jpg" group-title="ZONA HBO MAX",El Pacificador S01 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/241332.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pacificador S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hE3LRZAY84fG19a18pzpkZERjTE.jpg" group-title="ZONA HBO MAX",El Pacificador S01 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/242058.mkv
 #EXTINF:-1 tvg-name="La maldición del hombre lobo (2022)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jCZ92sCQkHv8jHLI9Cz6ETuj0cS.jpg" group-title="VOD-TERROR",La maldición del hombre lobo (2022)
 http://nn.nnyx4k.com:8444/movie/richard.castro.alvear/oe1HYAD8F5/12496.mkv
 #EXTINF:-1 tvg-name="Bajo el planeta de los simios (1970)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AlzjGaUieruNA2gTBNkMtwIZioy.jpg" group-title="VOD-CIENCIA FICCION",Bajo el planeta de los simios (1970)
@@ -734,6 +842,152 @@ http://nn.nnyx4k.com:8444/movie/richard.castro.alvear/oe1HYAD8F5/12273.mkv
 http://nn.nnyx4k.com:8444/movie/richard.castro.alvear/oe1HYAD8F5/12276.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Lightyear.mkv" tvg-logo="https://image.tmdb.org/t/p/w400/bPIm1SXYp5RQ3c4wP91JQRewIb8.jpg" group-title="▶️ INFANTILES ▶️",Lightyear.mkv
 http://vodmix.top/movie/ecjpoveda0029/IKVNpAC3TI3/ca5f91ac-37fb-4b8e-9c27-3de25ccdfd0b.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Made in Abyss S2 E1" tvg-logo="https://image.tmdb.org/t/p/w300/Tgu6E3aMf7sFHFbEIMEjetnpMi.jpg" group-title="SERIES ANIMADAS ⏯️✅",Made in Abyss S2 E1
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/13eb7070-c7b0-4f7f-a785-8c787e81b649.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Made in Abyss S2 E2" tvg-logo="https://image.tmdb.org/t/p/w300/9zzwfmalz3NTOg8VinPEfw9yP4L.jpg" group-title="SERIES ANIMADAS ⏯️✅",Made in Abyss S2 E2
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/2dbcac32-39ab-41fc-a849-e6349616e01c.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Made in Abyss S2 E3" tvg-logo="https://image.tmdb.org/t/p/w300/oSitz0urc3lLA0jjcydAb0aghZ.jpg" group-title="SERIES ANIMADAS ⏯️✅",Made in Abyss S2 E3
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/40b70319-2650-4c58-8fee-eafd4944372d.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Made in Abyss S2 E4" tvg-logo="https://image.tmdb.org/t/p/w300/gTk4LjFDUs6364lm0rGx3Vd3W90.jpg" group-title="SERIES ANIMADAS ⏯️✅",Made in Abyss S2 E4
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/2c90b589-9a45-4bbf-805f-35b0314c488c.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Made in Abyss S2 E5" tvg-logo="https://image.tmdb.org/t/p/w300/yZ6EKwRYyQwokaSGCWp2cifo3PY.jpg" group-title="SERIES ANIMADAS ⏯️✅",Made in Abyss S2 E5
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/1b6e3f1b-7774-4f9c-935c-ae09b6cc2fe6.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Made in Abyss S2 E6" tvg-logo="https://image.tmdb.org/t/p/w300/yhreYys8FDIXv4wM0qeNGYprUZX.jpg" group-title="SERIES ANIMADAS ⏯️✅",Made in Abyss S2 E6
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/3667de90-bd05-4d49-bbf1-bbbb0b28ac18.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Made in Abyss S2 E7" tvg-logo="https://image.tmdb.org/t/p/w300/dMlE6n9tAJXovBUodKEg3nLNDxL.jpg" group-title="SERIES ANIMADAS ⏯️✅",Made in Abyss S2 E7
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/298dd070-bb3b-4370-99b6-d511e220a9e4.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Made in Abyss S2 E8" tvg-logo="https://image.tmdb.org/t/p/w300/kEKArZGftRn9wjLWxZ8yR2WGLwN.jpg" group-title="SERIES ANIMADAS ⏯️✅",Made in Abyss S2 E8
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/593c8edd-548d-43f6-aba6-e81a92d364c1.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Made in Abyss S2 E9" tvg-logo="https://image.tmdb.org/t/p/w300/4LEQtMDgBeFzER4h4VKSDUac9Ic.jpg" group-title="SERIES ANIMADAS ⏯️✅",Made in Abyss S2 E9
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/921af80d-3822-4497-9bf2-47ccb78d99d6.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Made in Abyss S2 E10" tvg-logo="https://image.tmdb.org/t/p/w300/8GabUXcyQmYhfDLJn5vfxlAmNAg.jpg" group-title="SERIES ANIMADAS ⏯️✅",Made in Abyss S2 E10
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/5947e8ce-242b-4fd4-a34d-f1d2177c8a11.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Made in Abyss S2 E11" tvg-logo="https://image.tmdb.org/t/p/w300/1e8qjBDeCbLtiOND3B1TokbkiNc.jpg" group-title="SERIES ANIMADAS ⏯️✅",Made in Abyss S2 E11
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/e9bc6700-2d13-4553-94c8-af2389d6b735.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Made in Abyss S2 E12" tvg-logo="https://image.tmdb.org/t/p/w300/vgMIXKH6cTCsmt6sqOHXrv4UYLQ.jpg" group-title="SERIES ANIMADAS ⏯️✅",Made in Abyss S2 E12
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/001b948a-b1e2-4cea-b1c0-ffa6cbbc9292.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Cyberpunk: Edgerunners S2 E1" tvg-logo="" group-title="NETFLIX ▶️",Cyberpunk: Edgerunners S2 E1
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/e1a2e82e-48fc-4d5d-ab60-60993a21a42b.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Cyberpunk: Edgerunners S2 E2" tvg-logo="" group-title="NETFLIX ▶️",Cyberpunk: Edgerunners S2 E2
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/0be06cf1-3af7-45a5-a999-b078f6089bc6.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Cyberpunk: Edgerunners S2 E3" tvg-logo="" group-title="NETFLIX ▶️",Cyberpunk: Edgerunners S2 E3
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/ad0995e7-f4a8-4e30-ade4-7431f2ef4f4d.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Cyberpunk: Edgerunners S2 E4" tvg-logo="" group-title="NETFLIX ▶️",Cyberpunk: Edgerunners S2 E4
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/f80fde41-4625-4575-a922-e5e05dddb079.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Cyberpunk: Edgerunners S2 E5" tvg-logo="" group-title="NETFLIX ▶️",Cyberpunk: Edgerunners S2 E5
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/40509c67-b878-42b2-9bd3-adecf3be3709.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Cyberpunk: Edgerunners S2 E6" tvg-logo="" group-title="NETFLIX ▶️",Cyberpunk: Edgerunners S2 E6
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/dbad8794-a20b-4a19-8a3e-93c75ad7d61b.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Cyberpunk: Edgerunners S2 E7" tvg-logo="" group-title="NETFLIX ▶️",Cyberpunk: Edgerunners S2 E7
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/c53f4c60-7534-4c32-9607-2dd80e59efae.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Cyberpunk: Edgerunners S2 E8" tvg-logo="" group-title="NETFLIX ▶️",Cyberpunk: Edgerunners S2 E8
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/f714c9d3-c12a-42fc-91a7-b0dcd8a0defc.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Cyberpunk: Edgerunners S2 E9" tvg-logo="" group-title="NETFLIX ▶️",Cyberpunk: Edgerunners S2 E9
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/b6d46f75-0523-4320-affe-c9c8d5530e6b.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Cyberpunk: Edgerunners S2 E10" tvg-logo="" group-title="NETFLIX ▶️",Cyberpunk: Edgerunners S2 E10
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/10daec3e-708e-4ecb-b2df-6a2a41ab2d32.mp4
+#EXTINF:-1 tvg-name="Viernes 13 (2009)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wYQA4UwVLaI4Sf0d5IXEhGO2Ueh.jpg" group-title="VOD-TERROR",Viernes 13 (2009)
+http://nn.nnyx4k.com:8444/movie/richard.castro.alvear/oe1HYAD8F5/12253.mkv
+#EXTINF:-1 tvg-name="Viernes 13 (1980)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wLdUNsyeSd9OvKmM0CeXF6n13IL.jpg" group-title="VOD-TERROR",Viernes 13 (1980)
+http://nn.nnyx4k.com:8444/movie/richard.castro.alvear/oe1HYAD8F5/12252.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="X-Men: Fénix oscura" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdByKDkfyVuVSrkllzxKYXiZmTd.jpg" group-title="PELÍCULAS MARVEL",X-Men: Fénix oscura
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/93602.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El hobbit: La batalla de los cinco ejércitos" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6OiNSLcRKJsBLXwb6DEi6IQ0JFk.jpg" group-title="AVENTURA DUAL AUDIO",El hobbit: La batalla de los cinco ejércitos
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/243640.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S2 E1" tvg-logo="https://image.tmdb.org/t/p/w300/ltgvZMI9y73GOlBqoOFiXlot87V.jpg" group-title="NETFLIX ▶️",Black Mirror S2 E1
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/efb8ba43-31e2-4803-aefc-341e2063b28e.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S2 E2" tvg-logo="https://image.tmdb.org/t/p/w300/lSua0MfjmtLb8LKICqIiaGkcieL.jpg" group-title="NETFLIX ▶️",Black Mirror S2 E2
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/849175de-f585-4820-ad8f-b968af9e0a25.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S2 E3" tvg-logo="https://image.tmdb.org/t/p/w300/hSEwesgbIQWoMucQdc55c4qaAQM.jpg" group-title="NETFLIX ▶️",Black Mirror S2 E3
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/f15eda93-50f9-4267-8b20-1b0bd56e818e.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S2 E4" tvg-logo="https://image.tmdb.org/t/p/w400/12NX2uJH7Op1zDnGQKZacnCykql.jpg" group-title="NETFLIX ▶️",Black Mirror S2 E4
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/c045508f-37f3-4705-a23c-e456a575c123.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S3 E1" tvg-logo="https://image.tmdb.org/t/p/w300/gztDBJ4y4HKKuzOzT4rvOzZMm22.jpg" group-title="NETFLIX ▶️",Black Mirror S3 E1
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/0f765ec7-d2c0-4faf-b7ba-87f362d1457a.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S3 E2" tvg-logo="https://image.tmdb.org/t/p/w400/v0zfbxuUnQ4YQ3hkRq7EvFsEKQN.jpg" group-title="NETFLIX ▶️",Black Mirror S3 E2
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/52876ea6-d344-4a91-aabf-3c026d38d376.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S3 E3" tvg-logo="https://image.tmdb.org/t/p/w400/MU0lsD08pcuwaYMGOQMFGFWJGg.jpg" group-title="NETFLIX ▶️",Black Mirror S3 E3
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/566a2d92-9d66-49f0-bc48-df57b9162a98.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S3 E4" tvg-logo="https://image.tmdb.org/t/p/w400/iaephQlFeFRJ9Bkxbi4YBB4kcWs.jpg" group-title="NETFLIX ▶️",Black Mirror S3 E4
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/63998328-7786-4aa4-98df-0dbd678f4709.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S3 E5" tvg-logo="https://image.tmdb.org/t/p/w400/A4g3nH0kYQpqHv1oHBXuTgRgT5u.jpg" group-title="NETFLIX ▶️",Black Mirror S3 E5
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/348aca3b-2299-4601-b4a0-85201fb1a9a4.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S3 E6" tvg-logo="https://image.tmdb.org/t/p/w400/sBrdKKIMwdiFj5Xx8NRzLxqfVkX.jpg" group-title="NETFLIX ▶️",Black Mirror S3 E6
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/2a3ee448-783b-43be-83ac-53ca48a54817.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S4 E1" tvg-logo="https://image.tmdb.org/t/p/w300/dmEDQliQbapSOcbdu0c2KtmIVna.jpg" group-title="NETFLIX ▶️",Black Mirror S4 E1
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/764f4154-6323-4400-b784-765fe323f381.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S4 E2" tvg-logo="https://image.tmdb.org/t/p/w300/v0zfbxuUnQ4YQ3hkRq7EvFsEKQN.jpg" group-title="NETFLIX ▶️",Black Mirror S4 E2
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/c79ab4e9-ddc2-41f0-a123-9dc586a09534.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S4 E3" tvg-logo="https://image.tmdb.org/t/p/w300/MU0lsD08pcuwaYMGOQMFGFWJGg.jpg" group-title="NETFLIX ▶️",Black Mirror S4 E3
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/b6a5ae0f-da15-4989-ba89-639379917c67.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S4 E4" tvg-logo="https://image.tmdb.org/t/p/w300/iaephQlFeFRJ9Bkxbi4YBB4kcWs.jpg" group-title="NETFLIX ▶️",Black Mirror S4 E4
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/40296b71-64db-4d91-b74d-12309d62c2d2.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S4 E5" tvg-logo="https://image.tmdb.org/t/p/w300/A4g3nH0kYQpqHv1oHBXuTgRgT5u.jpg" group-title="NETFLIX ▶️",Black Mirror S4 E5
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/a10ffb75-37ea-47ba-8857-e4803023ff28.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S4 E6" tvg-logo="https://image.tmdb.org/t/p/w300/sBrdKKIMwdiFj5Xx8NRzLxqfVkX.jpg" group-title="NETFLIX ▶️",Black Mirror S4 E6
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/ebc8f398-e4a6-4f7a-8b3b-c49c9c162f05.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S5 E1" tvg-logo="https://image.tmdb.org/t/p/w300/dagpqvCO48XDFCUe7I2SYCuXCA1.jpg" group-title="NETFLIX ▶️",Black Mirror S5 E1
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/48c05ca5-db8d-42e8-8745-6bbcc36402d0.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S5 E2" tvg-logo="https://image.tmdb.org/t/p/w300/3uXHGkHO5B9icYTxyVRDXoxDldR.jpg" group-title="NETFLIX ▶️",Black Mirror S5 E2
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/59c247f5-7ad3-42a1-b193-3a26af1d002c.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S5 E3" tvg-logo="https://image.tmdb.org/t/p/w300/mvNCd4qfwtdXeRHgvWHRRPUA1TF.jpg" group-title="NETFLIX ▶️",Black Mirror S5 E3
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/0edd342d-3e59-4423-a6ab-97a2a77d0db8.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S6 E1" tvg-logo="https://image.tmdb.org/t/p/w300/t8uIVDjfCoutXHwIRZoUX8XpNS2.jpg" group-title="NETFLIX ▶️",Black Mirror S6 E1
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/151f3dbd-d041-4496-b059-e4309f07e0fe.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S6 E2" tvg-logo="https://image.tmdb.org/t/p/w300/4uXgZa6K1d1wcGk4FtJUO1cCSqi.jpg" group-title="NETFLIX ▶️",Black Mirror S6 E2
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/3ae265be-cad8-4dcc-987d-3f691917cf0c.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S6 E3" tvg-logo="https://image.tmdb.org/t/p/w300/uwLkdgvIT7hvJD2k9FMdiA8MpVX.jpg" group-title="NETFLIX ▶️",Black Mirror S6 E3
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/eec44016-0fa7-413a-a1d1-3978010b4433.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S6 E4" tvg-logo="https://image.tmdb.org/t/p/w400/8v4OZ4O0P4MZu59lWqOb1BZGrB4.jpg" group-title="NETFLIX ▶️",Black Mirror S6 E4
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/b0462749-e1cd-46d6-988e-4a14c3a7840e.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S6 E5" tvg-logo="https://image.tmdb.org/t/p/w400/6lGVCSv4DfQqgjqauSxM4HmfvKS.jpg" group-title="NETFLIX ▶️",Black Mirror S6 E5
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/686fbd3e-de91-470a-9697-e42560132e10.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S7 E1" tvg-logo="https://image.tmdb.org/t/p/w300/enqxYxzDUu9oyRGit8GinRlOndW.jpg" group-title="NETFLIX ▶️",Black Mirror S7 E1
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/1ea8d4cc-2f4e-4ed2-80b9-0ea5217fd25b.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S7 E2" tvg-logo="https://image.tmdb.org/t/p/w300/dA9ZWi2Q172vYUVxhKPTarJeDLj.jpg" group-title="NETFLIX ▶️",Black Mirror S7 E2
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/ea79dadb-a5b6-4fee-95bd-8165a99bb3f6.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S7 E3" tvg-logo="https://image.tmdb.org/t/p/w300/1I3oE47FZwSuQWYP02d9rSCaQpq.jpg" group-title="NETFLIX ▶️",Black Mirror S7 E3
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/73032ea7-f455-481e-b88c-fa6f714afff2.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S7 E4" tvg-logo="https://image.tmdb.org/t/p/w300/8v4OZ4O0P4MZu59lWqOb1BZGrB4.jpg" group-title="NETFLIX ▶️",Black Mirror S7 E4
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/f6183c19-271c-42b7-ba73-c42e7f4cb276.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S7 E5" tvg-logo="https://image.tmdb.org/t/p/w300/6lGVCSv4DfQqgjqauSxM4HmfvKS.jpg" group-title="NETFLIX ▶️",Black Mirror S7 E5
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/e573e34c-0152-4fb7-95d2-26444f9a68d7.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S7 E6" tvg-logo="https://image.tmdb.org/t/p/w400/6JxoU4B1VMYf2tt8VPpNl8juKwm.jpg" group-title="NETFLIX ▶️",Black Mirror S7 E6
+http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/d2cbf707-38a4-4250-87d0-fa0d6bf87924.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Terminator" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kbPqRWsGS1siVUeEFVtLKloTG0Y.jpg" group-title="FICCIÓN",Terminator
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/14366.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S03 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S03 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/221527.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S03 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S03 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/221528.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S03 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S03 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/221529.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S03 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S03 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/221530.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S03 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S03 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/221531.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S03 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S03 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/221532.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S03 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S03 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/221533.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S03 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S03 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/221534.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S03 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S03 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/221535.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S04 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S04 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/423992.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S04 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S04 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/449661.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S04 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S04 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/449662.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S04 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S04 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/449663.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S04 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S04 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/455610.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S04 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S04 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/455609.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S04 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S04 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/464004.mp4
 #EXTINF:-1 tvg-id="" tvg-name="The Boys S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/83vFYTHtCqWwaDtZluSU8bmnFYG.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",The Boys S01 E01
 http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/300237.mp4
 #EXTINF:-1 tvg-id="" tvg-name="The Boys S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1XzqWHBFvddrO2sazXzaCTtFEeA.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",The Boys S01 E02
@@ -1926,97 +2180,5 @@ http://playstreaming.net/series/loreto36652855/gozocehaxoto/1166679.mkv
 http://playstreaming.net/series/loreto36652855/gozocehaxoto/1166677.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Devil May Cry S02E08" tvg-logo="https://image.tmdb.org/t/p/w1280/qJ8Zv1zpa2ErSche6kE3MTrffk5.jpg" group-title="SERIES ANIME (LAT)",Devil May Cry S02E08
 http://playstreaming.net/series/loreto36652855/gozocehaxoto/1166680.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Cyberpunk: Edgerunners S2 E1" tvg-logo="" group-title="NETFLIX ▶️",Cyberpunk: Edgerunners S2 E1
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/e1a2e82e-48fc-4d5d-ab60-60993a21a42b.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Cyberpunk: Edgerunners S2 E2" tvg-logo="" group-title="NETFLIX ▶️",Cyberpunk: Edgerunners S2 E2
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/0be06cf1-3af7-45a5-a999-b078f6089bc6.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Cyberpunk: Edgerunners S2 E3" tvg-logo="" group-title="NETFLIX ▶️",Cyberpunk: Edgerunners S2 E3
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/ad0995e7-f4a8-4e30-ade4-7431f2ef4f4d.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Cyberpunk: Edgerunners S2 E4" tvg-logo="" group-title="NETFLIX ▶️",Cyberpunk: Edgerunners S2 E4
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/f80fde41-4625-4575-a922-e5e05dddb079.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Cyberpunk: Edgerunners S2 E5" tvg-logo="" group-title="NETFLIX ▶️",Cyberpunk: Edgerunners S2 E5
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/40509c67-b878-42b2-9bd3-adecf3be3709.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Cyberpunk: Edgerunners S2 E6" tvg-logo="" group-title="NETFLIX ▶️",Cyberpunk: Edgerunners S2 E6
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/dbad8794-a20b-4a19-8a3e-93c75ad7d61b.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Cyberpunk: Edgerunners S2 E7" tvg-logo="" group-title="NETFLIX ▶️",Cyberpunk: Edgerunners S2 E7
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/c53f4c60-7534-4c32-9607-2dd80e59efae.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Cyberpunk: Edgerunners S2 E8" tvg-logo="" group-title="NETFLIX ▶️",Cyberpunk: Edgerunners S2 E8
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/f714c9d3-c12a-42fc-91a7-b0dcd8a0defc.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Cyberpunk: Edgerunners S2 E9" tvg-logo="" group-title="NETFLIX ▶️",Cyberpunk: Edgerunners S2 E9
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/b6d46f75-0523-4320-affe-c9c8d5530e6b.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Cyberpunk: Edgerunners S2 E10" tvg-logo="" group-title="NETFLIX ▶️",Cyberpunk: Edgerunners S2 E10
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/10daec3e-708e-4ecb-b2df-6a2a41ab2d32.mp4
-#EXTINF:-1 tvg-id="" tvg-name="HON-TVC Deportes (L)(720)" tvg-logo="" group-title="HONDURAS",HON-TVC Deportes (L)(720)
-http://nn.nnyx4k.com:8444/richard.castro.alvear/oe1HYAD8F5/10259
-#EXTINF:-1 tvg-id="" tvg-name="MEX-Canal 5 (TV)(720)" tvg-logo="https://1.bp.blogspot.com/-MmJ4TgLhKa0/Xm5o4_B3H8I/AAAAAAAABeQ/b7jztTDAi5g7UDvJLofwH1KNMZmv0OvGwCLcBGAsYHQ/s200/12.png" group-title="MEXICO",MEX-Canal 5 (TV)(720)
-http://nn.nnyx4k.com:8444/richard.castro.alvear/oe1HYAD8F5/87598
-#EXTINF:-1 tvg-id="Canal.ATV.sv" tvg-name="PER-ATV (TV)(SD)" tvg-logo="https://1.bp.blogspot.com/-llu-9dmTbq8/Xw_BmejBqTI/AAAAAAAAAZg/0AEQSQYwOAgun2AKJL1B7Bb3G5A4ulkdACLcBGAsYHQ/w200-h200/ATV.png" group-title="PERU",PER-ATV (TV)(SD)
-http://nn.nnyx4k.com:8444/richard.castro.alvear/oe1HYAD8F5/8438
-#EXTINF:-1 tvg-name="Viernes 13 (2009)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wYQA4UwVLaI4Sf0d5IXEhGO2Ueh.jpg" group-title="VOD-TERROR",Viernes 13 (2009)
-http://nn.nnyx4k.com:8444/movie/richard.castro.alvear/oe1HYAD8F5/12253.mkv
-#EXTINF:-1 tvg-name="Viernes 13 (1980)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wLdUNsyeSd9OvKmM0CeXF6n13IL.jpg" group-title="VOD-TERROR",Viernes 13 (1980)
-http://nn.nnyx4k.com:8444/movie/richard.castro.alvear/oe1HYAD8F5/12252.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="X-Men: Fénix oscura" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdByKDkfyVuVSrkllzxKYXiZmTd.jpg" group-title="PELÍCULAS MARVEL",X-Men: Fénix oscura
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/93602.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El hobbit: La batalla de los cinco ejércitos" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6OiNSLcRKJsBLXwb6DEi6IQ0JFk.jpg" group-title="AVENTURA DUAL AUDIO",El hobbit: La batalla de los cinco ejércitos
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/243640.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S2 E1" tvg-logo="https://image.tmdb.org/t/p/w300/ltgvZMI9y73GOlBqoOFiXlot87V.jpg" group-title="NETFLIX ▶️",Black Mirror S2 E1
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/efb8ba43-31e2-4803-aefc-341e2063b28e.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S2 E2" tvg-logo="https://image.tmdb.org/t/p/w300/lSua0MfjmtLb8LKICqIiaGkcieL.jpg" group-title="NETFLIX ▶️",Black Mirror S2 E2
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/849175de-f585-4820-ad8f-b968af9e0a25.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S2 E3" tvg-logo="https://image.tmdb.org/t/p/w300/hSEwesgbIQWoMucQdc55c4qaAQM.jpg" group-title="NETFLIX ▶️",Black Mirror S2 E3
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/f15eda93-50f9-4267-8b20-1b0bd56e818e.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S2 E4" tvg-logo="https://image.tmdb.org/t/p/w400/12NX2uJH7Op1zDnGQKZacnCykql.jpg" group-title="NETFLIX ▶️",Black Mirror S2 E4
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/c045508f-37f3-4705-a23c-e456a575c123.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S3 E1" tvg-logo="https://image.tmdb.org/t/p/w300/gztDBJ4y4HKKuzOzT4rvOzZMm22.jpg" group-title="NETFLIX ▶️",Black Mirror S3 E1
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/0f765ec7-d2c0-4faf-b7ba-87f362d1457a.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S3 E2" tvg-logo="https://image.tmdb.org/t/p/w400/v0zfbxuUnQ4YQ3hkRq7EvFsEKQN.jpg" group-title="NETFLIX ▶️",Black Mirror S3 E2
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/52876ea6-d344-4a91-aabf-3c026d38d376.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S3 E3" tvg-logo="https://image.tmdb.org/t/p/w400/MU0lsD08pcuwaYMGOQMFGFWJGg.jpg" group-title="NETFLIX ▶️",Black Mirror S3 E3
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/566a2d92-9d66-49f0-bc48-df57b9162a98.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S3 E4" tvg-logo="https://image.tmdb.org/t/p/w400/iaephQlFeFRJ9Bkxbi4YBB4kcWs.jpg" group-title="NETFLIX ▶️",Black Mirror S3 E4
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/63998328-7786-4aa4-98df-0dbd678f4709.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S3 E5" tvg-logo="https://image.tmdb.org/t/p/w400/A4g3nH0kYQpqHv1oHBXuTgRgT5u.jpg" group-title="NETFLIX ▶️",Black Mirror S3 E5
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/348aca3b-2299-4601-b4a0-85201fb1a9a4.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S3 E6" tvg-logo="https://image.tmdb.org/t/p/w400/sBrdKKIMwdiFj5Xx8NRzLxqfVkX.jpg" group-title="NETFLIX ▶️",Black Mirror S3 E6
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/2a3ee448-783b-43be-83ac-53ca48a54817.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S4 E1" tvg-logo="https://image.tmdb.org/t/p/w300/dmEDQliQbapSOcbdu0c2KtmIVna.jpg" group-title="NETFLIX ▶️",Black Mirror S4 E1
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/764f4154-6323-4400-b784-765fe323f381.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S4 E2" tvg-logo="https://image.tmdb.org/t/p/w300/v0zfbxuUnQ4YQ3hkRq7EvFsEKQN.jpg" group-title="NETFLIX ▶️",Black Mirror S4 E2
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/c79ab4e9-ddc2-41f0-a123-9dc586a09534.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S4 E3" tvg-logo="https://image.tmdb.org/t/p/w300/MU0lsD08pcuwaYMGOQMFGFWJGg.jpg" group-title="NETFLIX ▶️",Black Mirror S4 E3
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/b6a5ae0f-da15-4989-ba89-639379917c67.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S4 E4" tvg-logo="https://image.tmdb.org/t/p/w300/iaephQlFeFRJ9Bkxbi4YBB4kcWs.jpg" group-title="NETFLIX ▶️",Black Mirror S4 E4
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/40296b71-64db-4d91-b74d-12309d62c2d2.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S4 E5" tvg-logo="https://image.tmdb.org/t/p/w300/A4g3nH0kYQpqHv1oHBXuTgRgT5u.jpg" group-title="NETFLIX ▶️",Black Mirror S4 E5
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/a10ffb75-37ea-47ba-8857-e4803023ff28.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S4 E6" tvg-logo="https://image.tmdb.org/t/p/w300/sBrdKKIMwdiFj5Xx8NRzLxqfVkX.jpg" group-title="NETFLIX ▶️",Black Mirror S4 E6
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/ebc8f398-e4a6-4f7a-8b3b-c49c9c162f05.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S5 E1" tvg-logo="https://image.tmdb.org/t/p/w300/dagpqvCO48XDFCUe7I2SYCuXCA1.jpg" group-title="NETFLIX ▶️",Black Mirror S5 E1
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/48c05ca5-db8d-42e8-8745-6bbcc36402d0.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S5 E2" tvg-logo="https://image.tmdb.org/t/p/w300/3uXHGkHO5B9icYTxyVRDXoxDldR.jpg" group-title="NETFLIX ▶️",Black Mirror S5 E2
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/59c247f5-7ad3-42a1-b193-3a26af1d002c.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S5 E3" tvg-logo="https://image.tmdb.org/t/p/w300/mvNCd4qfwtdXeRHgvWHRRPUA1TF.jpg" group-title="NETFLIX ▶️",Black Mirror S5 E3
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/0edd342d-3e59-4423-a6ab-97a2a77d0db8.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S6 E1" tvg-logo="https://image.tmdb.org/t/p/w300/t8uIVDjfCoutXHwIRZoUX8XpNS2.jpg" group-title="NETFLIX ▶️",Black Mirror S6 E1
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/151f3dbd-d041-4496-b059-e4309f07e0fe.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S6 E2" tvg-logo="https://image.tmdb.org/t/p/w300/4uXgZa6K1d1wcGk4FtJUO1cCSqi.jpg" group-title="NETFLIX ▶️",Black Mirror S6 E2
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/3ae265be-cad8-4dcc-987d-3f691917cf0c.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S6 E3" tvg-logo="https://image.tmdb.org/t/p/w300/uwLkdgvIT7hvJD2k9FMdiA8MpVX.jpg" group-title="NETFLIX ▶️",Black Mirror S6 E3
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/eec44016-0fa7-413a-a1d1-3978010b4433.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S6 E4" tvg-logo="https://image.tmdb.org/t/p/w400/8v4OZ4O0P4MZu59lWqOb1BZGrB4.jpg" group-title="NETFLIX ▶️",Black Mirror S6 E4
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/b0462749-e1cd-46d6-988e-4a14c3a7840e.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S6 E5" tvg-logo="https://image.tmdb.org/t/p/w400/6lGVCSv4DfQqgjqauSxM4HmfvKS.jpg" group-title="NETFLIX ▶️",Black Mirror S6 E5
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/686fbd3e-de91-470a-9697-e42560132e10.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S7 E1" tvg-logo="https://image.tmdb.org/t/p/w300/enqxYxzDUu9oyRGit8GinRlOndW.jpg" group-title="NETFLIX ▶️",Black Mirror S7 E1
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/1ea8d4cc-2f4e-4ed2-80b9-0ea5217fd25b.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S7 E2" tvg-logo="https://image.tmdb.org/t/p/w300/dA9ZWi2Q172vYUVxhKPTarJeDLj.jpg" group-title="NETFLIX ▶️",Black Mirror S7 E2
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/ea79dadb-a5b6-4fee-95bd-8165a99bb3f6.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S7 E3" tvg-logo="https://image.tmdb.org/t/p/w300/1I3oE47FZwSuQWYP02d9rSCaQpq.jpg" group-title="NETFLIX ▶️",Black Mirror S7 E3
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/73032ea7-f455-481e-b88c-fa6f714afff2.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S7 E4" tvg-logo="https://image.tmdb.org/t/p/w300/8v4OZ4O0P4MZu59lWqOb1BZGrB4.jpg" group-title="NETFLIX ▶️",Black Mirror S7 E4
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/f6183c19-271c-42b7-ba73-c42e7f4cb276.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S7 E5" tvg-logo="https://image.tmdb.org/t/p/w300/6lGVCSv4DfQqgjqauSxM4HmfvKS.jpg" group-title="NETFLIX ▶️",Black Mirror S7 E5
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/e573e34c-0152-4fb7-95d2-26444f9a68d7.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Black Mirror S7 E6" tvg-logo="https://image.tmdb.org/t/p/w400/6JxoU4B1VMYf2tt8VPpNl8juKwm.jpg" group-title="NETFLIX ▶️",Black Mirror S7 E6
-http://vodmix.top/series/ecjpoveda0029/IKVNpAC3TI3/d2cbf707-38a4-4250-87d0-fa0d6bf87924.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="beinsportsxtran.us" tvg-name="DEP | BEIN SPORTS XTRA Ñ" tvg-logo="https://f9q4g5j6.ssl.hwcdn.net/626c38d9be96454421548539/900" group-title="DEPORTES",DEP | BEIN SPORTS XTRA Ñ
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/259731.ts
