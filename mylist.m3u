@@ -54,8 +54,6 @@ https://stream1.bitred.cl/nuestra-tele/index.m3u8
 https://rcntv-rcnmas-1-us.plex.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RCNMas.co@SD"tvg-name="CO | RCN MÁS" tvg-logo="https://images.fubo.tv/station_logos/RCN-Mas_m.png" group-title="COLOMBIA",RCN Mas (1080p)
 http://45.226.205.96:48000/play/a0af/index.m3u8
-#EXTINF:-1 tvg-id="RCNNovelas.co@SD" tvg-name="CO | RCN Novelas" tvg-logo="https://i.imgur.com/9wxdWNQ.png" group-title="COLOMBIA",RCN Novelas 
-http://181.78.8.199:8000/play/a0a7/index.m3u8
 #EXTINF:-1 tvg-id="RCNNovelas.co@SD" tvg-name="CO | RCN Novelas " tvg-logo="https://i.ibb.co/dW0RXN7/rcnnovelas.png" group-title="COLOMBIA",RCN Novelas (1080p)
 https://stream1.bitred.cl/rcn-novelas/index.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@Brazil" tvg-name="INF | CARTOON NETWORK " tvg-logo="https://tmsimg.fancybits.co/assets/s12131_ll_h3_aa.png" group-title="LATINO",Cartoon Network Latin America Brazil (720p)
@@ -102,6 +100,21 @@ https://estrellatv-oando.amagi.tv/playlist.m3u8
 https://estrellatv-roku.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ESPNLatinAmerica.us@Mexico" tvg-name="ESPN 1 " tvg-logo="https://i.pinimg.com/originals/94/07/fa/9407fa33a1873b022ed3169d51ea6aff.png" group-title="MEXICO",ESPN Latin America Mexico (1080p)
 http://168.228.44.241:9997/play/a06p/index.m3u8
+#EXTINF:-1 tvg-id="ESPN3LatinAmerica.us@South" tvg-name="DEP | ESPN 3 FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/51/ESPN3_Logo.png" group-title="DEPORTES",ESPN 3 Latin America (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://360tv-live1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8
+#EXTINF:-1 tvg-id="ESPN4LatinAmerica.us@South" tvg-name="DEP | ESPN 4 FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/1200px-ESPN_4_logo.svg.png" group-title="DEPORTES",ESPN 4 Latin America (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://360tv-live1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8
+#EXTINF:-1 tvg-id="ESPN5LatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/1024px-ESPN_5_logo.svg.png" group-title="DEPORTES",ESPN 5 Latin America (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://360tv-live1.boldmss.com/ESPN_5/ESPN_5.isml/ESPN_5.m3u8
+#EXTINF:-1 tvg-id="ESPN6LatinAmerica.us@SD",ESPN 6 Latin America (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://360tv-live1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8
+#EXTINF:-1 tvg-id="ESPN7LatinAmerica.us@SD",ESPN 7 Latin America (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://360tv-live1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8
 #EXTINF:-1 tvg-id="ESPNPremium.ar@SD" tvg-name="ESPN PREMIUM | AR" tvg-logo="https://cdn.storage.foromedios.com/monthly_2022_05/large_es.png.aa439426a82c10606ef062d67bd99b89.png" group-title="ARGENTINA",ESPN Premium
 http://45.134.141.161:2200/ARG/ESPN_Premium_Argentina_HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="FoxSports1.us@HD" tvg-name="USA: FOX SPORTS 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e5/Fox_Sports_Netherlands_Logo.png" group-title="USA",FOX Sports
@@ -204,14 +217,6 @@ http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
 http://15.204.246.24:8080/StudioUniversalHD/index.m3u8
 #EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Panregional" tvg-name="STUDIO UNIVERSAL" tvg-logo="https://i.ibb.co/jL5S1mw/STUDIO.png" group-title="USA",Studio Universal Latin America (1080p)
 http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8
-#EXTINF:-1 tvg-id="Sport1.cz@HD" tvg-name="CZ: SPORT 1" tvg-logo="https://docdog.top/logo/countries/cz/sport1.png" group-title="EU | CZ & SLOVAK",Sport1 HD
-http://88.212.7.14/live/sport1_cz_avc_25p/playlist.m3u8
-#EXTINF:-1 tvg-id="Sport1.sk@HD",Sport 1
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-sport1-sk/live_fullhd
-#EXTINF:-1 tvg-id="Sport2.cz@HD" tvg-name="CZ: SPORT 2" tvg-logo="https://docdog.top/logo/countries/cz/sport2.png" group-title="EU | CZ & SLOVAK",Sport2 HD
-http://88.212.7.14/live/sport2_cz_avc_25p/playlist.m3u8
-#EXTINF:-1 tvg-id="Sport2.sk@HD",Sport 2
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-sport2-sk/live_fullhd
 #EXTINF:-1 tvg-id="TCMLatinAmerica.us@Chile" tvg-name="CINE | TCM " tvg-logo="https://logos.xbots.com.mx/3936.png" group-title="LATINO",TCM Latin America Chile (1080p)
 https://streaming.onnethn.com/TCM_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleAntillas.do@SD" tvg-name="RD | TELE ANTILLAS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/95/Teleantillas2004vertical.svg/revision/latest/scale-to-width-down/1200?cb=20210516223621&path-prefix=es" group-title="REP. DOMINICANA",Tele Antillas (1080p)
@@ -338,22 +343,6 @@ http://88.212.7.14/live/arena4/index.m3u8
 https://live77cdn2.antenaplay.ro/live2_sport07/live2_sport07_3500k.m3u8
 #EXTINF:-1 tvg-id="CanalMultivision.do@SD",Canal Multivision (720p) [Not 24/7]
 https://183.giatvcdn.com/ssh101/ssh101/canalmulti24/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalPlusSportSK.sk@SD" tvg-name="PL: CANAL+ SPORT" tvg-logo="https://docdog.top/logo/countries/poland/CANAL_SPORT.png" group-title="SPORT",Canal+ Sport SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-id="CanalPlusSport2SK.sk@SD" tvg-name="PL: CANAL+ SPORT 2" tvg-logo="https://docdog.top/logo/countries/poland/CANAL_SPORT_2.png" group-title="SPORT",Canal+ Sport 2 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport2/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-id="CanalPlusSport3SK.sk@SD" tvg-name="PL: CANAL+ SPORT 3" tvg-logo="https://docdog.top/logo/countries/poland/CANAL_SPORT_3.png" group-title="SPORT",Canal+ Sport 3 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport3/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-id="CanalPlusSport4SK.sk@SD" tvg-name="PL: CANAL+ SPORT 4" tvg-logo="https://docdog.top/logo/countries/poland/CANAL_SPORT_4.png" group-title="SPORT",Canal+ Sport 4 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport4/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-id="CanalPlusSport5SK.sk@SD" tvg-name="PL: CANAL+ SPORT 5" tvg-logo="https://docdog.top/logo/countries/poland/CANAL_SPORT_5.png" group-title="SPORT",Canal+ Sport 5 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport5/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-id="CanalPlusSport6SK.sk@SD" tvg-name="PL: CANAL+ SPORT 6" tvg-logo="https://docdog.top/logo/countries/pl/CANAL_SPORT_6.png" group-title="SPORT",Canal+ Sport 6 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport6/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-id="CanalPlusSport7SK.sk@SD" tvg-name="PL: CANAL+ SPORT 7" tvg-logo="https://docdog.top/logo/countries/pl/CANAL_SPORT_7.png" group-title="SPORT",Canal+ Sport 7 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport7/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-id="CanalPlusSport8SK.sk@SD",Canal+ Sport 8 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport8/live_fullhd?offsetSeconds=0
 #EXTINF:-1 tvg-id="Chikitoonz.pe@SD",Chikitoonz (1080p)
 http://45.70.201.81:8000/play/a00p/index.m3u8
 #EXTINF:-1 tvg-id="HogarTV.co@SD",Hogar TV (1080p)
@@ -469,6 +458,30 @@ http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298359.mkv
 http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298360.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Space HD" tvg-logo="http://127.0.0.1/" group-title="⭐️ CINE PREMIUM",Space HD
 http://superxlatino.com:8880/ZvnEucP8PBMC/Yz2jqkzspubV/567894
+#EXTINF:-1 xm-ott="{ID}" tvg-id="beinsportsxtran.us" tvg-name="DEP | BEIN SPORTS XTRA Ñ" tvg-logo="https://f9q4g5j6.ssl.hwcdn.net/626c38d9be96454421548539/900" group-title="DEPORTES",DEP | BEIN SPORTS XTRA Ñ
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/259731.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: D4ZN 2 FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/200px-DAZN_Logo_Master.svg.png" group-title="PORTUGAL+",PT: D4ZN 2 FHD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/590131.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: D4ZN 3 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/200px-DAZN_Logo_Master.svg.png" group-title="PORTUGAL+",PT: D4ZN 3 HD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/590134.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: D4ZN 4 FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/200px-DAZN_Logo_Master.svg.png" group-title="PORTUGAL+",PT: D4ZN 4 FHD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/590135.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: D4ZN 5 FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/200px-DAZN_Logo_Master.svg.png" group-title="PORTUGAL+",PT: D4ZN 5 FHD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/590137.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BR | PREMIERE 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Premiere_%282017%29_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="BRASIL",BR | PREMIERE 1
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/236524.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BR | PREMIERE 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Premiere_%282017%29_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="BRASIL",BR | PREMIERE 2
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/236469.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="winsports.co" tvg-name="F CO | WIN SPORTS OP 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Win_Sports_nuevo_logo.svg/1200px-Win_Sports_nuevo_logo.svg.png" group-title="FUTBOL COLOMBIANO",F CO | WIN SPORTS OP 1
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/485515.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="Dep|| CDO BASICO SD" tvg-name="DEP | CDO BÁSICO SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7c/CDO_2021.png/revision/latest?cb=20211122020635&path-prefix=es" group-title="DEPORTES",DEP | CDO BÁSICO SD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/12826.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="DEP | CLARO SPORTS 1 HD" tvg-logo="https://static.epg.best/co/ClaroSports.co.png" group-title="DEPORTES",DEP | CLARO SPORTS 1 HD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/469052.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="DEP | DIRECTV SPORTS SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/ca/DirecTV_Sports_Latin_America_%282018%29.png" group-title="DEPORTES",DEP | DIRECTV SPORTS SD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/635301.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="DEP | DIRECTV SPORTS  2 FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/DirecTV_Sports_2_Latin_America_%282018%29.png/1200px-DirecTV_Sports_2_Latin_America_%282018%29.png" group-title="DEPORTES",DEP | DIRECTV SPORTS  2 FHD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/456658.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S01 E09" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S01 E09
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/101459.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S01 E10" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S01 E10
@@ -1851,20 +1864,6 @@ http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279645.mkv
 http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279646.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E99" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E99
 http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279647.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="beinsportsxtran.us" tvg-name="DEP | BEIN SPORTS XTRA Ñ" tvg-logo="https://f9q4g5j6.ssl.hwcdn.net/626c38d9be96454421548539/900" group-title="DEPORTES",DEP | BEIN SPORTS XTRA Ñ
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/259731.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: D4ZN 2 FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/200px-DAZN_Logo_Master.svg.png" group-title="PORTUGAL+",PT: D4ZN 2 FHD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/590131.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: D4ZN 3 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/200px-DAZN_Logo_Master.svg.png" group-title="PORTUGAL+",PT: D4ZN 3 HD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/590134.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: D4ZN 4 FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/200px-DAZN_Logo_Master.svg.png" group-title="PORTUGAL+",PT: D4ZN 4 FHD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/590135.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: D4ZN 5 FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/200px-DAZN_Logo_Master.svg.png" group-title="PORTUGAL+",PT: D4ZN 5 FHD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/590137.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BR | PREMIERE 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Premiere_%282017%29_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="BRASIL",BR | PREMIERE 1
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/236524.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BR | PREMIERE 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Premiere_%282017%29_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="BRASIL",BR | PREMIERE 2
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/236469.ts
 #EXTINF:-1 tvg-name="Dragon Ball Super: Beerus S01E01" tvg-logo="https://image.tmdb.org/t/p/w1280/xxAiGiQVJqJtqSbdQIAGIFPIvSD.jpg" group-title="SERIES-ESTRENOS 2026",Dragon Ball Super: Beerus S01E01
 http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/229527.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ghost in the Shell 2: Innocence" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ltaWpzIbNWUnGlPLLre4tDi0PU8.jpg" group-title="ACCIÓN",Ghost in the Shell 2: Innocence
@@ -2085,3 +2084,882 @@ http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/66715.mkv
 http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/66716.mkv
 #EXTINF:-1 tvg-name="El increíble mundo de Gumball S05E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dcn3Erb18PKFbfOwvKANECm2he.jpg" group-title="SERIES-INFANTILES",El increíble mundo de Gumball S05E20
 http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/66717.mkv
+#EXTINF:-1 tvg-name="Chainsaw Man S01E01" tvg-logo="http://tv.proyectox.vip:8080/images/37b331b2b0d61e2ef1c41cd3ef7569b9.jpg" group-title="SERIES-ANIME",Chainsaw Man S01E01
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/21408.mkv
+#EXTINF:-1 tvg-name="Chainsaw Man S01E02" tvg-logo="http://tv.proyectox.vip:8080/images/8a513d3829f5dbb030a81e658b050564.jpg" group-title="SERIES-ANIME",Chainsaw Man S01E02
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/21409.mkv
+#EXTINF:-1 tvg-name="Chainsaw Man S01E03" tvg-logo="http://tv.proyectox.vip:8080/images/2b960f87b72f10375e61b3a619cbd6ca.jpg" group-title="SERIES-ANIME",Chainsaw Man S01E03
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/21410.mkv
+#EXTINF:-1 tvg-name="Chainsaw Man S01E04" tvg-logo="http://tv.proyectox.vip:8080/images/2bb3df458b6c0f7224fc21b49715669c.jpg" group-title="SERIES-ANIME",Chainsaw Man S01E04
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/21411.mkv
+#EXTINF:-1 tvg-name="Chainsaw Man S01E05" tvg-logo="http://tv.proyectox.vip:8080/images/f71f2871899e9fa2a0e757bb92706ffc.jpg" group-title="SERIES-ANIME",Chainsaw Man S01E05
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/21412.mkv
+#EXTINF:-1 tvg-name="Chainsaw Man S01E06" tvg-logo="http://tv.proyectox.vip:8080/images/ccc573c72dcc705bc23266f9009c27f5.jpg" group-title="SERIES-ANIME",Chainsaw Man S01E06
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/21413.mkv
+#EXTINF:-1 tvg-name="Chainsaw Man S01E07" tvg-logo="http://tv.proyectox.vip:8080/images/eafbcdc94afb856c13d80f56bf790cc7.jpg" group-title="SERIES-ANIME",Chainsaw Man S01E07
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/21414.mkv
+#EXTINF:-1 tvg-name="Chainsaw Man S01E08" tvg-logo="http://tv.proyectox.vip:8080/images/d234195866bb7c76712c60c14ec89403.jpg" group-title="SERIES-ANIME",Chainsaw Man S01E08
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/21415.mkv
+#EXTINF:-1 tvg-name="Chainsaw Man S01E09" tvg-logo="http://tv.proyectox.vip:8080/images/82dc7a479a5d9f31202fbac2cd248656.jpg" group-title="SERIES-ANIME",Chainsaw Man S01E09
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/21416.mkv
+#EXTINF:-1 tvg-name="Chainsaw Man S01E10" tvg-logo="http://tv.proyectox.vip:8080/images/e1996be9db2c568b1bdae1ecd2148322.jpg" group-title="SERIES-ANIME",Chainsaw Man S01E10
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/21417.mkv
+#EXTINF:-1 tvg-name="Cheers (1982) S01E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/47OHTuom2EDdXbeKsbeY3EtTeca.jpg" group-title="SERIES-RETRO",Cheers (1982) S01E01
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/215294.mkv
+#EXTINF:-1 tvg-name="Cheers (1982) S01E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zMrZ6CsTAjKWTn6222WtmvurFX1.jpg" group-title="SERIES-RETRO",Cheers (1982) S01E02
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/215295.mkv
+#EXTINF:-1 tvg-name="Cheers (1982) S01E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8l307XokLZMFrdzlVFwPNjlXQU5.jpg" group-title="SERIES-RETRO",Cheers (1982) S01E03
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/215296.mkv
+#EXTINF:-1 tvg-name="Cheers (1982) S01E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gfiI2uXfvIJuReIA3RorlHPDQ2y.jpg" group-title="SERIES-RETRO",Cheers (1982) S01E04
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/215297.mkv
+#EXTINF:-1 tvg-name="Cheers (1982) S01E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kNelZxWRwHevPUpB2zZUVvMPhHR.jpg" group-title="SERIES-RETRO",Cheers (1982) S01E05
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/215298.mkv
+#EXTINF:-1 tvg-name="Cheers (1982) S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a2o9WSPZvWsVDH32iAWRtljk76U.jpg" group-title="SERIES-RETRO",Cheers (1982) S01E06
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/215299.mkv
+#EXTINF:-1 tvg-name="Cheers (1982) S01E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sGw8yDKz9mSDG3ODY3j097alya5.jpg" group-title="SERIES-RETRO",Cheers (1982) S01E07
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/215300.mkv
+#EXTINF:-1 tvg-name="Cheers (1982) S01E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7KU83r7JLfDMf7igsSdZkNAxGsA.jpg" group-title="SERIES-RETRO",Cheers (1982) S01E08
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/215301.mkv
+#EXTINF:-1 tvg-name="Cheers (1982) S01E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1A3doHzUltA8wErccbW5XJCfDHF.jpg" group-title="SERIES-RETRO",Cheers (1982) S01E09
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/215302.mkv
+#EXTINF:-1 tvg-name="Cheers (1982) S01E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8stBHCvcjevDk1cfJrmfwIqha0y.jpg" group-title="SERIES-RETRO",Cheers (1982) S01E10
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/215303.mkv
+#EXTINF:-1 tvg-name="Cheers (1982) S01E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dyiY7AsPeFbm9R2kLONTHLXGv6q.jpg" group-title="SERIES-RETRO",Cheers (1982) S01E11
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/215304.mkv
+#EXTINF:-1 tvg-name="Cheers (1982) S01E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/r4mAQIoVhV8qLRjR4jWfRc00U3c.jpg" group-title="SERIES-RETRO",Cheers (1982) S01E12
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/215305.mkv
+#EXTINF:-1 tvg-name="Cheers (1982) S01E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/shQi9T7CpuflR6hxh6C5EIsBrHE.jpg" group-title="SERIES-RETRO",Cheers (1982) S01E13
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/215306.mkv
+#EXTINF:-1 tvg-name="Cheers (1982) S01E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ftbM2dYlePMZQf9wVP8Q5INeDvc.jpg" group-title="SERIES-RETRO",Cheers (1982) S01E14
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/215307.mkv
+#EXTINF:-1 tvg-name="Cheers (1982) S01E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aV9uVrQM1MikjsicGY68eqfo4ao.jpg" group-title="SERIES-RETRO",Cheers (1982) S01E15
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/215308.mkv
+#EXTINF:-1 tvg-name="Cheers (1982) S01E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/clRjQiPN5EURRPUP8PLOqWCohqu.jpg" group-title="SERIES-RETRO",Cheers (1982) S01E16
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/215309.mkv
+#EXTINF:-1 tvg-name="Cheers (1982) S01E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5zXl1CgD4FVt4Xl4q3Nlw0Ri71K.jpg" group-title="SERIES-RETRO",Cheers (1982) S01E17
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/215310.mkv
+#EXTINF:-1 tvg-name="Cheers (1982) S01E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6GRDvKHhxAvHcFhrUTvCiC3ZYgG.jpg" group-title="SERIES-RETRO",Cheers (1982) S01E18
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/215311.mkv
+#EXTINF:-1 tvg-name="Cheers (1982) S01E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a3Jgai2SLJmTa7YDe9fd6UBZsjY.jpg" group-title="SERIES-RETRO",Cheers (1982) S01E19
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/215312.mkv
+#EXTINF:-1 tvg-name="Cheers (1982) S01E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kg0cdpCc3JqYzb3nPAJolIX1WST.jpg" group-title="SERIES-RETRO",Cheers (1982) S01E20
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/215313.mkv
+#EXTINF:-1 tvg-name="Cheers (1982) S01E21" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pbK7STeh0CUC6yeqWq4HGRBL1GB.jpg" group-title="SERIES-RETRO",Cheers (1982) S01E21
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/215314.mkv
+#EXTINF:-1 tvg-name="Cheers (1982) S01E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s7gbFN3weo42ESOSDbg9ICgbbdN.jpg" group-title="SERIES-RETRO",Cheers (1982) S01E22
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/215315.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S01E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pKci0lZfsh7rnaxL77gLf9ibD2w.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S01E01
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76190.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S01E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9r2XwG63N3lUluiFco5cBCMpx2M.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S01E02
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76191.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S01E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9idzaN4OmoEhC44Yk2ObCcBvuSp.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S01E03
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76192.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S01E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lR7PsOVyExs9pzCVutq1hOjvk8m.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S01E04
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76193.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S01E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tcM6rZCaP6ON2xEmvy3a8aQKnvV.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S01E05
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76194.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/15sTmE8CznUktfdfTVa59FlbtOt.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S01E06
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76195.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S01E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7hOyc4WQaMA3Ne7Tz4EXQq8xrrJ.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S01E07
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76196.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S01E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ZjvHMVeb9knFOdO2FBNs3unGQL.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S01E08
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76197.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S01E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qL2iiLrfIGWUJFSuR80HbcqHvGq.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S01E09
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76198.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S01E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wDMJSG6eqwTdPcfYybB5HbvX3ch.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S01E10
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76199.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S02E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/d9rYZepRVT72jNVw7jOKL8ca7UO.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S02E01
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76200.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S02E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dB3HUBYiDM17P6Gst40XLMbVvOm.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S02E02
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76201.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S02E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/guf0vOej5qEYp0x4u4dtdP4a7W3.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S02E03
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76202.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S02E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qPvWO3sUdybfenayNuyJ0LWBn5J.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S02E04
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76203.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S02E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2A6ovvm2PvnJ7EJqVKBqfVN7Wbw.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S02E05
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76204.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S02E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yrxFu9NfU13BfgeupkwS6IXi9fF.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S02E06
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76205.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S02E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/R6OhxnOoJ6fJTGPuPf4bpwMivc.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S02E07
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76206.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S02E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cyevfvuUAvFD5mzgV2WO8QPM77Q.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S02E08
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76207.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S02E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1BGgMaArIjlzhxSFYulDS9ddIMJ.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S02E09
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76208.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S02E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2NoCWVYTblwB8KQFLYXyTr0MdZQ.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S02E10
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76209.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S02E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6UoudTHBLUmDz14LGVBYufJBLau.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S02E11
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76210.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S02E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vpVe6p358ZU3mbU3L8qsgjC7mUf.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S02E12
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76211.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S02E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4fXjaVpI1FPazaC2lU9e8ZW28ZR.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S02E13
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76212.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S03E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zrnZr3QwRsZZ5Wf7roNvrhqEZUL.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S03E01
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76213.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S03E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tmhvMvDH2uzB8sifFmaoa947r7Z.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S03E02
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76214.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S03E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8tosrTVrg9a2cpiHiPgNgHiwqgS.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S03E03
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76215.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S03E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gZlXAATmGZ6JjsAgj7iwSd7ulL.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S03E04
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76216.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S03E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1UMgxvn6BbXb0TaGA1hjaFFclSB.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S03E05
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76217.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S03E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AavUVSswzAzztpGnm5pb4xiZuSp.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S03E06
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76218.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S03E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a13D02rT7pD3Pked5RazHYsyQWu.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S03E07
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76219.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S03E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mLEjjUx6E1kr1rNC4SFiY5Jy3aA.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S03E08
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76220.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S03E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sumyUduD0zqVpxZzuD8EYSJcmcn.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S03E09
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76221.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S03E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iMBowv5vjjuIyZDS6HnYD4vqdsb.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S03E10
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76222.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S03E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xl9njMtYOH2sQ2HFXjzo313KcvY.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S03E11
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76223.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S03E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1DECak4hTGx2GsgW4evilV6NThP.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S03E12
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76224.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S03E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vMQwhfcUat4ohskmKPXQI5wXAgf.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S03E13
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76225.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S04E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bUVLEoH4jEHFtE7dMmfs2l2uBNy.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S04E01
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76226.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S04E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/letxaUqxaIywEHw1dnOHtq0kGpY.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S04E02
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76227.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S04E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xDuYLfiX4ZorZ1xnnrKQ1ajFRET.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S04E03
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76228.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S04E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qYffAguLKGqlzTyZiIX8GkBEaLg.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S04E04
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76229.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S04E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cGeRwEMtocp7t6i6DesvmhlbmDd.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S04E05
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76230.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S04E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y8zYBOcOZF9Ej8fXxg8HtRYAfb1.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S04E06
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76231.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S04E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rApXG3A6c60EtxSyAsiKKXHGaXA.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S04E07
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76232.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S04E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xMcQ2IudtMY223DRqZqZYtJc8pt.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S04E08
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76233.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S04E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qJueIKSPceFzVyrqVidi6QI0Fl8.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S04E09
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76234.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S04E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bl24n9bjk1xeDuNIkspiMR5m9Nh.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S04E10
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76235.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S05E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kr4tfNGNHRlyep0mp9Kf2ERRFRG.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S05E01
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76236.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S05E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xVdPTstBN5WuT4HqzECKkW7mlj4.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S05E02
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76237.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S05E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aoQafbmNepgGySZlTBnkKa0v6em.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S05E03
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76238.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S05E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mCrIUansZYIn97cn4fhie6rb6GW.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S05E04
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76239.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S05E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nzy5rUSr51SmOymLC1nv52yX53b.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S05E05
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76240.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S05E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xNPfm5MaOWxmmtfTumnupG5qO5b.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S05E06
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76241.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S05E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fBVgLAPnCP8Tb7SigWCAJcy9rlF.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S05E07
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76242.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S05E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gpZ4PnkgfVwdrr01SK4Feo8oEIh.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S05E08
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76243.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S06E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mNovxdLf79Y6KmZsO72gAKM5M9I.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S06E01
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/115369.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S06E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wGxwFzUgrhYJefzAB89yjhElVZT.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S06E02
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/115370.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S06E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/18FZnnctzx3ncnNNCk3gkBuMyom.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S06E03
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/117427.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S06E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/18FZnnctzx3ncnNNCk3gkBuMyom.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S06E04
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/117428.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S05E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7yAwBEbKCyyDxicSGmkxdgGMyLt.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S05E09
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/132959.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S05E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/obv3YTKBVi7IYQr9Yun4pJBN6Wu.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S05E10
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/132960.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S06E05" tvg-logo="https://image.tmdb.org/t/p/w300/dtPvSnA0gKfCeh0QoKc1iLshTYO.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S06E05
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/118901.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S06E06" tvg-logo="https://image.tmdb.org/t/p/w300/8FuDzoCiPhkDSQ4MS9PfE004i98.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S06E06
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/121738.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S06E07" tvg-logo="https://image.tmdb.org/t/p/w300/wn7ZQvsuPqsIR4lgjEEMppYHeTw.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S06E07
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/124174.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S06E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hZo8zdkHhe8nuLtWdmEvrvA1rR5.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S06E08
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/126636.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S06E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fkXGURaxYsBnHDOz8uGbn6RvIqI.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S06E09
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/126637.mkv
+#EXTINF:-1 tvg-name="El cuento de la criada (2017) S06E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/x9Y5Q1a7k28UAsVIboYJBwQciyI.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S06E10
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/126638.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S01E01" tvg-logo="http://tv.proyectox.vip:8080/images/1903a1c8134fc0a15ced9a0cb820fe63.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S01E01
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23139.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S01E02" tvg-logo="http://tv.proyectox.vip:8080/images/235bbd1baa5fe1b5f7dee9aac34219bf.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S01E02
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23140.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S01E03" tvg-logo="http://tv.proyectox.vip:8080/images/76042f86dbf21a7f0a346a5796047cce.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S01E03
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23141.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S01E04" tvg-logo="http://tv.proyectox.vip:8080/images/cd6fd528d85ab69e8b70262a287f08a4.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S01E04
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23142.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S01E05" tvg-logo="http://tv.proyectox.vip:8080/images/59fc1007c64cbc241c5ea1c62a6c5834.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S01E05
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23143.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S01E06" tvg-logo="http://tv.proyectox.vip:8080/images/a97c6fa8053dcd7a7fff455895784a0e.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S01E06
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23144.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S01E07" tvg-logo="http://tv.proyectox.vip:8080/images/b35112bee39df72b4baef2c93f67c50f.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S01E07
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23145.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S01E08" tvg-logo="http://tv.proyectox.vip:8080/images/f3f03b665be5211509e7d24c1b6cb727.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S01E08
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23146.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S01E09" tvg-logo="http://tv.proyectox.vip:8080/images/6a265a0e6096eee61e4b1b36099cced7.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S01E09
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23147.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S01E10" tvg-logo="http://tv.proyectox.vip:8080/images/8936c15cc161c644c211c1a8219b02a0.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S01E10
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23148.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S01E11" tvg-logo="http://tv.proyectox.vip:8080/images/6e86dbdabe87af10a45404b116443dca.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S01E11
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23149.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S01E12" tvg-logo="http://tv.proyectox.vip:8080/images/b792a3d378d921ee6a1e386ab4d947d3.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S01E12
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23150.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S01E13" tvg-logo="http://tv.proyectox.vip:8080/images/b99a7431134d6a405c135afad5fd4c45.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S01E13
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23151.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S01E14" tvg-logo="http://tv.proyectox.vip:8080/images/ad437bb43924ff24bb38b79d032413a9.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S01E14
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23152.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S01E15" tvg-logo="http://tv.proyectox.vip:8080/images/c1d5c72ec0807930a5f26f3f78a9569e.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S01E15
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23153.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S01E16" tvg-logo="http://tv.proyectox.vip:8080/images/6053e0c0aeb80a15395c1beac77af40f.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S01E16
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23154.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S01E17" tvg-logo="http://tv.proyectox.vip:8080/images/b851bdb2d71ff4f0a56d4be8fc39f1f6.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S01E17
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23155.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S01E18" tvg-logo="http://tv.proyectox.vip:8080/images/dac28a6aaffca6ae718743a9397b0276.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S01E18
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23156.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S01E19" tvg-logo="http://tv.proyectox.vip:8080/images/df1ecfb368f9985ec1c3755e7b81808c.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S01E19
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23157.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S01E20" tvg-logo="http://tv.proyectox.vip:8080/images/908b98cb2ad794498fc5dffa3182c304.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S01E20
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23158.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S01E21" tvg-logo="http://tv.proyectox.vip:8080/images/1f6ffbf338a035aad3a2d284108367f2.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S01E21
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23159.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S01E22" tvg-logo="http://tv.proyectox.vip:8080/images/31555a1d498516277b52d8884f360256.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S01E22
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23160.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S01E23" tvg-logo="http://tv.proyectox.vip:8080/images/eddf4ee59697784ecd49168f50ddd58e.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S01E23
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23161.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S01E24" tvg-logo="http://tv.proyectox.vip:8080/images/e1c65c4e3934271d7ccb6e6a04975bd9.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S01E24
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23162.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S01E25" tvg-logo="http://tv.proyectox.vip:8080/images/680d9da7cbf4d02b71a737b5a0c5ee2a.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S01E25
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23163.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S02E01" tvg-logo="http://tv.proyectox.vip:8080/images/2fc06b9f95fb71de56782db176e8b524.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S02E01
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23164.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S02E02" tvg-logo="http://tv.proyectox.vip:8080/images/f6b467ed3d89cb266df397e8f89b36cf.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S02E02
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23165.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S02E03" tvg-logo="http://tv.proyectox.vip:8080/images/b66669c61fea1c175e1f6ade52f6f108.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S02E03
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23166.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S02E04" tvg-logo="http://tv.proyectox.vip:8080/images/4f455eb320adea66fe802cbac8506428.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S02E04
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23167.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S02E05" tvg-logo="http://tv.proyectox.vip:8080/images/a885b3aaef4c434f089e58bb6e57058b.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S02E05
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23168.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S02E06" tvg-logo="http://tv.proyectox.vip:8080/images/ffd5139d5a4578b272eadde8622cc80b.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S02E06
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23169.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S02E07" tvg-logo="http://tv.proyectox.vip:8080/images/eed6100889d33b28764f303fcd286b24.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S02E07
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23170.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S02E08" tvg-logo="http://tv.proyectox.vip:8080/images/1bbcdaa77bb44aa41116de9013ae69b4.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S02E08
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23171.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S02E09" tvg-logo="http://tv.proyectox.vip:8080/images/7eeb8d0286febc8654ac7ccded9492f2.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S02E09
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23172.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S02E10" tvg-logo="http://tv.proyectox.vip:8080/images/4a4351e45357ac5a87e680c6d9284b2d.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S02E10
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23173.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S02E11" tvg-logo="http://tv.proyectox.vip:8080/images/0ecdffc53fb4760d14e1699ea08d7693.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S02E11
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23174.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S02E12" tvg-logo="http://tv.proyectox.vip:8080/images/b1255d0b3da58a125efe2a57cc68e1fa.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S02E12
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23175.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S02E13" tvg-logo="http://tv.proyectox.vip:8080/images/193949fc1f54e1227ae7a8fb5903b3f5.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S02E13
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23176.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S02E14" tvg-logo="http://tv.proyectox.vip:8080/images/ec475c2d87272ac9a0a3107de0d474b4.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S02E14
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23177.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S02E15" tvg-logo="http://tv.proyectox.vip:8080/images/25d4bf695c8f6d4fc3975080828139e1.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S02E15
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23178.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S02E16" tvg-logo="http://tv.proyectox.vip:8080/images/e44ab8a67855f0529d49a78de6980c4f.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S02E16
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23179.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S02E17" tvg-logo="http://tv.proyectox.vip:8080/images/9a2f8b948c2e508a6b9c48d65fa7b83a.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S02E17
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23180.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S02E18" tvg-logo="http://tv.proyectox.vip:8080/images/4b8a074f7c0c0fc41a49151d8cae5824.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S02E18
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23181.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S02E19" tvg-logo="http://tv.proyectox.vip:8080/images/3084908b67d61b32e8b993fb245b3414.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S02E19
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23182.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S02E20" tvg-logo="http://tv.proyectox.vip:8080/images/4223a0fc291fcacaccc507fc9e1d5fdb.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S02E20
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23183.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S02E21" tvg-logo="http://tv.proyectox.vip:8080/images/f291323ed0621e74e69690fb2b9cc630.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S02E21
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23184.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S02E22" tvg-logo="http://tv.proyectox.vip:8080/images/93705d94006905b4b4428b3a6ec40d65.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S02E22
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23185.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S02E23" tvg-logo="http://tv.proyectox.vip:8080/images/208ddf7810cf1172f233f945ea381db5.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S02E23
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23186.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S02E24" tvg-logo="http://tv.proyectox.vip:8080/images/f6e4558b3b48d53d7135d27cebadcc55.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S02E24
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23187.mkv
+#EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S02E25" tvg-logo="http://tv.proyectox.vip:8080/images/972d71e1fd37fd958b93350eb821703a.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S02E25
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23188.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3wymoL9HYpllpFrcD8VCvemktGg.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E01
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194390.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k5U9vkpy31UiqCkEc6x6OPBBB0R.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E02
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194391.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/foMCHRzZVfCTvrmfWWeWViBzvZH.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E03
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194392.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7AxWD8EGwgurIeNoS40YidIlbcT.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E04
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194393.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xXIK0xhHMThQkSkbBMAznaUTubj.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E05
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194394.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p7iB7X4BBr1vxeIjfeIelKZWaeS.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E06
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194395.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ggoWW4AChFzqNkVNr941EhRqTiX.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E07
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194396.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6RmiWPTEzDIOLmGI3zYo2GqVeOW.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E08
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194397.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2oiKacR5YLtv7dr6lyjoyUif1Za.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E09
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194398.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rYa2K1q24GNb3dgAvgZm6K6OTzj.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E10
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194399.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dVRE3XvFfgm8BRww4AqxokPMds1.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E11
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194400.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/toPm43S9jRbpOnU6JetStwUTFj6.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E12
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194401.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5L3jkgKkzPvECLSiOxAqA4MIIiP.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E13
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194402.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wzimi19uWzAboYzDjYUDpdhEMUO.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E14
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194403.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hoZfRWj2ROpzPnuKf45CUPzCRQE.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E15
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194404.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bDM0qdyzYUMhNpIH9AUkz7okbRE.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E16
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194405.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7BMedKvP6i1wIK7vLgL3v2BnRHe.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E17
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194406.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/haxqbRAfpDuS9MIEBk9ToRLNuxt.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E18
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194407.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qpDxYXnn0ZkoLPz0lB6iQZVIkHM.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E19
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194408.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/f15D3bnszZigSKbc85wL8ItwLKn.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E20
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194409.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E21" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jhTrnQKXpc7rxDwM1Wm7ulKf71P.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E21
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194410.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oYPvSsCDALfVeQ5goo1aPibYiXm.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E22
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194411.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E23" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eLxlqoRzD7HPe8JgiJd5iGpXpaf.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E23
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194412.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E24" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zIG6nADGUqJYDBXEsDaYyzYjHgH.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E24
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194413.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E25" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wR1ss0SiN0EjKOPgrGfCm9FzdVD.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E25
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194414.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E26" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xNMW94wR8jfsXZbMK3XD2ftOUd0.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E26
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194415.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E27" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hiWLnViLZISiSWmMi5aLUcWz79M.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E27
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194416.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E28" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mPm5BPw4dujoEHZNjpYTUEBLBZz.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E28
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194417.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E29" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gjWLlxTUqzf7t4HsMQhUCxke5EW.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E29
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194418.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E30" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5sVDG2UKlryQ3YhAMzSHKwXE0nF.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E30
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194419.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E31" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AwgGz4NcjZEv65DoCx4sOoZ2hdn.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E31
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194420.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E32" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iWpee6FUvkhvA2ZQuWxRkwIltjy.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E32
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194421.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E33" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wbeKG5lUim0kUzygMojZ5XLH7ar.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E33
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194422.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E34" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vVKd4JzK1UV6sxuiPL28gZdtT4Q.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E34
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194423.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E35" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6CIaldfN1D3DyeqRELOaTgGlVLu.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E35
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194424.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E36" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kdpIM5MToGTQMwHCTpuMyabC7xu.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E36
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194425.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E37" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iKXFjdV8tmrQmqro2AsJ2e1AwjN.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E37
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194426.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E38" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uUIXH9nBl7HFoaomIlL4CTolq39.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E38
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194427.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E39" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vzNGwCOfpuytEmR2UO29trlodjy.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E39
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194428.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E40" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/g9yiVw2BHqThSeevyuKBoJrsTpM.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E40
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194429.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E41" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sduM7W14ngIFUMnXaWfjb96lv0I.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E41
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194430.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E42" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rAZeDUOFLQoLgEqcjvNoMy7lmpB.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E42
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194431.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E43" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/irunrX4hAbsTWUTZpWNJXg1Asbv.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E43
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194432.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E44" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lItVwAU21e8qp14AaulanGtkJDY.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E44
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194433.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E45" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pg4bblgq3ywpFOphH5tEerg7Tu8.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E45
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194434.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E46" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sBcwd2U4aVIGixTIuxjOe8QBDEY.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E46
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194435.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E47" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oZXG2hKiueV4A9RSbV6ZMNdhWyz.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E47
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194436.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E48" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/v1n7UJLQCDSZU6opoKi4pantkP.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E48
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194437.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E49" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mVTNtGCnwuE1ayDQ4YellOGAqZ.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E49
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194438.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E50" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/buHU8HMXtQIVirrrERclsvNhBkh.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E50
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194439.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E51" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kGNQcoL2zigPdrlDkZ40rh9tH95.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E51
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194440.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E52" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iB7beiAcT76F49mIjY81en0CLcx.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E52
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194441.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E53" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nhktJ4DxPVV8qMswwBg4GY9klZk.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E53
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194442.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E54" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5o3IoYM0iwz0Zy2AdU5tEf3h5Ic.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E54
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194443.mkv
+#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E55" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9BtySONZEZgXjj928CAolwN2tcD.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E55
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194444.mkv
+
+#EXTINF:-1 tvg-name="Los Caballeros del Zodiaco: Alma de Oro S01E01" tvg-logo="http://tv.proyectox.vip:8080/images/81254b2a94e9fefe40ebc4f46047a2dc.jpg" group-title="SERIES-ANIME",Los Caballeros del Zodiaco: Alma de Oro S01E01
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/28491.mkv
+#EXTINF:-1 tvg-name="Los Caballeros del Zodiaco: Alma de Oro S01E02" tvg-logo="http://tv.proyectox.vip:8080/images/3bf2bb66788eeb4e8046ffc13793dec5.jpg" group-title="SERIES-ANIME",Los Caballeros del Zodiaco: Alma de Oro S01E02
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/28492.mkv
+#EXTINF:-1 tvg-name="Los Caballeros del Zodiaco: Alma de Oro S01E03" tvg-logo="http://tv.proyectox.vip:8080/images/3f7da00f9b22d6e34f28b17b548ec085.jpg" group-title="SERIES-ANIME",Los Caballeros del Zodiaco: Alma de Oro S01E03
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/28493.mkv
+#EXTINF:-1 tvg-name="Los Caballeros del Zodiaco: Alma de Oro S01E04" tvg-logo="http://tv.proyectox.vip:8080/images/ecbee3a0ad5c6b382d256daf120a6f7f.jpg" group-title="SERIES-ANIME",Los Caballeros del Zodiaco: Alma de Oro S01E04
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/28494.mkv
+#EXTINF:-1 tvg-name="Los Caballeros del Zodiaco: Alma de Oro S01E05" tvg-logo="http://tv.proyectox.vip:8080/images/d00d12d8cef4f924045db965dc71b99d.jpg" group-title="SERIES-ANIME",Los Caballeros del Zodiaco: Alma de Oro S01E05
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/28495.mkv
+#EXTINF:-1 tvg-name="Los Caballeros del Zodiaco: Alma de Oro S01E06" tvg-logo="http://tv.proyectox.vip:8080/images/b205170d1d6be3222061ba9584f2f07f.jpg" group-title="SERIES-ANIME",Los Caballeros del Zodiaco: Alma de Oro S01E06
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/28496.mkv
+#EXTINF:-1 tvg-name="Los Caballeros del Zodiaco: Alma de Oro S01E07" tvg-logo="http://tv.proyectox.vip:8080/images/0b2aeba512a7958992ff85cc31ce3dc7.jpg" group-title="SERIES-ANIME",Los Caballeros del Zodiaco: Alma de Oro S01E07
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/28497.mkv
+#EXTINF:-1 tvg-name="Los Caballeros del Zodiaco: Alma de Oro S01E08" tvg-logo="http://tv.proyectox.vip:8080/images/1ca39238a3e527bc4c62bfc27661f227.jpg" group-title="SERIES-ANIME",Los Caballeros del Zodiaco: Alma de Oro S01E08
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/28498.mkv
+#EXTINF:-1 tvg-name="Los Caballeros del Zodiaco: Alma de Oro S01E09" tvg-logo="http://tv.proyectox.vip:8080/images/73785525fe7d232f6e22539ba30dde70.jpg" group-title="SERIES-ANIME",Los Caballeros del Zodiaco: Alma de Oro S01E09
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/28499.mkv
+#EXTINF:-1 tvg-name="Los Caballeros del Zodiaco: Alma de Oro S01E10" tvg-logo="http://tv.proyectox.vip:8080/images/c0eef12dad2738783412ab35b005291b.jpg" group-title="SERIES-ANIME",Los Caballeros del Zodiaco: Alma de Oro S01E10
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/28500.mkv
+#EXTINF:-1 tvg-name="Los Caballeros del Zodiaco: Alma de Oro S01E11" tvg-logo="http://tv.proyectox.vip:8080/images/571e682aa56ef683e45895a45ee665c3.jpg" group-title="SERIES-ANIME",Los Caballeros del Zodiaco: Alma de Oro S01E11
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/28501.mkv
+#EXTINF:-1 tvg-name="Los Caballeros del Zodiaco: Alma de Oro S01E12" tvg-logo="http://tv.proyectox.vip:8080/images/8188f2ed11a2b791a5b16f2075b25fea.jpg" group-title="SERIES-ANIME",Los Caballeros del Zodiaco: Alma de Oro S01E12
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/28502.mkv
+#EXTINF:-1 tvg-name="Los Caballeros del Zodiaco: Alma de Oro S01E13" tvg-logo="http://tv.proyectox.vip:8080/images/8954f789118116a93e4880d6a6fe2883.jpg" group-title="SERIES-ANIME",Los Caballeros del Zodiaco: Alma de Oro S01E13
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/28503.mkv
+#EXTINF:-1 tvg-name="Los Caballeros del Zodiaco: Saintia Sho S01E01" tvg-logo="http://tv.proyectox.vip:8080/images/e5d4efecb581f0c3bb57c5aabe759c48.jpg" group-title="SERIES-ANIME",Los Caballeros del Zodiaco: Saintia Sho S01E01
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/28481.mkv
+#EXTINF:-1 tvg-name="Los Caballeros del Zodiaco: Saintia Sho S01E02" tvg-logo="http://tv.proyectox.vip:8080/images/3f30f32430cec3d60bc1dd789fe22306.jpg" group-title="SERIES-ANIME",Los Caballeros del Zodiaco: Saintia Sho S01E02
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/28482.mkv
+#EXTINF:-1 tvg-name="Los Caballeros del Zodiaco: Saintia Sho S01E03" tvg-logo="http://tv.proyectox.vip:8080/images/f83708e8d1c408da7dba5748bef44350.jpg" group-title="SERIES-ANIME",Los Caballeros del Zodiaco: Saintia Sho S01E03
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/28483.mkv
+#EXTINF:-1 tvg-name="Los Caballeros del Zodiaco: Saintia Sho S01E04" tvg-logo="http://tv.proyectox.vip:8080/images/bfe3e45135b64a9e7ca57ebd5e65b175.jpg" group-title="SERIES-ANIME",Los Caballeros del Zodiaco: Saintia Sho S01E04
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/28484.mkv
+#EXTINF:-1 tvg-name="Los Caballeros del Zodiaco: Saintia Sho S01E05" tvg-logo="http://tv.proyectox.vip:8080/images/7c8c0ed4fbc887451abd20003dfba5c9.jpg" group-title="SERIES-ANIME",Los Caballeros del Zodiaco: Saintia Sho S01E05
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/28485.mkv
+#EXTINF:-1 tvg-name="Los Caballeros del Zodiaco: Saintia Sho S01E06" tvg-logo="http://tv.proyectox.vip:8080/images/a3d42d5ad1b157a874505f10848dd620.jpg" group-title="SERIES-ANIME",Los Caballeros del Zodiaco: Saintia Sho S01E06
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/28486.mkv
+#EXTINF:-1 tvg-name="Los Caballeros del Zodiaco: Saintia Sho S01E07" tvg-logo="http://tv.proyectox.vip:8080/images/723e614c2d134d3f4430a1f8221d3b05.jpg" group-title="SERIES-ANIME",Los Caballeros del Zodiaco: Saintia Sho S01E07
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/28487.mkv
+#EXTINF:-1 tvg-name="Los Caballeros del Zodiaco: Saintia Sho S01E08" tvg-logo="http://tv.proyectox.vip:8080/images/670f6d560479585fb002a4d15b3dc944.jpg" group-title="SERIES-ANIME",Los Caballeros del Zodiaco: Saintia Sho S01E08
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/28488.mkv
+#EXTINF:-1 tvg-name="Los Caballeros del Zodiaco: Saintia Sho S01E09" tvg-logo="http://tv.proyectox.vip:8080/images/a27cc85e08e96ccedbdbccc97475a5b3.jpg" group-title="SERIES-ANIME",Los Caballeros del Zodiaco: Saintia Sho S01E09
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/28489.mkv
+#EXTINF:-1 tvg-name="Los Caballeros del Zodiaco: Saintia Sho S01E10" tvg-logo="http://tv.proyectox.vip:8080/images/5a6cade286e172167007bace7b3961a1.jpg" group-title="SERIES-ANIME",Los Caballeros del Zodiaco: Saintia Sho S01E10
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/28490.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S01E01" tvg-logo="http://tv.proyectox.vip:8080/images/58d0cae8c90fdc6bdb8a81a87c38192b.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S01E01
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27587.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S01E02" tvg-logo="http://tv.proyectox.vip:8080/images/119fb52f07db8d4efe4a4c0539cb98e2.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S01E02
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27588.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S01E03" tvg-logo="http://tv.proyectox.vip:8080/images/ae74095cef6b9973100911e8d0d12679.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S01E03
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27589.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S01E04" tvg-logo="http://tv.proyectox.vip:8080/images/5584f4c1f9cc697f1b96438813ae26c2.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S01E04
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27590.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S01E05" tvg-logo="http://tv.proyectox.vip:8080/images/e795e556b767b4dd86fd36f24548d529.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S01E05
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27591.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S01E06" tvg-logo="http://tv.proyectox.vip:8080/images/600e4e453c15356d37bd398e966f2522.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S01E06
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27593.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S01E07" tvg-logo="http://tv.proyectox.vip:8080/images/0177b27d6a8acaf7cd964b64d3db94ab.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S01E07
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27594.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S01E08" tvg-logo="http://tv.proyectox.vip:8080/images/07c4ea40a5282f8cb9def51f973fc9b6.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S01E08
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27595.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S01E09" tvg-logo="http://tv.proyectox.vip:8080/images/6885b9dde94407c2f6d6ff97250855da.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S01E09
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27596.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S01E10" tvg-logo="http://tv.proyectox.vip:8080/images/a39ffd885d28874a10821c2b5cfe9a5f.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S01E10
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27597.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S01E11" tvg-logo="http://tv.proyectox.vip:8080/images/8c69875f34bf68c2ba46cd1da9026fe2.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S01E11
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27598.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S01E12" tvg-logo="http://tv.proyectox.vip:8080/images/2faf5e2f29295725caafc8ae6901fb88.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S01E12
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27599.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S01E13" tvg-logo="http://tv.proyectox.vip:8080/images/85801700f2491cb87e63b43256743afb.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S01E13
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27600.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S01E14" tvg-logo="http://tv.proyectox.vip:8080/images/7f5190363283e8a694780fefde36f813.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S01E14
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27602.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S01E15" tvg-logo="http://tv.proyectox.vip:8080/images/b5c36fdac46148401ccae5815b9cd384.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S01E15
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27603.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S01E16" tvg-logo="http://tv.proyectox.vip:8080/images/88876745b213513b5c4d6b07f2627898.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S01E16
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27604.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S01E17" tvg-logo="http://tv.proyectox.vip:8080/images/da6becd9172a41e7b9757981d4d887f5.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S01E17
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27605.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S01E18" tvg-logo="http://tv.proyectox.vip:8080/images/647a6818e894b65342e3a1d705ceb8c5.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S01E18
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27606.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S01E19" tvg-logo="http://tv.proyectox.vip:8080/images/52dea9c1cc0d58975891e2e0e27df82b.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S01E19
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27607.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S01E20" tvg-logo="http://tv.proyectox.vip:8080/images/479f885aa224b7c8fc39bb6161c6a359.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S01E20
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27608.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S01E21" tvg-logo="http://tv.proyectox.vip:8080/images/0937d4bd991ad4b961242eb32dcda6c9.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S01E21
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27610.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S01E22" tvg-logo="http://tv.proyectox.vip:8080/images/5c75e76e8339ade5e89033d2e1366356.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S01E22
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27611.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S01E23" tvg-logo="http://tv.proyectox.vip:8080/images/59fe83ee037b1d2b78c96e2fb4b338d6.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S01E23
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27612.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S01E24" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S01E24
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27613.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S01E25" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S01E25
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27614.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S01E26" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S01E26
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27615.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S01E27" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S01E27
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27616.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E01" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E01
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27635.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E02" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E02
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27636.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E03" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E03
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27637.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E04" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E04
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27638.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E05" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E05
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27639.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E06" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E06
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27640.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E07" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E07
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27641.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E08" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E08
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27642.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E09" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E09
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27643.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E10" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E10
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27644.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E11" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E11
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27645.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E12" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E12
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27646.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E13" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E13
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27648.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E14" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E14
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27649.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E15" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E15
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27650.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E16" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E16
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27651.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E17" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E17
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27652.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E18" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E18
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27653.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E19" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E19
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27654.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E20" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E20
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27656.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E21" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E21
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27657.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E22" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E22
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27658.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E23" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E23
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27659.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E24" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E24
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27660.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E25" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E25
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27661.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E26" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E26
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27662.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E27" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E27
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27664.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E28" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E28
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27665.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E29" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E29
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27666.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E30" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E30
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27667.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E31" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E31
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27668.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E32" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E32
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27669.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E33" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E33
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27670.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E34" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E34
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27671.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S02E35" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S02E35
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27672.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E01" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E01
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27689.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E02" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E02
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27691.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E03" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E03
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27692.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E04" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E04
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27693.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E05" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E05
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27694.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E06" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E06
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27695.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E07" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E07
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27696.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E08" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E08
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27697.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E09" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E09
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27698.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E10" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E10
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27699.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E11" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E11
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27700.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E12" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E12
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27701.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E13" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E13
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27702.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E14" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E14
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27703.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E15" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E15
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27704.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E16" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E16
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27705.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E17" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E17
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27706.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E18" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E18
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27707.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E19" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E19
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27708.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E20" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E20
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27709.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E21" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E21
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27710.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E22" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E22
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27711.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E23" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E23
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27712.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E24" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E24
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27713.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E25" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E25
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27714.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E26" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E26
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27715.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E27" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E27
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27716.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E28" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E28
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27718.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E29" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E29
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27719.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E30" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E30
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27720.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E31" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E31
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27721.mkv
+#EXTINF:-1 tvg-name="Rurouni Kenshin S03E32" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E32
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27722.mkv
+
+#EXTINF:-1 tvg-name="Slam Dunk S01E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/i2TH1xoyz3Q09ubl3FZfsQSSpzg.jpg" group-title="SERIES-ANIME",Slam Dunk S01E01
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97355.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kOb1vsckvHMoSWHjnglBvz8VMyZ.jpg" group-title="SERIES-ANIME",Slam Dunk S01E02
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97356.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/r0AaYwGfbqT6923A2HJ52fKZ3fw.jpg" group-title="SERIES-ANIME",Slam Dunk S01E03
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97357.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vxvkzNVmW8K4jEPJiPAFlS65afZ.jpg" group-title="SERIES-ANIME",Slam Dunk S01E04
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97358.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zN0Fu0irvo7YnGYUAp0p8MtQpBQ.jpg" group-title="SERIES-ANIME",Slam Dunk S01E05
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97359.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pDHTJ8t5iczSxUUZXkz57YS48wm.jpg" group-title="SERIES-ANIME",Slam Dunk S01E06
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97360.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pDHTJ8t5iczSxUUZXkz57YS48wm.jpg" group-title="SERIES-ANIME",Slam Dunk S01E06
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97361.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zQ8LzJR3VtAzIoZYh8nQZwv1zyX.jpg" group-title="SERIES-ANIME",Slam Dunk S01E07
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97362.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/caPOdGlwGSiNPdKy8gHyBisqDfA.jpg" group-title="SERIES-ANIME",Slam Dunk S01E08
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97363.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nR64vZyG5jAQQQXguRxuTMhp9jn.jpg" group-title="SERIES-ANIME",Slam Dunk S01E09
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97364.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hPFaHU7t51aVrJts5uBtZHdoYg9.jpg" group-title="SERIES-ANIME",Slam Dunk S01E10
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97365.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E100" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gkYVh0OuqC7bADGgkWwH9eFRjx1.jpg" group-title="SERIES-ANIME",Slam Dunk S01E100
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97455.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E101" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o4rnQI85QOP2LMRJAaNvEQRBKnV.jpg" group-title="SERIES-ANIME",Slam Dunk S01E101
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97456.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wPhhpgtuPKXZYZsMpP1VeOHFpsP.jpg" group-title="SERIES-ANIME",Slam Dunk S01E11
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97366.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8pt9CBtGc07TVuUsYKBEbPxNUj9.jpg" group-title="SERIES-ANIME",Slam Dunk S01E12
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97367.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hBryawRDPICTh2jW5mmGrDnSvl7.jpg" group-title="SERIES-ANIME",Slam Dunk S01E13
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97368.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rAuhCyH5KRYt5hwYzUOzpmDGFb4.jpg" group-title="SERIES-ANIME",Slam Dunk S01E14
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97369.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bKAYBBnvbEbnmktGrreinpBQ0lA.jpg" group-title="SERIES-ANIME",Slam Dunk S01E15
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97370.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5QWR2KSuD1vIwvSealXkYHHYmtm.jpg" group-title="SERIES-ANIME",Slam Dunk S01E16
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97371.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zKyjYnYuIONR7vjFCdi266gLKRs.jpg" group-title="SERIES-ANIME",Slam Dunk S01E17
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97372.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rQhCXkysT7kOGrpbNjVIAjNIigY.jpg" group-title="SERIES-ANIME",Slam Dunk S01E18
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97373.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n3GORsJvxB7W4m7adHxq3dZ540s.jpg" group-title="SERIES-ANIME",Slam Dunk S01E19
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97374.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pLTyDKGwuix9rdFEhqoR7NP62um.jpg" group-title="SERIES-ANIME",Slam Dunk S01E20
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97375.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E21" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/j6RhvciOlc27axfZ5OhlWpxEjC1.jpg" group-title="SERIES-ANIME",Slam Dunk S01E21
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97376.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z8pCydYzoISk3hUCdGY4IaQXpxl.jpg" group-title="SERIES-ANIME",Slam Dunk S01E22
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97377.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E23" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oDQYpWuRdYoGWXSxOPanu71dOv9.jpg" group-title="SERIES-ANIME",Slam Dunk S01E23
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97378.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E24" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rZwGMbRCtNz2YmXor8KpU6exDMv.jpg" group-title="SERIES-ANIME",Slam Dunk S01E24
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97379.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E25" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/A6aBs0WOhV7XNNSu5IlpOoHYWll.jpg" group-title="SERIES-ANIME",Slam Dunk S01E25
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97380.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E26" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5DAmnPhjCcZUKt7smu8LlAt1Dnu.jpg" group-title="SERIES-ANIME",Slam Dunk S01E26
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97381.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E27" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xcTbl5C1i2EI7rGWhMDfwt5cvNR.jpg" group-title="SERIES-ANIME",Slam Dunk S01E27
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97382.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E28" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h7jmUTCDWxOlF7mzT8bsGN8NdNn.jpg" group-title="SERIES-ANIME",Slam Dunk S01E28
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97383.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E29" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yjB8JKQTIhPdBqJNQk0zFf5T1nC.jpg" group-title="SERIES-ANIME",Slam Dunk S01E29
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97384.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E30" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ihB46HR0PPQT9XnxMeoyL55H47W.jpg" group-title="SERIES-ANIME",Slam Dunk S01E30
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97385.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E31" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eQR6IE1CaHw2hVXN6efrUv7RlbO.jpg" group-title="SERIES-ANIME",Slam Dunk S01E31
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97386.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E32" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fIcQ2oOqPjHaWrAYVM7fvG3D5EF.jpg" group-title="SERIES-ANIME",Slam Dunk S01E32
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97387.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E33" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nP0VhVJhIo3xTVNJW36kSokOLA6.jpg" group-title="SERIES-ANIME",Slam Dunk S01E33
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97388.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E34" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yDMwg3oBluFRS3XcEhZOodEWuTY.jpg" group-title="SERIES-ANIME",Slam Dunk S01E34
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97389.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E35" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tjXZhXIpPmVw71twHsUxwgZYQgN.jpg" group-title="SERIES-ANIME",Slam Dunk S01E35
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97390.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E36" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k70H7lHc0NilYN04W4KDQYi9PWD.jpg" group-title="SERIES-ANIME",Slam Dunk S01E36
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97391.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E37" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sYnVDk7skR1XY4Pw74vJ0MfpFMR.jpg" group-title="SERIES-ANIME",Slam Dunk S01E37
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97392.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E38" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iqI6QTiaFAVoj7M5qHzzrHBQlC.jpg" group-title="SERIES-ANIME",Slam Dunk S01E38
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97393.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E39" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nxsDyMuDFz4Ys4e69yy1jTlj0Hk.jpg" group-title="SERIES-ANIME",Slam Dunk S01E39
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97394.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E40" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qWiA1TANxjQMD1aWwpxVSaG4CKR.jpg" group-title="SERIES-ANIME",Slam Dunk S01E40
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97395.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E41" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/u1ZkSdGFkrwOQUEmvXTIbBzE1uM.jpg" group-title="SERIES-ANIME",Slam Dunk S01E41
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97396.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E42" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cpvtB0FMoG1To9pdyASs8v7HweP.jpg" group-title="SERIES-ANIME",Slam Dunk S01E42
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97397.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E43" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wp2jO3cLi58gtVdKMuSxIaRiJJf.jpg" group-title="SERIES-ANIME",Slam Dunk S01E43
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97398.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E44" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vWDrKXsFlmqHjuN8AC2YW5vfsXv.jpg" group-title="SERIES-ANIME",Slam Dunk S01E44
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97399.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E45" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/37gGkIjSBguLFrYCvy6dYKPBYAe.jpg" group-title="SERIES-ANIME",Slam Dunk S01E45
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97400.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E46" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vPyKvr3lhfJAiEQjOhYVZJXz0GF.jpg" group-title="SERIES-ANIME",Slam Dunk S01E46
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97401.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E47" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hcR64AqWaEtoIc9YcxFHw4GsLB3.jpg" group-title="SERIES-ANIME",Slam Dunk S01E47
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97402.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E48" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uDERR7OBHOAbrYUd4uGTotpojHn.jpg" group-title="SERIES-ANIME",Slam Dunk S01E48
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97403.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E49" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2v6LPI4VgtFcTLipaM5z7NnS3Xa.jpg" group-title="SERIES-ANIME",Slam Dunk S01E49
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97404.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E50" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/f2jbE69zT0mj1ntO59gl6zNGHYF.jpg" group-title="SERIES-ANIME",Slam Dunk S01E50
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97405.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E51" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bhuzurqnGLMmiwVBDNOGQZG22MG.jpg" group-title="SERIES-ANIME",Slam Dunk S01E51
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97406.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E52" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w3aNcS6DOzZthCOhLUn6DBjxlSn.jpg" group-title="SERIES-ANIME",Slam Dunk S01E52
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97407.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E53" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/azXBrSOadjvUvoRzd0w0FKh6EEt.jpg" group-title="SERIES-ANIME",Slam Dunk S01E53
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97408.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E54" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6GkBICuxmYx17dgnWC8o2bEDw6a.jpg" group-title="SERIES-ANIME",Slam Dunk S01E54
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97409.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E55" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nJIwN9bojI4HAhpT1QqipqA1BAD.jpg" group-title="SERIES-ANIME",Slam Dunk S01E55
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97410.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E56" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nJIwN9bojI4HAhpT1QqipqA1BAD.jpg" group-title="SERIES-ANIME",Slam Dunk S01E56
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97411.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E57" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kMDQSyxYRq5O5eeGPPJPZAQbeZo.jpg" group-title="SERIES-ANIME",Slam Dunk S01E57
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97412.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E58" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1zoOtrl6u3EVT4jzPArqfJ0DBlz.jpg" group-title="SERIES-ANIME",Slam Dunk S01E58
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97413.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E59" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o8pBs9RAhpZUFs5oryXkatNVjWz.jpg" group-title="SERIES-ANIME",Slam Dunk S01E59
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97414.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E60" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yudmesq6eWji19vF62fEDTVqPnb.jpg" group-title="SERIES-ANIME",Slam Dunk S01E60
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97415.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E61" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/i950j665r3aIsYozPZv399qSQN8.jpg" group-title="SERIES-ANIME",Slam Dunk S01E61
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97416.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E62" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4nSpnfGpRddkBrJXG7O7d53VeUN.jpg" group-title="SERIES-ANIME",Slam Dunk S01E62
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97417.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E63" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hYUEAI1obUu7B87rOXiqmpZ1RB6.jpg" group-title="SERIES-ANIME",Slam Dunk S01E63
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97418.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E64" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kYV97gTkRzg5P1JbMb72UK8DSik.jpg" group-title="SERIES-ANIME",Slam Dunk S01E64
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97419.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E65" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/d1DtKxXyqhx70gXHyG6qX8H0GY1.jpg" group-title="SERIES-ANIME",Slam Dunk S01E65
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97420.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E66" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hrvBkykdx0v50MyUjIXoq9S9Usq.jpg" group-title="SERIES-ANIME",Slam Dunk S01E66
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97421.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E67" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oGOS8G1IOT8USIZknH6cApidk27.jpg" group-title="SERIES-ANIME",Slam Dunk S01E67
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97422.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E68" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yN0BcdYy6iLYnI8O2c5pYZwcIhz.jpg" group-title="SERIES-ANIME",Slam Dunk S01E68
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97423.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E69" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dZVDwPvcVEoNl4GNrGcPcKfI4ws.jpg" group-title="SERIES-ANIME",Slam Dunk S01E69
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97424.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E70" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dE9H31b091Ah8yiCixI0nbqaHPk.jpg" group-title="SERIES-ANIME",Slam Dunk S01E70
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97425.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E71" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xcY9EQdGhumFSt44B9owzQUQbj9.jpg" group-title="SERIES-ANIME",Slam Dunk S01E71
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97426.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E72" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nKOUdIzI3spHMPz5LLFk4HwZotJ.jpg" group-title="SERIES-ANIME",Slam Dunk S01E72
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97427.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E73" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iVkzQeP4Qi3JubapsZQSo31yrzO.jpg" group-title="SERIES-ANIME",Slam Dunk S01E73
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97428.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E74" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zvQoLGv0hHRfl7VHcqSBj24mkH7.jpg" group-title="SERIES-ANIME",Slam Dunk S01E74
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97429.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E75" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iizYeWwrVhvLRDmgZ1PGP0PVrBu.jpg" group-title="SERIES-ANIME",Slam Dunk S01E75
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97430.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E76" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ycYwtkAuZx1I9LCzFlXRES4lEOX.jpg" group-title="SERIES-ANIME",Slam Dunk S01E76
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97431.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E77" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jG8MvopXcERV4QPouVAQ5YeC6kd.jpg" group-title="SERIES-ANIME",Slam Dunk S01E77
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97432.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E78" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iP6EO3mRRHEZRAIBuRU6CLz5D7U.jpg" group-title="SERIES-ANIME",Slam Dunk S01E78
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97433.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E79" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mLqZRYTxS7HfBxGh5xYmyN63scv.jpg" group-title="SERIES-ANIME",Slam Dunk S01E79
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97434.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E80" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7w3DVQdtwWnzcaQivHCS6RhUjXR.jpg" group-title="SERIES-ANIME",Slam Dunk S01E80
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97435.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E81" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kArf6tFk76DaJajtAhkU6e2aGp.jpg" group-title="SERIES-ANIME",Slam Dunk S01E81
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97436.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E82" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kHgaOwLLwb1mBrrHyMBPCjV96eJ.jpg" group-title="SERIES-ANIME",Slam Dunk S01E82
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97437.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E83" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nGVsy7dtyd6H8oT7RHCi8eOJtPr.jpg" group-title="SERIES-ANIME",Slam Dunk S01E83
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97438.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E84" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qu690lbilZtvyNF2gctVQbSqAy6.jpg" group-title="SERIES-ANIME",Slam Dunk S01E84
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97439.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E85" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/adlvSqmxVj9hGYFTUFFc6cwzLdr.jpg" group-title="SERIES-ANIME",Slam Dunk S01E85
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97440.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E86" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/QaGaDKCneEYBtBkI6w6sVSmbAn.jpg" group-title="SERIES-ANIME",Slam Dunk S01E86
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97441.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E87" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rvvqYJf8o8zT5SFnRW3EGd5FIkB.jpg" group-title="SERIES-ANIME",Slam Dunk S01E87
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97442.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E88" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/v7Sk3nCPkm9BmmTKnORoN0IUF6f.jpg" group-title="SERIES-ANIME",Slam Dunk S01E88
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97443.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E89" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l1XJbe9HFwdbPsQ3oVEGjryRgPY.jpg" group-title="SERIES-ANIME",Slam Dunk S01E89
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97444.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E90" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/d2bnv4kRFMUhkZmSksw8csiXnEU.jpg" group-title="SERIES-ANIME",Slam Dunk S01E90
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97445.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E91" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xQMfr6U8mwVaCGVFxu1I3NaKuYY.jpg" group-title="SERIES-ANIME",Slam Dunk S01E91
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97446.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E92" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4ZeOGHJXJevJGxGGmhH1023fBuH.jpg" group-title="SERIES-ANIME",Slam Dunk S01E92
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97447.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E93" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ufVVRbbBMnbrWcuu6WD9ZPhNPUX.jpg" group-title="SERIES-ANIME",Slam Dunk S01E93
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97448.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E94" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9tKTvCXZ1VwlxR7Aygob64KKumR.jpg" group-title="SERIES-ANIME",Slam Dunk S01E94
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97449.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E95" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2zI6NIekmC4lR9la9jgOqIr6uNt.jpg" group-title="SERIES-ANIME",Slam Dunk S01E95
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97450.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E96" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/j71pMoZslZLrAEInxrsnxLftrnp.jpg" group-title="SERIES-ANIME",Slam Dunk S01E96
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97451.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E97" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mmJrw6fRatM9UZFcli48hQhwjU4.jpg" group-title="SERIES-ANIME",Slam Dunk S01E97
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97452.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E98" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4ev6blkUKsWdt2AQrBj9Fj0g1Wi.jpg" group-title="SERIES-ANIME",Slam Dunk S01E98
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97453.mkv
+#EXTINF:-1 tvg-name="Slam Dunk S01E99" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uvqKyVW9BGfYCxeyug4bhesaEKg.jpg" group-title="SERIES-ANIME",Slam Dunk S01E99
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97454.mkv
+
+#EXTINF:-1 tvg-name="The Last of Us (2023) S01E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3VeY1k8wFyhcrMyQ8jpGegh9beU.jpg" group-title="SERIES-CIENCIA FICCION",The Last of Us (2023) S01E01
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/117814.mkv
+#EXTINF:-1 tvg-name="The Last of Us (2023) S01E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vGf7chl6XL7o3yYc8A5m3kjz8px.jpg" group-title="SERIES-CIENCIA FICCION",The Last of Us (2023) S01E02
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/117815.mkv
+#EXTINF:-1 tvg-name="The Last of Us (2023) S01E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fmaiMjbLXaeRyq2so0EXf3hrpyc.jpg" group-title="SERIES-CIENCIA FICCION",The Last of Us (2023) S01E03
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/117816.mkv
+#EXTINF:-1 tvg-name="The Last of Us (2023) S01E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5qD8lxWBj1K4MbpsOHd4f5ijTDW.jpg" group-title="SERIES-CIENCIA FICCION",The Last of Us (2023) S01E04
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/117817.mkv
+#EXTINF:-1 tvg-name="The Last of Us (2023) S01E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ztzxqW4IAVQRVimxhIfryP4CuI9.jpg" group-title="SERIES-CIENCIA FICCION",The Last of Us (2023) S01E05
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/117818.mkv
+#EXTINF:-1 tvg-name="The Last of Us (2023) S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zW9AIy0PVhYfmukqBcUvlvi4mKc.jpg" group-title="SERIES-CIENCIA FICCION",The Last of Us (2023) S01E06
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/117819.mkv
+#EXTINF:-1 tvg-name="The Last of Us (2023) S01E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oNyC68bnOoVAiJnKVsRNY9YDbl6.jpg" group-title="SERIES-CIENCIA FICCION",The Last of Us (2023) S01E07
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/117820.mkv
+#EXTINF:-1 tvg-name="The Last of Us (2023) S01E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iNbhbEOt1KAeqr5iyL9QOAZzgzT.jpg" group-title="SERIES-CIENCIA FICCION",The Last of Us (2023) S01E08
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/117821.mkv
+#EXTINF:-1 tvg-name="The Last of Us (2023) S01E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4WZ9E8IGl9tkka9JPh325Lc1kfh.jpg" group-title="SERIES-CIENCIA FICCION",The Last of Us (2023) S01E09
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/117822.mkv
+#EXTINF:-1 tvg-name="The Last of Us (2023) S02E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/i8lsfJzt7buKLotPwCTBQyuPavN.jpg" group-title="SERIES-CIENCIA FICCION",The Last of Us (2023) S02E01
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/117823.mkv
+#EXTINF:-1 tvg-name="The Last of Us (2023) S02E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y5hH64UU5QSbsVOarLsdk0sD5Rm.jpg" group-title="SERIES-CIENCIA FICCION",The Last of Us (2023) S02E02
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/117824.mkv
+#EXTINF:-1 tvg-name="The Last of Us (2023) S02E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yYxtVmduEAJWPyckZv4rqqinvoe.jpg" group-title="SERIES-CIENCIA FICCION",The Last of Us (2023) S02E03
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/117845.mkv
+#EXTINF:-1 tvg-name="The Last of Us (2023) S02E04" tvg-logo="https://image.tmdb.org/t/p/w300/hI5PALWKjn9DeyQkAiObJwzSeOz.jpg" group-title="SERIES-CIENCIA FICCION",The Last of Us (2023) S02E04
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/119059.mkv
+#EXTINF:-1 tvg-name="The Last of Us (2023) S02E05" tvg-logo="https://image.tmdb.org/t/p/w300/o79Zkjoe2bNKslh8Dr7mcm8gyg.jpg" group-title="SERIES-CIENCIA FICCION",The Last of Us (2023) S02E05
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/121662.mkv
+#EXTINF:-1 tvg-name="The Last of Us (2023) S02E06" tvg-logo="https://image.tmdb.org/t/p/w300/iyqiOrn1253erbEpX9UeSPYXhTh.jpg" group-title="SERIES-CIENCIA FICCION",The Last of Us (2023) S02E06
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/124191.mkv
+#EXTINF:-1 tvg-name="The Last of Us (2023) S02E07" tvg-logo="https://image.tmdb.org/t/p/w300/4IZqCZRmBq9LifHFQkYA1QqqE0x.jpg" group-title="SERIES-CIENCIA FICCION",The Last of Us (2023) S02E07
+http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/125189.mkv
