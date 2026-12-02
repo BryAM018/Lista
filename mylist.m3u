@@ -66,8 +66,6 @@ http://15.204.246.24:8080/ComedyCentralHD/index.m3u8
 http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
 #EXTINF:-1 tvg-id="CostaRicaChannel.cr@SD" tvg-name="CR | Costa Rica Channel" tvg-logo="https://i.imgur.com/N4pFVVF.png" group-title="COSTA RICA",Costa Rica Channel 
 https://video0.rogohosting.com:19360/8006/8006.m3u8
-#EXTINF:-1 tvg-id="DePeliculaLatinAmerica.mx@SD" tvg-name="CINE | DE PELÍCULA PLUS" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/De-Pelicula-Plus-Logo.png" group-title="MEXICO",De Pelicula Latin America (1080p)
-http://15.204.196.147:22880/RECEPCION-DPELICULA-LATAM-FHD/video.m3u8
 #EXTINF:-1 tvg-id="DHE.us@SD" tvg-name="DHE " tvg-logo="https://iconape.com/wp-content/png_logo_vector/canal-dhe-logo.png" group-title="USA",DHE
 http://15.204.246.24:8080/DHEHD/index.m3u8
 #EXTINF:-1 tvg-id="DHE.us@SD" tvg-name="DHE" tvg-logo="https://i.ibb.co/MBvTm7y/dhe.png" group-title="USA",DHE (1080p)
@@ -84,8 +82,6 @@ http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
 http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryWorld.us@LatinAmerica" tvg-name="Discovery World " tvg-logo="https://i.ibb.co/D9TxF6V/discworsd.png" group-title="LATINO",Discovery World Brazil (720p)
 http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8
-#EXTINF:-1 tvg-id="DSports2.us@Panregional" tvg-name="Dspօrts 2" tvg-logo="https://i.ibb.co/DPmxTJ2x/d2.jpg" group-title="USA",DSports 2
-http://45.134.141.161:2200/ARG/DTV_SP2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="DW.de@Espanol" tvg-name="DW Español" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="MEXICO",DW Espanol
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
 #EXTINF:-1 tvg-id="Ecuavisa.ec@Guayaquil" tvg-name="Ecuavisa [Gquil]"  tvg-logo="https://i.ibb.co/xDQ0sKg/ecuavisa.png" group-title="ECUADOR",Ecuavisa Guayaquil
@@ -94,39 +90,18 @@ https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8
 https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
 #EXTINF:-1 tvg-id="ElNueve.ar@SD" tvg-name="ARG | El Nueve" tvg-logo="https://i.imgur.com/cJHP7bU.png" group-title="ARGENTINA",El Nueve 
 http://15.204.246.24:8080/elnueveHD/index.m3u8
+#EXTINF:-1 tvg-id="EnerGeek.cl@HD" tvg-name="EnerGeek (720p)" tvg-logo="https://cdn.energeek.cl/logos/Marca-512.png" group-title="ANGUILLA",EnerGeek (1080p)
+https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=IPTVgh26
 #EXTINF:-1 tvg-id="EstrellaTV.us@SD" tvg-name="EN | ESTRELLA TV" tvg-logo="https://i.imgur.com/IZxjnyp.png" group-title="USA",Estrella TV (1080p)
 https://estrellatv-oando.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="EstrellaTV.us@SD" tvg-name="ESTRELLA TV " tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/Estrella_TV_-_2009_Logo.png" group-title="USA",Estrella TV East (1080p)
 https://estrellatv-roku.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ESPNLatinAmerica.us@Mexico" tvg-name="ESPN 1 " tvg-logo="https://i.pinimg.com/originals/94/07/fa/9407fa33a1873b022ed3169d51ea6aff.png" group-title="MEXICO",ESPN Latin America Mexico (1080p)
 http://168.228.44.241:9997/play/a06p/index.m3u8
-#EXTINF:-1 tvg-id="ESPN3LatinAmerica.us@South" tvg-name="DEP | ESPN 3 FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/51/ESPN3_Logo.png" group-title="DEPORTES",ESPN 3 Latin America (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-https://360tv-live1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8
-#EXTINF:-1 tvg-id="ESPN4LatinAmerica.us@South" tvg-name="DEP | ESPN 4 FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/1200px-ESPN_4_logo.svg.png" group-title="DEPORTES",ESPN 4 Latin America (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-https://360tv-live1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8
-#EXTINF:-1 tvg-id="ESPN5LatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/1024px-ESPN_5_logo.svg.png" group-title="DEPORTES",ESPN 5 Latin America (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-https://360tv-live1.boldmss.com/ESPN_5/ESPN_5.isml/ESPN_5.m3u8
-#EXTINF:-1 tvg-id="ESPN6LatinAmerica.us@SD",ESPN 6 Latin America (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-https://360tv-live1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8
-#EXTINF:-1 tvg-id="ESPN7LatinAmerica.us@SD",ESPN 7 Latin America (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-https://360tv-live1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8
-#EXTINF:-1 tvg-id="ESPNPremium.ar@SD" tvg-name="ESPN PREMIUM | AR" tvg-logo="https://cdn.storage.foromedios.com/monthly_2022_05/large_es.png.aa439426a82c10606ef062d67bd99b89.png" group-title="ARGENTINA",ESPN Premium
-http://45.134.141.161:2200/ARG/ESPN_Premium_Argentina_HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="FoxSports1.us@HD" tvg-name="USA: FOX SPORTS 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e5/Fox_Sports_Netherlands_Logo.png" group-title="USA",FOX Sports
 https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8
 #EXTINF:-1 tvg-id="FOXCentral.mx@CostaRica",FOX Central (1080p)
 http://181.78.106.127:5000/play/a009/index.m3u8
-#EXTINF:-1 tvg-id="Golden.mx@Panregional" tvg-id="" tvg-name="GOLDEN" tvg-logo="http://www.tmsimg.com/assets/s50709_ll_h3_aa.png" group-title="MEXICO",Golden (1080p)
-http://15.204.196.147:22880/RECEPCION-GOLDEN_LAT-FHD/video.m3u8
-#EXTINF:-1 tvg-id="GoldenPremier.mx@SD" tvg-name="Golden Premiere" tvg-logo="https://static.wikia.nocookie.net/doblaje/images/b/b9/Golden_Premier_LA_2020.png/revision/latest?cb=20210112175406&path-prefix=es" group-title="MEXICO",Golden Premier (1080p)
-http://200.57.28.141:8540/play/a0ln
-#EXTINF:-1 tvg-id="GoldenPremier2.mx@SD" tvg-name="Golden Premiere 2" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/90/Golden_Premier_2_2020.png/revision/latest?cb=20201201141739&path-prefix=es" group-title="MEXICO",Golden Premier 2 (1080p)
-http://200.57.28.141:8540/play/a0lo
 #EXTINF:-1 tvg-id="HBOLatinAmerica.us@SD" tvg-name="HBO " tvg-logo="https://assets.stickpng.com/images/6132214100feb70004beb7ca.png" group-title="USA",HBO Latin America (720p)
 http://15.204.246.24:8080/HBOHD/index.m3u8
 #EXTINF:-1 tvg-id="HBO2LatinAmerica.us@HD" tvg-name="HBO 2 HD" tvg-logo="https://i.ibb.co/KV2tjc7/hbo2.png" group-title="LATINO",HBO 2 Latin America HD (720p)
@@ -149,7 +124,7 @@ http://190.93.224.42/HISTORY/index.m3u8
 http://181.225.190.242:8000/play/a023
 #EXTINF:-1 tvg-id="HolaTVLatinAmerica.us@SD" tvg-name="Hola TV" tvg-logo="https://i.postimg.cc/W18XTkhW/images-q-tbn-ANd9Gc-SB7ds-4Mo-ezx-SSy-Id-NBMN4Ozp691gqj-Ftv-Q-s.png" group-title="USA",Hola! TV Latin America (1080p)
 http://15.204.246.24:8080/HOLATVHD/index.m3u8
-#EXTINF:-1 tvg-id="JuntosTV.pe@SD" tvg-name="PE || Juntօֆ ȶʋ" tvg-logo="https://i.ibb.co/sdfG1CfB/JUNTOS.png" group-title="PERU",Juntos TV (576p)
+#EXTINF:-1 tvg-id="JuntosTV.pe@SD" tvg-name="PE | Juntօs ȶʋ" tvg-logo="https://i.ibb.co/sdfG1CfB/JUNTOS.png" group-title="PERU",Juntos TV (576p)
 http://45.70.201.81:8000/play/a019/index.m3u8
 #EXTINF:-1 tvg-id="KTVSport.kw@SD" tvg-name="KSA Sports 1" tvg-logo="https://i.imgur.com/R1hGX1d.png" group-title="DEPORTES",KTV Sport (1080p)
 https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
@@ -165,6 +140,8 @@ https://streaming.onnethn.com/LAS_ESTRELLAS_HD/playlist.m3u8
 https://tv-mgmt.gtd.cl/bpk-tv/LARED/default/index.m3u8
 #EXTINF:-1 tvg-id="MarqueeSportsNetwork.us@SD" tvg-name="SPORTS | MARQUEE SPORTS NETWORK" tvg-logo="https://www.bleachernation.com/wp-content/uploads/2020/02/marquee-sports-network-feature-tv.jpg" group-title="USA",Marquee Sports Network (576p)
 https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8
+#EXTINF:-1 tvg-id="MAXAnime.ve@SD" tvg-name="MAX Anime (720p)" tvg-logo="https://i.imgur.com/Oj3hEBh.jpg" group-title="LATINO",MAX Anime (1080p)
+https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Mega2.cl@SD" tvg-name="CL| MEGA 2 HD" tvg-logo="http://redworld.pro:8880/images/e01d921297fdc4476e65a6ec8af447c8.png" group-title="CHILE",Mega 2 
 http://15.204.196.147:22880/MEGA2-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
 #EXTINF:-1 tvg-id="Mega2.cl@SD" tvg-name="CHI-Mega 2" tvg-logo="" group-title="CHILE",Mega 2 (1080p)
@@ -219,6 +196,8 @@ http://15.204.246.24:8080/StudioUniversalHD/index.m3u8
 http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8
 #EXTINF:-1 tvg-id="TCMLatinAmerica.us@Chile" tvg-name="CINE | TCM " tvg-logo="https://logos.xbots.com.mx/3936.png" group-title="LATINO",TCM Latin America Chile (1080p)
 https://streaming.onnethn.com/TCM_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="CanalTDC.ar@SD" tvg-name="TDC TV Santa Fe  tvg-logo="https://i.imgur.com/nPG38B2.png" group-title="Argentina",Canal TDC
+https://tdcserver.com:19360/tdconlione-2/tdconlione-2.m3u8
 #EXTINF:-1 tvg-id="TeleAntillas.do@SD" tvg-name="RD | TELE ANTILLAS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/95/Teleantillas2004vertical.svg/revision/latest/scale-to-width-down/1200?cb=20210516223621&path-prefix=es" group-title="REP. DOMINICANA",Tele Antillas (1080p)
 http://45.171.108.253:8888/TELEANTILLAS/index.m3u8
 #EXTINF:-1 tvg-id="Teleantioquia.co@SD" tvg-name="CO | TELEANTIOQUIA" tvg-logo="https://i.postimg.cc/cCFbC0rn/1000-2.png" group-title="COLOMBIA",Teleantioquia (1080p)
@@ -293,20 +272,22 @@ https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
 http://181.78.197.59:8000/play/a07s/index.m3u8
 #EXTINF:-1 tvg-id="WillaxTV.pe@SD" tvg-name="PE | WILLAX HD" tvg-logo="https://i.ibb.co/sJyp1mYH/WILLAX.png" group-title="PERU",Willax TV
 http://190.93.224.42/WILLAX/index.m3u8
-#EXTINF:-1 tvg-id="WinPlusFutbol.co@SD" tvg-name="COL-WinSports +" tvg-logo="https://1.bp.blogspot.com/-V-KBxr90Zco/Xjbo-4biSDI/AAAAAAAAA-k/Ne9wkBm1r2Ef7FXZOUtZiKU3XHLxQiAKQCLcBGAsYHQ/s200/25.png" group-title="COLOMBIA",Win+ Futbol (1080p)
-http://190.61.42.218:9000/play/a01s/index.m3u8
-#EXTINF:-1 tvg-id="XITENuevoLatino.us@SD" tvg-name="MUS-XITE Nuevo Latino " tvg-logo="https://i.imgur.com/2qyl2y3.png" group-title="USA",XITE Nuevo Latino (1080p)
-https://d3bsgqzbpkrvbb.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-w288eaw03izg1/XITE_Nuevo_Latino.m3u8
 #EXTINF:-1 tvg-id="SportitaliaSolocalcio.it@SD" tvg-name="|IT| SPORTITALIA CALCIO" tvg-logo="" group-title="INTERNACIONALES",Sportitalia Solocalcio (1080p)
 https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="SportExtra.ro@SD" tvg-name="Sport Extra HD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/sport-extra-ro.png" group-title="ROMANIA",Sport Extra (576p)
+http://91.235.165.117:8001/play/a087/index.m3u8
+#EXTINF:-1 tvg-id="PrimaSport2.ro@SD" tvg-name="Prima Sport 2 " tvg-logo="" group-title="ROMANIA",Prima Sport 2 
+http://91.235.165.117:8001/play/a07y/index.m3u8
+#EXTINF:-1 tvg-id="PrimaSport3.ro@SD" tvg-name="Prima SPORT 3 FHD" tvg-logo="https://www.mxgp.com/sites/default/files/news/image/Look%20Sport%203.png" group-title="ROMANIA",Prima Sport 3 (576p)
+http://91.235.165.117:8001/play/a07z/index.m3u8
+#EXTINF:-1 tvg-id="PrimaSport4.ro@SD" tvg-name="RO: PRIMA SPORT 4" tvg-logo="" group-title="ROMANIA",Prima Sport 4 (576p)
+http://91.235.165.117:8001/play/a080/index.m3u8
 #EXTINF:-1 tvg-id="AhoraTV.do@SD" tvg-logo="https://i.imgur.com/dyJyuXc.png" group-title="REP. DOMINICANA",Ahora TV (1080p)
 https://stream.haislin.com/ahoratv/index.m3u8
 #EXTINF:-1 tvg-id="CanalCatorce.do@SD" tvg-logo="https://i.imgur.com/iKLGBbA.png" group-title="REP. DOMINICANA",Canal Catorce (1080p)
 https://stream.haislin.com/14tv/index.m3u8
 #EXTINF:-1 tvg-id="CanaldelSol.do@SD" tvg-logo="https://i.imgur.com/gK0M1jB.png" group-title="REP. DOMINICANA",Canal del Sol (1080p)
 https://stream.canaldelsol.com/sol26/live_1080.m3u8
-#EXTINF:-1 tvg-id="CanalTDC.ar@SD" tvg-logo="https://i.imgur.com/nPG38B2.png" group-title="Argentina",Canal TDC
-https://tdcserver.com:19360/tdconlione-2/tdconlione-2.m3u8
 #EXTINF:-1 tvg-id="entelevision.do@SD" tvg-logo="https://i.imgur.com/gVtLpMD.png" group-title="REP. DOMINICANA",entelevision (1080p) [Not 24/7]
 https://stream.haislin.com/entelevision/index.m3u8
 #EXTINF:-1 tvg-id="FMMundo.ec@SD" tvg-logo="https://i.imgur.com/1nNnYQO.png" group-title="ECUADOR",FM Mundo (1080p)
@@ -317,8 +298,6 @@ https://vdopanel.jlahozconsulting.com:3706/hybrid/play.m3u8
 https://tv.arkeo.cl:1936/unetev/unetev/playlist.m3u8
 #EXTINF:-1 tvg-id="ManaclarTelevision.do@SD" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3445-294x165-FFFFFF.jpg" group-title="REP. DOMINICANA",Manaclar Television [Not 24/7]
 https://5790d294af2dc.streamlock.net/manaclar/manaclar/playlist.m3u8
-#EXTINF:-1 tvg-id="MAXAnime.ve@SD" tvg-logo="https://i.imgur.com/Oj3hEBh.jpg" group-title="LATINO",MAX Anime (1080p)
-https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
 #EXTINF:-1 tvg-id="MSports.pk@SD" tvg-logo="https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png" group-title="DEPORTES",M Sports (1080p)
 https://cdn.rabta.stream/M-Sports/index.m3u8
 #EXTINF:-1 tvg-id="PopcornCentral.mx@SD" tvg-logo="https://i.imgur.com/ULGVjyC.png" group-title="México",Popcorn Central (1080p)
@@ -347,8 +326,6 @@ https://183.giatvcdn.com/ssh101/ssh101/canalmulti24/playlist.m3u8
 http://45.70.201.81:8000/play/a00p/index.m3u8
 #EXTINF:-1 tvg-id="HogarTV.co@SD",Hogar TV (1080p)
 http://181.78.211.244:8005/play/a06w/index.m3u8
-#EXTINF:-1 tvg-id="EnerGeek.cl@HD",EnerGeek (1080p) [Geo-blocked]
-https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=IPTVgh26
 #EXTINF:-1 tvg-id="BicolorPlus.pe@SD",Bicolor+ (720p)
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="BicolorPlusPremium2.pe@SD",Bicolor+ Premium 2 (720p)
@@ -387,7 +364,11 @@ https://guapa-live.argosworkspace.com/guapa/index.m3u8
 https://live.telelima.net/web/index.m3u8
 #EXTINF:-1 tvg-id="CGTNSpanish.cn@SD" tvg-logo="" group-title="INTERNACIONALES",CGTN Spanish (1080p)
 https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",Ideas en 5 minutos (1080p)
+#EXTINF:-1 tvg-id="VosTV.bo@SD",Vos TV (1080p)
+https://edge.enhdtv.com/vostv/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Ciudad Magica TV | AR" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3299-800x450-FFFFFF.jpg" group-title="Argentina",CIUDAD MAGICA
+https://tuvideoonline.com.ar:3145/live/grupocitylive.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/b5fc34b2-b51a-4418-a52d-bd479fd3d6e1.jpeg" group-title="RAKUTEN ESP",Ideas en 5 minutos (1080p)
 https://soul-5mincraftspa-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",Latino Classic TV (1080p)
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4d419a88-a62c-496f-b8a1-984e746f8259/manifest.m3u8
@@ -397,18 +378,6 @@ https://streams2.sofast.tv/umaxx/v1/01971c1e82751ebd47042b72b0c032/01971c2023791
 https://streams2.sofast.tv/sofast3/v1/019835b55bef1ebd4704326f84ec86/019835ca63dd1ebd416a5a78cf461/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",Mundo Series (1080p)
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e3189902-0967-48a7-9d32-9401e34471c6/manifest.m3u8
-#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3299-800x450-FFFFFF.jpg" group-title="Argentina",CIUDAD MAGICA
-https://tuvideoonline.com.ar:3145/live/grupocitylive.m3u8
-#EXTINF:-1 tvg-id="PrimaSport2.ro@SD",Prima Sport 2 (576p)
-http://91.235.165.117:8001/play/a07y/index.m3u8
-#EXTINF:-1 tvg-id="PrimaSport3.ro@SD",Prima Sport 3 (576p)
-http://91.235.165.117:8001/play/a07z/index.m3u8
-#EXTINF:-1 tvg-id="PrimaSport4.ro@SD" tvg-name="RO: PRIMA SPORT 4" tvg-logo="" group-title="ROMANIA",Prima Sport 4 (576p)
-http://91.235.165.117:8001/play/a080/index.m3u8
-#EXTINF:-1 tvg-id="SportExtra.ro@SD",Sport Extra (576p)
-http://91.235.165.117:8001/play/a087/index.m3u8
-#EXTINF:-1 tvg-id="VosTV.bo@SD",Vos TV (1080p)
-https://edge.enhdtv.com/vostv/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S03 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8ZvIFsT3GFHjaiZ7JLaDD7co5F3.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S03 E01
 http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298338.mkv
@@ -466,22 +435,18 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/590131.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/590134.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: D4ZN 4 FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/200px-DAZN_Logo_Master.svg.png" group-title="PORTUGAL+",PT: D4ZN 4 FHD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/590135.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: D4ZN 5 FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/200px-DAZN_Logo_Master.svg.png" group-title="PORTUGAL+",PT: D4ZN 5 FHD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/590137.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: D4ZN 5 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/200px-DAZN_Logo_Master.svg.png" group-title="PORTUGAL+",PT: D4ZN 5 HD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/590138.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BR | PREMIERE 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Premiere_%282017%29_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="BRASIL",BR | PREMIERE 1
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/236524.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BR | PREMIERE 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Premiere_%282017%29_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="BRASIL",BR | PREMIERE 2
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/236469.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="winsports.co" tvg-name="F CO | WIN SPORTS OP 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Win_Sports_nuevo_logo.svg/1200px-Win_Sports_nuevo_logo.svg.png" group-title="FUTBOL COLOMBIANO",F CO | WIN SPORTS OP 1
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/485515.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="Dep|| CDO BASICO SD" tvg-name="DEP | CDO BÁSICO SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7c/CDO_2021.png/revision/latest?cb=20211122020635&path-prefix=es" group-title="DEPORTES",DEP | CDO BÁSICO SD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/12826.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="DEP | CLARO SPORTS 1 HD" tvg-logo="https://static.epg.best/co/ClaroSports.co.png" group-title="DEPORTES",DEP | CLARO SPORTS 1 HD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/469052.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="DEP | DIRECTV SPORTS SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/ca/DirecTV_Sports_Latin_America_%282018%29.png" group-title="DEPORTES",DEP | DIRECTV SPORTS SD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/635301.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="DEP | DIRECTV SPORTS  2 FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/DirecTV_Sports_2_Latin_America_%282018%29.png/1200px-DirecTV_Sports_2_Latin_America_%282018%29.png" group-title="DEPORTES",DEP | DIRECTV SPORTS  2 FHD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/456658.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="DEP | DIRECTV SPORTS  2 HD COL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/DirecTV_Sports_2_Latin_America_%282018%29.png/1200px-DirecTV_Sports_2_Latin_America_%282018%29.png" group-title="DEPORTES",DEP | DIRECTV SPORTS  2 HD COL
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/257326.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S01 E09" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S01 E09
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/101459.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S01 E10" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S01 E10
@@ -586,38 +551,6 @@ http://livetv-plus.com:8880/series/CR70706134/CPTJD/101508.mkv
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/101509.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S05 E12" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S05 E12
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/101510.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E01
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/292402.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E02" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E02
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/292403.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E03" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E03
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/292404.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E04" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E04
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/292405.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E05" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E05
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/292406.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E06" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E06
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/292407.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E07" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E07
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/292408.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E08" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E08
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/292409.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E09" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E09
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/292410.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E10" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E10
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/292411.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E11" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E11
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/292412.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E12" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E12
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/292413.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E13" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E13
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/292414.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E14" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E14
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/292415.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E15" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E15
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/292416.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S06 E16" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S06 E16
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/292417.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="INVENCIBLE (2021) S04 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zCgPbsPJ7d1qlXVn1cKvTlcob1H.jpg" group-title="ZONA AMAZON PRIME",INVENCIBLE (2021) S04 E02
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/641034.mp4
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="INVENCIBLE (2021) S04 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zCgPbsPJ7d1qlXVn1cKvTlcob1H.jpg" group-title="ZONA AMAZON PRIME",INVENCIBLE (2021) S04 E03
@@ -632,64 +565,12 @@ http://livetv-plus.com:8880/series/CR70706134/CPTJD/644866.mp4
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/646796.mp4
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="INVENCIBLE (2021) S04 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zCgPbsPJ7d1qlXVn1cKvTlcob1H.jpg" group-title="ZONA AMAZON PRIME",INVENCIBLE (2021) S04 E08
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/648067.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvels M.O.D.O.K S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6fnMW8CmXaf1OpXqNvGRBUGAeh5.jpg" group-title="COMEDIA",Marvels M.O.D.O.K S01 E03
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/229335.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvels M.O.D.O.K S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6fnMW8CmXaf1OpXqNvGRBUGAeh5.jpg" group-title="COMEDIA",Marvels M.O.D.O.K S01 E04
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/229336.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvels M.O.D.O.K S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6fnMW8CmXaf1OpXqNvGRBUGAeh5.jpg" group-title="COMEDIA",Marvels M.O.D.O.K S01 E05
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/229337.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvels M.O.D.O.K S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6fnMW8CmXaf1OpXqNvGRBUGAeh5.jpg" group-title="COMEDIA",Marvels M.O.D.O.K S01 E06
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/229338.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvels M.O.D.O.K S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6fnMW8CmXaf1OpXqNvGRBUGAeh5.jpg" group-title="COMEDIA",Marvels M.O.D.O.K S01 E07
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/229339.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvels M.O.D.O.K S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6fnMW8CmXaf1OpXqNvGRBUGAeh5.jpg" group-title="COMEDIA",Marvels M.O.D.O.K S01 E08
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/229340.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvels M.O.D.O.K S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6fnMW8CmXaf1OpXqNvGRBUGAeh5.jpg" group-title="COMEDIA",Marvels M.O.D.O.K S01 E09
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/229341.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvels M.O.D.O.K S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6fnMW8CmXaf1OpXqNvGRBUGAeh5.jpg" group-title="COMEDIA",Marvels M.O.D.O.K S01 E10
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/229342.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pacificador S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hE3LRZAY84fG19a18pzpkZERjTE.jpg" group-title="ZONA HBO MAX",El Pacificador S01 E01
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/229349.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pacificador S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hE3LRZAY84fG19a18pzpkZERjTE.jpg" group-title="ZONA HBO MAX",El Pacificador S01 E02
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/229350.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pacificador S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hE3LRZAY84fG19a18pzpkZERjTE.jpg" group-title="ZONA HBO MAX",El Pacificador S01 E03
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/229351.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pacificador S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hE3LRZAY84fG19a18pzpkZERjTE.jpg" group-title="ZONA HBO MAX",El Pacificador S01 E04
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/232011.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pacificador S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hE3LRZAY84fG19a18pzpkZERjTE.jpg" group-title="ZONA HBO MAX",El Pacificador S01 E05
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/236578.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pacificador S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hE3LRZAY84fG19a18pzpkZERjTE.jpg" group-title="ZONA HBO MAX",El Pacificador S01 E06
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/236574.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pacificador S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hE3LRZAY84fG19a18pzpkZERjTE.jpg" group-title="ZONA HBO MAX",El Pacificador S01 E07
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/241332.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pacificador S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hE3LRZAY84fG19a18pzpkZERjTE.jpg" group-title="ZONA HBO MAX",El Pacificador S01 E08
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/242058.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Lightyear.mkv" tvg-logo="https://image.tmdb.org/t/p/w400/bPIm1SXYp5RQ3c4wP91JQRewIb8.jpg" group-title="▶️ INFANTILES ▶️",Lightyear.mkv
-http://vodmix.top/movie/ecjpoveda0029/IKVNpAC3TI3/ca5f91ac-37fb-4b8e-9c27-3de25ccdfd0b.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="X-Men: Fénix oscura" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdByKDkfyVuVSrkllzxKYXiZmTd.jpg" group-title="PELÍCULAS MARVEL",X-Men: Fénix oscura
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/93602.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El hobbit: La batalla de los cinco ejércitos" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6OiNSLcRKJsBLXwb6DEi6IQ0JFk.jpg" group-title="AVENTURA DUAL AUDIO",El hobbit: La batalla de los cinco ejércitos
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/243640.mp4
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Terminator" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kbPqRWsGS1siVUeEFVtLKloTG0Y.jpg" group-title="FICCIÓN",Terminator
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/14366.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S03 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S03 E01
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/221527.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S03 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S03 E02
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/221528.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S03 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S03 E03
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/221529.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S03 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S03 E04
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/221530.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S03 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S03 E05
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/221531.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S03 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S03 E06
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/221532.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S03 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S03 E07
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/221533.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S03 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S03 E08
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/221534.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S03 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S03 E09
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/221535.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S04 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S04 E01
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/423992.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S04 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S04 E02
@@ -1868,18 +1749,6 @@ http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279647.mkv
 http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/229527.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ghost in the Shell 2: Innocence" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ltaWpzIbNWUnGlPLLre4tDi0PU8.jpg" group-title="ACCIÓN",Ghost in the Shell 2: Innocence
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/13452.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ms. Marvel S01 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/woZiAKaWDb3mm5JwNXcQ3MExWU0.jpg" group-title="ZONA DISNEY+",Ms. Marvel S01 E01
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/273309.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ms. Marvel S01 E02" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/woZiAKaWDb3mm5JwNXcQ3MExWU0.jpg" group-title="ZONA DISNEY+",Ms. Marvel S01 E02
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/274050.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ms. Marvel S01 E03" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/woZiAKaWDb3mm5JwNXcQ3MExWU0.jpg" group-title="ZONA DISNEY+",Ms. Marvel S01 E03
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/275490.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ms. Marvel S01 E04" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/woZiAKaWDb3mm5JwNXcQ3MExWU0.jpg" group-title="ZONA DISNEY+",Ms. Marvel S01 E04
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/276158.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ms. Marvel S01 E05" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/woZiAKaWDb3mm5JwNXcQ3MExWU0.jpg" group-title="ZONA DISNEY+",Ms. Marvel S01 E05
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/284540.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ms. Marvel S01 E06" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/woZiAKaWDb3mm5JwNXcQ3MExWU0.jpg" group-title="ZONA DISNEY+",Ms. Marvel S01 E06
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/292121.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Aquaman y el reino perdido" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a0QwtpUNIKjOlNoOVmk7d2LFnQW.jpg" group-title="ESTRENOS 2024",Aquaman y el reino perdido
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/529465.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Huida del planeta de los simios" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mCbFub0UiNQi3SBSOjwGNLhEroc.jpg" group-title="ACCIÓN",Huida del planeta de los simios
@@ -2194,92 +2063,6 @@ http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76210.mkv
 http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76211.mkv
 #EXTINF:-1 tvg-name="El cuento de la criada (2017) S02E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4fXjaVpI1FPazaC2lU9e8ZW28ZR.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S02E13
 http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76212.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S03E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zrnZr3QwRsZZ5Wf7roNvrhqEZUL.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S03E01
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76213.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S03E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tmhvMvDH2uzB8sifFmaoa947r7Z.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S03E02
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76214.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S03E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8tosrTVrg9a2cpiHiPgNgHiwqgS.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S03E03
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76215.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S03E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gZlXAATmGZ6JjsAgj7iwSd7ulL.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S03E04
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76216.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S03E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1UMgxvn6BbXb0TaGA1hjaFFclSB.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S03E05
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76217.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S03E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AavUVSswzAzztpGnm5pb4xiZuSp.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S03E06
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76218.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S03E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a13D02rT7pD3Pked5RazHYsyQWu.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S03E07
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76219.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S03E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mLEjjUx6E1kr1rNC4SFiY5Jy3aA.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S03E08
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76220.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S03E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sumyUduD0zqVpxZzuD8EYSJcmcn.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S03E09
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76221.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S03E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iMBowv5vjjuIyZDS6HnYD4vqdsb.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S03E10
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76222.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S03E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xl9njMtYOH2sQ2HFXjzo313KcvY.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S03E11
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76223.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S03E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1DECak4hTGx2GsgW4evilV6NThP.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S03E12
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76224.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S03E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vMQwhfcUat4ohskmKPXQI5wXAgf.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S03E13
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76225.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S04E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bUVLEoH4jEHFtE7dMmfs2l2uBNy.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S04E01
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76226.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S04E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/letxaUqxaIywEHw1dnOHtq0kGpY.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S04E02
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76227.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S04E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xDuYLfiX4ZorZ1xnnrKQ1ajFRET.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S04E03
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76228.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S04E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qYffAguLKGqlzTyZiIX8GkBEaLg.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S04E04
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76229.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S04E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cGeRwEMtocp7t6i6DesvmhlbmDd.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S04E05
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76230.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S04E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y8zYBOcOZF9Ej8fXxg8HtRYAfb1.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S04E06
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76231.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S04E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rApXG3A6c60EtxSyAsiKKXHGaXA.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S04E07
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76232.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S04E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xMcQ2IudtMY223DRqZqZYtJc8pt.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S04E08
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76233.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S04E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qJueIKSPceFzVyrqVidi6QI0Fl8.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S04E09
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76234.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S04E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bl24n9bjk1xeDuNIkspiMR5m9Nh.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S04E10
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76235.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S05E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kr4tfNGNHRlyep0mp9Kf2ERRFRG.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S05E01
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76236.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S05E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xVdPTstBN5WuT4HqzECKkW7mlj4.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S05E02
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76237.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S05E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aoQafbmNepgGySZlTBnkKa0v6em.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S05E03
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76238.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S05E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mCrIUansZYIn97cn4fhie6rb6GW.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S05E04
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76239.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S05E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nzy5rUSr51SmOymLC1nv52yX53b.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S05E05
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76240.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S05E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xNPfm5MaOWxmmtfTumnupG5qO5b.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S05E06
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76241.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S05E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fBVgLAPnCP8Tb7SigWCAJcy9rlF.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S05E07
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76242.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S05E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gpZ4PnkgfVwdrr01SK4Feo8oEIh.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S05E08
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/76243.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S06E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mNovxdLf79Y6KmZsO72gAKM5M9I.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S06E01
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/115369.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S06E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wGxwFzUgrhYJefzAB89yjhElVZT.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S06E02
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/115370.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S06E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/18FZnnctzx3ncnNNCk3gkBuMyom.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S06E03
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/117427.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S06E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/18FZnnctzx3ncnNNCk3gkBuMyom.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S06E04
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/117428.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S05E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7yAwBEbKCyyDxicSGmkxdgGMyLt.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S05E09
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/132959.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S05E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/obv3YTKBVi7IYQr9Yun4pJBN6Wu.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S05E10
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/132960.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S06E05" tvg-logo="https://image.tmdb.org/t/p/w300/dtPvSnA0gKfCeh0QoKc1iLshTYO.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S06E05
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/118901.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S06E06" tvg-logo="https://image.tmdb.org/t/p/w300/8FuDzoCiPhkDSQ4MS9PfE004i98.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S06E06
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/121738.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S06E07" tvg-logo="https://image.tmdb.org/t/p/w300/wn7ZQvsuPqsIR4lgjEEMppYHeTw.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S06E07
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/124174.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S06E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hZo8zdkHhe8nuLtWdmEvrvA1rR5.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S06E08
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/126636.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S06E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fkXGURaxYsBnHDOz8uGbn6RvIqI.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S06E09
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/126637.mkv
-#EXTINF:-1 tvg-name="El cuento de la criada (2017) S06E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/x9Y5Q1a7k28UAsVIboYJBwQciyI.jpg" group-title="SERIES-DRAMA",El cuento de la criada (2017) S06E10
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/126638.mkv
 #EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S01E01" tvg-logo="http://tv.proyectox.vip:8080/images/1903a1c8134fc0a15ced9a0cb820fe63.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S01E01
 http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/23139.mkv
 #EXTINF:-1 tvg-name="Haikyuu!! Los ases del vóley S01E02" tvg-logo="http://tv.proyectox.vip:8080/images/235bbd1baa5fe1b5f7dee9aac34219bf.jpg" group-title="SERIES-ANIME",Haikyuu!! Los ases del vóley S01E02
@@ -2430,67 +2213,6 @@ http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194412.mkv
 http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194413.mkv
 #EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E25" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wR1ss0SiN0EjKOPgrGfCm9FzdVD.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E25
 http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194414.mkv
-#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E26" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xNMW94wR8jfsXZbMK3XD2ftOUd0.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E26
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194415.mkv
-#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E27" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hiWLnViLZISiSWmMi5aLUcWz79M.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E27
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194416.mkv
-#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E28" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mPm5BPw4dujoEHZNjpYTUEBLBZz.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E28
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194417.mkv
-#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E29" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gjWLlxTUqzf7t4HsMQhUCxke5EW.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E29
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194418.mkv
-#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E30" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5sVDG2UKlryQ3YhAMzSHKwXE0nF.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E30
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194419.mkv
-#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E31" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AwgGz4NcjZEv65DoCx4sOoZ2hdn.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E31
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194420.mkv
-#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E32" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iWpee6FUvkhvA2ZQuWxRkwIltjy.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E32
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194421.mkv
-#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E33" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wbeKG5lUim0kUzygMojZ5XLH7ar.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E33
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194422.mkv
-#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E34" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vVKd4JzK1UV6sxuiPL28gZdtT4Q.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E34
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194423.mkv
-#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E35" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6CIaldfN1D3DyeqRELOaTgGlVLu.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E35
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194424.mkv
-#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E36" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kdpIM5MToGTQMwHCTpuMyabC7xu.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E36
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194425.mkv
-#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E37" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iKXFjdV8tmrQmqro2AsJ2e1AwjN.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E37
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194426.mkv
-#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E38" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uUIXH9nBl7HFoaomIlL4CTolq39.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E38
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194427.mkv
-#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E39" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vzNGwCOfpuytEmR2UO29trlodjy.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E39
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194428.mkv
-#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E40" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/g9yiVw2BHqThSeevyuKBoJrsTpM.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E40
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194429.mkv
-#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E41" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sduM7W14ngIFUMnXaWfjb96lv0I.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E41
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194430.mkv
-#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E42" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rAZeDUOFLQoLgEqcjvNoMy7lmpB.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E42
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194431.mkv
-#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E43" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/irunrX4hAbsTWUTZpWNJXg1Asbv.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E43
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194432.mkv
-#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E44" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lItVwAU21e8qp14AaulanGtkJDY.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E44
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194433.mkv
-#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E45" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pg4bblgq3ywpFOphH5tEerg7Tu8.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E45
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194434.mkv
-#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E46" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sBcwd2U4aVIGixTIuxjOe8QBDEY.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E46
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194435.mkv
-#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E47" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oZXG2hKiueV4A9RSbV6ZMNdhWyz.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E47
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194436.mkv
-#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E48" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/v1n7UJLQCDSZU6opoKi4pantkP.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E48
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194437.mkv
-#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E49" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mVTNtGCnwuE1ayDQ4YellOGAqZ.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E49
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194438.mkv
-#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E50" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/buHU8HMXtQIVirrrERclsvNhBkh.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E50
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194439.mkv
-#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E51" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kGNQcoL2zigPdrlDkZ40rh9tH95.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E51
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194440.mkv
-#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E52" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iB7beiAcT76F49mIjY81en0CLcx.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E52
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194441.mkv
-#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E53" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nhktJ4DxPVV8qMswwBg4GY9klZk.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E53
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194442.mkv
-#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E54" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5o3IoYM0iwz0Zy2AdU5tEf3h5Ic.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E54
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194443.mkv
-#EXTINF:-1 tvg-name="Jujutsu Kaisen (2020) S01E55" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9BtySONZEZgXjj928CAolwN2tcD.jpg" group-title="SERIES-ANIME",Jujutsu Kaisen (2020) S01E55
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/194444.mkv
-
 #EXTINF:-1 tvg-name="Los Caballeros del Zodiaco: Alma de Oro S01E01" tvg-logo="http://tv.proyectox.vip:8080/images/81254b2a94e9fefe40ebc4f46047a2dc.jpg" group-title="SERIES-ANIME",Los Caballeros del Zodiaco: Alma de Oro S01E01
 http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/28491.mkv
 #EXTINF:-1 tvg-name="Los Caballeros del Zodiaco: Alma de Oro S01E02" tvg-logo="http://tv.proyectox.vip:8080/images/3bf2bb66788eeb4e8046ffc13793dec5.jpg" group-title="SERIES-ANIME",Los Caballeros del Zodiaco: Alma de Oro S01E02
@@ -2930,7 +2652,6 @@ http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97452.mkv
 http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97453.mkv
 #EXTINF:-1 tvg-name="Slam Dunk S01E99" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uvqKyVW9BGfYCxeyug4bhesaEKg.jpg" group-title="SERIES-ANIME",Slam Dunk S01E99
 http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97454.mkv
-
 #EXTINF:-1 tvg-name="The Last of Us (2023) S01E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3VeY1k8wFyhcrMyQ8jpGegh9beU.jpg" group-title="SERIES-CIENCIA FICCION",The Last of Us (2023) S01E01
 http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/117814.mkv
 #EXTINF:-1 tvg-name="The Last of Us (2023) S01E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vGf7chl6XL7o3yYc8A5m3kjz8px.jpg" group-title="SERIES-CIENCIA FICCION",The Last of Us (2023) S01E02
@@ -2949,17 +2670,9 @@ http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/117820.mkv
 http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/117821.mkv
 #EXTINF:-1 tvg-name="The Last of Us (2023) S01E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4WZ9E8IGl9tkka9JPh325Lc1kfh.jpg" group-title="SERIES-CIENCIA FICCION",The Last of Us (2023) S01E09
 http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/117822.mkv
-#EXTINF:-1 tvg-name="The Last of Us (2023) S02E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/i8lsfJzt7buKLotPwCTBQyuPavN.jpg" group-title="SERIES-CIENCIA FICCION",The Last of Us (2023) S02E01
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/117823.mkv
-#EXTINF:-1 tvg-name="The Last of Us (2023) S02E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y5hH64UU5QSbsVOarLsdk0sD5Rm.jpg" group-title="SERIES-CIENCIA FICCION",The Last of Us (2023) S02E02
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/117824.mkv
-#EXTINF:-1 tvg-name="The Last of Us (2023) S02E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yYxtVmduEAJWPyckZv4rqqinvoe.jpg" group-title="SERIES-CIENCIA FICCION",The Last of Us (2023) S02E03
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/117845.mkv
-#EXTINF:-1 tvg-name="The Last of Us (2023) S02E04" tvg-logo="https://image.tmdb.org/t/p/w300/hI5PALWKjn9DeyQkAiObJwzSeOz.jpg" group-title="SERIES-CIENCIA FICCION",The Last of Us (2023) S02E04
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/119059.mkv
-#EXTINF:-1 tvg-name="The Last of Us (2023) S02E05" tvg-logo="https://image.tmdb.org/t/p/w300/o79Zkjoe2bNKslh8Dr7mcm8gyg.jpg" group-title="SERIES-CIENCIA FICCION",The Last of Us (2023) S02E05
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/121662.mkv
-#EXTINF:-1 tvg-name="The Last of Us (2023) S02E06" tvg-logo="https://image.tmdb.org/t/p/w300/iyqiOrn1253erbEpX9UeSPYXhTh.jpg" group-title="SERIES-CIENCIA FICCION",The Last of Us (2023) S02E06
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/124191.mkv
-#EXTINF:-1 tvg-name="The Last of Us (2023) S02E07" tvg-logo="https://image.tmdb.org/t/p/w300/4IZqCZRmBq9LifHFQkYA1QqqE0x.jpg" group-title="SERIES-CIENCIA FICCION",The Last of Us (2023) S02E07
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/125189.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Alien: Romulus" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8PYqGSd8MOm5ce8io4qNSAiSExW.jpg" group-title="ESTRENOS 2024",Alien: Romulus
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/563479.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Depredador: Tierras salvajes (2025)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/r7TEWHLr1lsIsTkiEFwtM3hAWma.jpg" group-title="ESTRENOS 2025",Depredador: Tierras salvajes (2025)
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/623997.mp4
+#EXTINF:-1 tvg-id="" tvg-name="CINE | GOLDEN  FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxytfwU0t7hq8tWkwnq1tr0_J-NnCk_nV1Ow&usqp=CAU" group-title="⭐️ CINE PREMIUM",CINE | GOLDEN  FHD
+http://superxlatino.com:8880/ZvnEucP8PBMC/Yz2jqkzspubV/414506
