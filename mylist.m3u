@@ -8,6 +8,10 @@ https://amc-amcespanol-1-us.plex.wurl.tv/playlist.m3u8
 https://live.gideo.video/americateve2/master.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us@HD" tvg-name="Animal Planet" tvg-logo="https://i.ibb.co/JqYBgn5/lgit878888.png" group-title="LATINO",Animal Planet Latin America HD (720p)
 http://15.204.246.24:8080/AnimalPlanetHD/index.m3u8
+#EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us@HD" tvg-name="CUL | ANIMAL PLANET " tvg-logo="https://static.epg.best/us/AnimalPlanet.us.png" group-title="LATINO",Animal Planet Latin America HD (1080p)
+https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8
+#EXTINF:-1 tvg-id="Antena3Internacional.es@SD" tvg-name="EN | ANTENA 3 INTERNACIONAL HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a8/Antena_3_Internacional_2025.svg/revision/latest/scale-to-width-down/200?cb=20250128143714" group-title="ENTRETENIMIENTO",Antena 3 Internacional (1080p)
+http://138.59.177.78:9999/play/a08q/index.m3u8
 #EXTINF:-1 tvg-id="AntofagastaTV.cl@SD" tvg-name="ANTOFAGASTA TV" tvg-logo="https://i.imgur.com/XIQr0fs.png" group-title="CHILE",Antofagasta TV (ATV)
 https://unlimited6-cl.dps.live/atv/atv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AXNLatinAmerica.us@Andes" tvg-name="LA: AXN" tvg-logo="https://docdog.top/logo/countries/latino/axn.png" group-title="LATINO",AxN Latin America Andes 
@@ -18,6 +22,8 @@ http://181.78.8.199:8000/play/a0cu/index.m3u8
 https://streaming.onnethn.com/AXN_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="AXNLatinAmerica.us@CentralAmerica" tvg-name="AXN HD" tvg-logo="https://i.postimg.cc/ZR26s9ys/AXN-logo-2015-svg.png" group-title="LATINO",AXN Latin America
 http://45.167.1.138:8000/play/a04s
+#EXTINF:-1 tvg-id="BabyTV.uk@LatinAmerica" tvg-name="INF | BABY TV" tvg-logo="https://seeklogo.com/images/B/babytv-logo-8FBC5DB653-seeklogo.com.png" group-title="LATINO",BabyTV Latin America (1080p)
+https://cdnbarinas.tvzamora.com/babytv/index.m3u8
 #EXTINF:-1 tvg-id="Bandamax.mx@SD" tvg-name="MX | Bandamax " tvg-logo="http://www.tmsimg.com/assets/s18101_h3_aa.png" group-title="MEXICO",Bandamax (1080p)
 https://streaming.onnethn.com/Bandamax/index.m3u8
 #EXTINF:-1 tvg-id="beINSPORTSXTRA.us@SD" tvg-name="beIN SPORTS XTRA 1" tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="USA",beIN SPORTS XTRA (1080p)
@@ -58,36 +64,55 @@ http://45.226.205.96:48000/play/a0af/index.m3u8
 https://stream1.bitred.cl/rcn-novelas/index.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@Brazil" tvg-name="INF | CARTOON NETWORK " tvg-logo="https://tmsimg.fancybits.co/assets/s12131_ll_h3_aa.png" group-title="LATINO",Cartoon Network Latin America Brazil (720p)
 http://15.204.246.24:8080/CartoonNetworkHD/index.m3u8
+#EXTINF:-1 tvg-id="CinemaxLatinAmerica.us@HD" tvg-name="US | CINEMAX " tvg-logo="https://static.epg.best/us/Cinemax.us.png" group-title="LATINO",Cinemax Latin America HD (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://cdnbarinas.tvzamora.com/cinemax/index.m3u8
 #EXTINF:-1 tvg-id="CNNenEspanol.us@SD" tvg-name="CNN ESPAÑOL" tvg-logo="https://secure.gravatar.com/blavatar/b238e5839cd6b86e354c397f8c58c295?s=200&ts=1559688083" group-title="USA",CNN en Espanol (1080p)
 https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us@Panregional" tvg-name="USA | COMEDY CENTRAL" tvg-logo="http://apkip.tv/logos/USA/ComedyCentral.us.png" group-title="USA",Comedy Central Latin America (1080p)
 http://15.204.246.24:8080/ComedyCentralHD/index.m3u8
-#EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us@Panregional" tvg-name="CINE | COMEDY CENTRAL " tvg-logo="https://1.bp.blogspot.com/-EGNc3XiW2mg/Xaoka4Z2TQI/AAAAAAAAAWU/WzeyBpAFtHw2hkqTpQi6FZCazB0eVIlHACLcBGAsYHQ/s200/7.png" group-title="LATINO",Comedy Central Latin America
+#EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us@Panregional" tvg-name=" COMEDY CENTRAL " tvg-logo="https://1.bp.blogspot.com/-EGNc3XiW2mg/Xaoka4Z2TQI/AAAAAAAAAWU/WzeyBpAFtHw2hkqTpQi6FZCazB0eVIlHACLcBGAsYHQ/s200/7.png" group-title="LATINO",Comedy Central Latin
 http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
+#EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us@Panregional" tvg-name="ET | Comedy Central" tvg-logo="https://static.epg.best/us/ComedyCentral.us.png" group-title="USA",Comedy Central Latin America
+https://cdnbarinas.tvzamora.com/comedy_central/index.m3u8
 #EXTINF:-1 tvg-id="CostaRicaChannel.cr@SD" tvg-name="CR | Costa Rica Channel" tvg-logo="https://i.imgur.com/N4pFVVF.png" group-title="COSTA RICA",Costa Rica Channel 
 https://video0.rogohosting.com:19360/8006/8006.m3u8
 #EXTINF:-1 tvg-id="DHE.us@SD" tvg-name="DHE " tvg-logo="https://iconape.com/wp-content/png_logo_vector/canal-dhe-logo.png" group-title="USA",DHE
 http://15.204.246.24:8080/DHEHD/index.m3u8
 #EXTINF:-1 tvg-id="DHE.us@SD" tvg-name="DHE" tvg-logo="https://i.ibb.co/MBvTm7y/dhe.png" group-title="USA",DHE (1080p)
 https://cablered.iptvperu.tv:1936/cablered/dhe_new/playlist.m3u8
-#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-name="DISNEY CHANNEL" tvg-logo="https://i.pinimg.com/originals/60/11/f4/6011f4f6ad9969379a9dc9b63dad8a35.png" group-title="Argentina",Disney Channel
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-name="DISNEY CHANNEL" tvg-logo="https://i.pinimg.com/originals/60/11/f4/6011f4f6ad9969379a9dc9b63dad8a35.png" group-title="ARGENTINA",Disney Channel
 http://15.204.246.24:8080/DisneyHD/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-name="DISNEY CHANNEL " tvg-logo="https://i.ibb.co/L0tyPPn/disner3e3w.pnghttps://i.ibb.co/L0tyPPn/disner3e3w.png" group-title="USA",Disney Channel Latin America 
 http://45.171.108.253:8888/DISNEY_CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@South" tvg-name="DISNEY JR" tvg-logo="https://docdog.top/logo/countries/mexico/disneyjr.png" group-title="ARGENTINA",Disney Jr. Latin America South
 http://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
+#EXTINF:-1 tvg-id="DiscoveryChannelLatinAmerica.us@Panregional" tvg-name="CUL | DISCOVERY CHANNEL LAT" tvg-logo="https://static.epg.best/us/DiscoveryChannel.us.png" group-title="LATINO",Discovery Channel Latin America (1080p)
+https://cdnbarinas.tvzamora.com/discoverychannel/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryHomeHealthLatinAmerica.mx@Panregional" tvg-name="CUL | DISCOVERY H&H NORTE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Discovery_Home_%26_Health_logo.svg/1200px-Discovery_Home_%26_Health_logo.svg.png" group-title="LATINO",Discovery Home & Health Latin America (1080p)
+https://cdnbarinas.tvzamora.com/homehealth/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Brazil" tvg-name="DISCOVERY KIDS" tvg-logo="http://www.vod-logo.net/photos/c40c90b70cb4b37748d0405639401686.jpg" group-title="LATINO",Discovery Kids Latin America Brazil (720p)
 http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Panregional" tvg-name="DISCOVERY KIDS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/62/Discovery_kids_logo.png" group-title="USA",Discovery Kids Latin America (1080p)
+https://cdnbarinas.tvzamora.com/discoverykids/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryScienceLatinAmerica.us@SD" tvg-name="CULT | Discovery Science " tvg-logo="https://static.epg.best/br/DiscoveryScience.br.png" group-title="LATINO",Discovery Science Latin America (1080p)
+https://cdnbarinas.tvzamora.com/dscience/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryTurboLatinAmerica.us@Panregional" tvg-name="ZCL• DISCOVERY TURBO" tvg-logo="http://puntoz.net/LOGOS/discovery.turbop.png" group-title="LATINO",Discovery Turbo Latin America (1080p)
+https://cdnbarinas.tvzamora.com/dturbo/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryWorld.us@LatinAmerica" tvg-name="Discovery World " tvg-logo="https://i.ibb.co/D9TxF6V/discworsd.png" group-title="LATINO",Discovery World Brazil (720p)
 http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8
 #EXTINF:-1 tvg-id="DW.de@Espanol" tvg-name="DW Español" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="MEXICO",DW Espanol
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
+#EXTINF:-1 tvg-id="ELatinAmerica.us@South" tvg-name="USA | E! UHD" tvg-logo="http://apkip.tv/logos/USA/EEntertainmentTelevision.us.png" group-title="USA",E! Latin America (1080p)
+https://cdnbarinas.tvzamora.com/entertainment/index.m3u8
 #EXTINF:-1 tvg-id="Ecuavisa.ec@Guayaquil" tvg-name="Ecuavisa [Gquil]"  tvg-logo="https://i.ibb.co/xDQ0sKg/ecuavisa.png" group-title="ECUADOR",Ecuavisa Guayaquil
 https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8
 #EXTINF:-1 tvg-id="ElGourmet.ar@South" tvg-name="EN | EL GOURMET HD" tvg-logo="https://i.ibb.co/gVTnyDm/GOUE.png" group-title="ARGENTINA",El Gourmet South (1080p)
 https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
 #EXTINF:-1 tvg-id="ElNueve.ar@SD" tvg-name="ARG | El Nueve" tvg-logo="https://i.imgur.com/cJHP7bU.png" group-title="ARGENTINA",El Nueve 
 http://15.204.246.24:8080/elnueveHD/index.m3u8
+#EXTINF:-1 tvg-id="ElTreceInternacionalLatinAmerica.ar@SD" tvg-name="AR | EL TRECE" tvg-logo="https://static.epg.best/ar/El13.ar.png" group-title="ARGENTINA",El Trece Internacional Latin America (1080p)
+https://cdnbarinas.tvzamora.com/eltrece/index.m3u8
 #EXTINF:-1 tvg-id="EnerGeek.cl@HD" tvg-name="EnerGeek (720p)" tvg-logo="https://cdn.energeek.cl/logos/Marca-512.png" group-title="ANGUILLA",EnerGeek (1080p)
 https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=IPTVgh26
 #EXTINF:-1 tvg-id="EstrellaTV.us@SD" tvg-name="EN | ESTRELLA TV" tvg-logo="https://i.imgur.com/IZxjnyp.png" group-title="USA",Estrella TV (1080p)
@@ -100,20 +125,47 @@ http://168.228.44.241:9997/play/a06p/index.m3u8
 https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8
 #EXTINF:-1 tvg-id="FOXCentral.mx@CostaRica",FOX Central (1080p)
 http://181.78.106.127:5000/play/a009/index.m3u8
+#EXTINF:-1 tvg-id="FOXCentral.mx@CostaRica",FOX Central (1080p)
+http://186.33.57.100:8000/play/a2om/index.m3u8
+#EXTINF:-1 tvg-id="FOXCentral.mx@ElSalvador",FOX Central ElSalvador (1080p)
+http://186.33.57.100:8000/play/a2po/index.m3u8
+#EXTINF:-1 tvg-id="FOXCentral.mx@Guatemala",FOX Central Guatemala (1080p)
+http://186.33.57.100:8000/play/a2on/index.m3u8
+#EXTINF:-1 tvg-id="FOXCentral.mx@Nicaragua",FOX Central Nicaragua (1080p)
+http://186.33.57.100:8000/play/a2r5/index.m3u8
+#EXTINF:-1 tvg-id="FOX.mx@HD" tvg-name="US: Fox HD" tvg-logo="https://imgx.fubo.tv/station_logos/fox_new_c.png" group-title="MEXICO",FOX (1080p)
+http://186.33.57.100:8000/play/a1t9/index.m3u8
 #EXTINF:-1 tvg-id="HBOLatinAmerica.us@SD" tvg-name="HBO " tvg-logo="https://assets.stickpng.com/images/6132214100feb70004beb7ca.png" group-title="USA",HBO Latin America (720p)
 http://15.204.246.24:8080/HBOHD/index.m3u8
 #EXTINF:-1 tvg-id="HBO2LatinAmerica.us@HD" tvg-name="HBO 2 HD" tvg-logo="https://i.ibb.co/KV2tjc7/hbo2.png" group-title="LATINO",HBO 2 Latin America HD (720p)
 http://15.204.246.24:8080/HBO2HD/index.m3u8
+#EXTINF:-1 tvg-id="HBO2LatinAmerica.us@HD" tvg-name="CINE US | HBO 2" tvg-logo="https://static.epg.best/br/HBO2.br.png" group-title="USA",HBO 2 Latin America HD (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://cdnbarinas.tvzamora.com/hbo2/index.m3u8
 #EXTINF:-1 tvg-id="HBOFamilyLatinAmerica.us@SD" tvg-name="HBO FAMILY " tvg-logo="https://i.ibb.co/LRWCv9G/hbofam1.png" group-title="LATINO",HBO Family Latin America (720p) 
 http://15.204.246.24:8080/HBOFamilyHD/index.m3u8
+#EXTINF:-1 tvg-id="HBOFamilyLatinAmerica.us@HD" tvg-name="USA | HBO FAMILY" tvg-logo="http://apkip.tv/logos/USA/HBOFamily.us.png" group-title="USA",HBO Family Latin America HD (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://cdnbarinas.tvzamora.com/hbofamily/index.m3u8
 #EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us@SD" tvg-name="HBO PLUS" tvg-logo="https://i.ibb.co/HVFhb7C/hbo-3.png" group-title="USA",HBO+ Latin America (720p) 
 http://15.204.246.24:8080/HBOPlusHD/index.m3u8
+#EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us@SD" tvg-name="USA | HBO PLUS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/HBO_Plus.png" group-title="LATINO",HBO+ Latin America (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://cdnbarinas.tvzamora.com/hbomas/index.m3u8
 #EXTINF:-1 tvg-id="HBOPopLatinAmerica.us@SD" tvg-name="CINE | HBO POP" tvg-logo="https://i.ibb.co/nmPF9J3/hbopop2.png" group-title="USA",HBO Pop Latin America (1080p) [Geo-blocked]
 http://15.204.246.24:8080/HBOPOPHD/index.m3u8
+#EXTINF:-1 tvg-id="HBOPopLatinAmerica.us@SD" tvg-name="CINE | HBO POP" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/1280px-HBO_Pop.svg.png" group-title="LATINO",HBO Pop Latin America (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://cdnbarinas.tvzamora.com/hbopop/index.m3u8
 #EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="CINE | HBO XTREME " tvg-logo="https://i.postimg.cc/q7SD1rYX/HBO-XTREME-HD.png" group-title="LATINO",HBO Xtreme Latin America (1080p) [Geo-blocked]
 http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8
-#EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="CINE - HBO Xtreme (M)(1080)" tvg-logo="https://1.bp.blogspot.com/-SZ8DsKx6WHk/XkN9AsoXzII/AAAAAAAABWQ/Yxqzc1Ds71kYuQgf7xYBuX7bp0Ajj2pKgCLcBGAsYHQ/s200/66.png" group-title="USA",HBO Xtreme Latin America
+#EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="CINE - HBO Xtreme (1080)" tvg-logo="https://1.bp.blogspot.com/-SZ8DsKx6WHk/XkN9AsoXzII/AAAAAAAABWQ/Yxqzc1Ds71kYuQgf7xYBuX7bp0Ajj2pKgCLcBGAsYHQ/s200/66.png" group-title="USA",HBO Xtreme Latin America
 http://181.78.61.202:8000/play/a02a
+#EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="ZCL• HBO XTREME (HD)" tvg-logo="http://puntoz.net/LOGOS/hboxtreamb.png" group-title="CHILE ←",HBO Xtreme Latin America (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8
+#EXTINF:-1 tvg-id="HGTVLatinAmerica.us@Panregional" tvg-name="USA | HGTV" tvg-logo="http://apkip.tv/logos/USA/HGTV.us.png" group-title="USA",HGTV Latin America (1080p)
+https://cdnbarinas.tvzamora.com/hgtv/index.m3u8
 #EXTINF:-1 tvg-id="HistoryLatinAmerica.us@Panregional" tvg-name="HISTORY " tvg-logo="http://redworld.pro:8880/images/808e99e2aae48ae0129de1185b97dccb.png" group-title="USA",History Latin America 
 http://15.204.246.24:8080/HistoryHD/index.m3u8
 #EXTINF:-1 tvg-id="HistoryLatinAmerica.us@Panregional" tvg-name="History Channel HD | MX" tvg-logo="https://i.ibb.co/wgfpK2W/3245325437656876ty.png" group-title="LATINO",History Latin America (1080p)
@@ -188,11 +240,15 @@ http://190.93.224.42/SONY-CHANNEL/index.m3u8
 http://15.204.246.24:8080/SonyMoviesHD/index.m3u8
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@Panregional" tvg-name="STAR CHANNEL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="LATINO",Star Channel Latin America (1080p)
 http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
+#EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@Panregional" tvg-name="STAR CHANNEL" tvg-logo="https://seeklogo.com/images/S/star-channel-logo-21915A5369-seeklogo.com.png" group-title="USA",Star Channel Latin America (1080p)
+https://cdnbarinas.tvzamora.com/starchannel/index.m3u8
 #EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Panregional" tvg-name="STUDIO UNIVERSAL HD" tvg-logo="https://cdn.mitvstatic.com/channels/fd8cde27-1fa8-46f4-a2ff-96436bbe6912_m.jpg" group-title="LATINO",Studio Universal Latin 
 http://15.204.246.24:8080/StudioUniversalHD/index.m3u8
 #EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Panregional" tvg-name="STUDIO UNIVERSAL" tvg-logo="https://i.ibb.co/jL5S1mw/STUDIO.png" group-title="USA",Studio Universal Latin America (1080p)
 http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8
-#EXTINF:-1 tvg-id="TCMLatinAmerica.us@Chile" tvg-name="CINE | TCM " tvg-logo="https://logos.xbots.com.mx/3936.png" group-title="LATINO",TCM Latin America Chile (1080p)
+#EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Panregional" tvg-name="STUDIO UNIVERSAL (HD)" tvg-logo="http://puntoz.net/LOGOS/studiouniversalp.png" group-title="LATINO",Studio Universal Latin America
+https://cdnbarinas.tvzamora.com/studiouniversal/index.m3u8
+#EXTINF:-1 tvg-id="TCMLatinAmerica.us@Chile" tvg-name="CINE | TCM " tvg-logo="https://logos.xbots.com.mx/3936.png" group-title="CHILE",TCM Latin America Chile (1080p)
 https://streaming.onnethn.com/TCM_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalTDC.ar@SD" tvg-name="TDC TV Santa Fe  tvg-logo="https://i.imgur.com/nPG38B2.png" group-title="Argentina",Canal TDC
 https://tdcserver.com:19360/tdconlione-2/tdconlione-2.m3u8
@@ -214,6 +270,8 @@ https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae04
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
 #EXTINF:-1 tvg-id="Telemundo.us@WKAQTV" tvg-name="PR | TELEMUNDO" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7a/WKAQ_Logo_Telemundo_%282018-presente%29.png/revision/latest/scale-to-width-down/200?cb=20200308213727&path-prefix=es" group-title="USA",Telemundo WKAQ-TV
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master_1080.m3u8
+#EXTINF:-1 tvg-id="TelemundoInternacional.us@South" tvg-name="LAT | TELEMUNDO INTERNACIONAL SD" tvg-logo="http://vignette.wikia.nocookie.net/logopedia/images/9/9a/TelemundoInt2018.png" group-title="USA",Telemundo Internacional (1080p)
+https://cdnbarinas.tvzamora.com/telemundo/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="http://127.0.0.1/" group-title="Undefined",Telemundo Noticias Ahora (1080p)
 https://xumo-xumoent-ch827-uj0ch.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="Teletica7.cr@SD" tvg-name="CR | Teletica 7 " tvg-logo="http://redworld.pro:8880/images/aa7753b36872cd299835880f126002d8.png" group-title="COSTA RICA",Teletica 7 (720p)
@@ -230,16 +288,24 @@ https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC021/040/playlist.m3
 https://unlimited1-us.dps.live/thema/thema.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="FXLatinAmerica.us@Panregional" tvg-name="EN | FX FHD "  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="USA",FX Latin America 
 http://15.204.246.24:8080/FXHD/index.m3u8
+#EXTINF:-1 tvg-id="TLCLatinAmerica.us@Panregional" tvg-name="USA | TLC " tvg-logo="http://apkip.tv/logos/USA/TLC.us.png" group-title="USA",TLC Latin America (1080p)
+https://cdnbarinas.tvzamora.com/tlc/index.m3u8
 #EXTINF:-1 tvg-id="TNTLatinAmerica.us@Brazil" tvg-name="CINE | TNT " tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREx6xag_8jHvToBLGBqlHfK3Y6oMAi5cqnLw&usqp=CAU" group-title="BRASIL",TNT Latin America Brazil (720p)
 http://15.204.246.24:8080/TNTHD/index.m3u8
 #EXTINF:-1 tvg-id="TNTNovelas.us@ColombiaHD" tvg-name="EN | TNT NOVELAS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3a/Logo_TNT_Novelas.png" group-title="USA",TNT Novelas ColombiaHD (1080p)
 http://181.78.79.131:8000/play/a0na
+#EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us@Panregional" tvg-name="EN | TNT SERIES " tvg-logo="http://upload.wikimedia.org/wikipedia/commons/7/75/TNT_Series_Logo_2016.png" group-title="USA",TNT Series Latin America (1080p)
+https://cdnbarinas.tvzamora.com/tntseries/index.m3u8
 #EXTINF:-1 tvg-id="TNTSportsPremium.cl@HD" tvg-name="TNT SPORTS PREMIUM " tvg-logo="https://i.postimg.cc/wMmydQdY/descarga-2.png" group-title="CHILE",TNT Sports Premium HD (1080p)
 http://205.235.6.29:8000/play/a104/index.m3u8
 #EXTINF:-1 tvg-id="TVAgro.co@SD" tvg-name="CO | TV AGRO" tvg-logo="https://1.bp.blogspot.com/-QFD7HnsLCKs/X3Irz_DnKfI/AAAAAAAABjY/bqXo7qn-MmkSIx4pMnWUZr_pJ5bUV7aPgCLcBGAsYHQ/w200-h200/Tv%2Bagro.png" group-title="COLOMBIA",TVAgro (720p)
 http://181.78.211.244:8005/play/a06z/index.m3u8
 #EXTINF:-1 tvg-id="TVC.ec@SD" tvg-name="TVC " tvg-logo="http://redworld.pro:8880/images/65aa8c5cbbd669df1c69e46c155326f5.png" group-title="ECUADOR",TVC (720p)
 http://157.100.248.242:8080/TVCHD/index.m3u8
+#EXTINF:-1 tvg-id="TVChile.cl@SD" tvg-name="CL | TV CHILE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Logo_de_TV_Chile.png" group-title="CHILE",TV Chile (1080p)
+https://cdnbarinas.tvzamora.com/tvchile/index.m3u8
+#EXTINF:-1 tvg-id="TVMax.pa@SD" tvg-name="PA | TV MAX" tvg-logo="https://i.imgur.com/XcrkfGh.png" group-title="PANAMÁ",TVMax (1080p)
+http://186.33.57.100:8000/play/a27a/index.m3u8
 #EXTINF:-1 tvg-id="TVN.cl@SD" tvg-name="CL | TVN " tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1b/TVN2020.svg/revision/latest/scale-to-width-down/1000?cb=20210906211313" group-title="CHILE",TVN
 https://iptv.bitred.cl/tvn/index.m3u8
 #EXTINF:-1 tvg-id="TVPeru.pe@SD" tvg-name="PE| TV PERU" tvg-logo="http://redworld.pro:8880/images/3e24f2169df093c9157cfed8c0860672.png" group-title="PERU",PE | TV PERÚ
@@ -254,6 +320,8 @@ https://pantera1-100gb-cl-movistar.dps.live/tvquellon/tvquellon.smil/playlist.m3
 https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us@Colombia" tvg-name="UNIVERSAL CHANNEL " tvg-logo="http://www.vod-logo.net/photos/a1e1a4fa3d12c6e582f6e0d6286397fc.jpg" group-title="USA",Universal TV Latin America Colombia (1080p)
 http://38.134.250.110:8000/play/a006/index.m3u8
+#EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us@Panregional" tvg-name="UNIVERSAL TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/dc/Universal_TV_Logo_2018.png" group-title="LATINO",Universal TV Latin America (1080p)
+https://cdnbarinas.tvzamora.com/universalchannel/index.m3u8
 #EXTINF:-1 tvg-id="UniversalCinema.us@SD" tvg-name="CINE | UNIVERSAL CINEMA " tvg-logo="https://www.universalplus.com/assets/logo_cinema_hero.png" group-title="USA",Universal Cinema (1080p)
 http://45.167.1.138:8000/play/a06m
 #EXTINF:-1 tvg-id="UnivisionLatinAmerica.mx@SD" tvg-name="UNIVISION" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png" group-title="LATINO",Univision Latin America
@@ -262,12 +330,16 @@ http://15.204.246.24:8080/UnivisionHD/index.m3u8
 http://168.228.44.241:9997/play/a09d/index.m3u8
 #EXTINF:-1 tvg-id="UnsionTV.ec@SD" tvg-name="EC || UNSION DTV" tvg-logo="https://i.imgur.com/HQGBqGU.png" group-title="ECUADOR",Unsion TV (1080p)
 http://provedores.unsion.tv:8081/srt/1/playlist.m3u8
+#EXTINF:-1 tvg-id="USANetworkLatinAmerica.us@Panregional" tvg-name="ET | USA Network" tvg-logo="https://tmsimg.fancybits.co/assets/s11207_ll_h3_ae.png" group-title="USA",USA Network Latin America (1080p)
+https://cdnbarinas.tvzamora.com/usanetwork/index.m3u8
 #EXTINF:-1 tvg-id="VenevisionInternacional.ve@SD" tvg-name="Venevision Internacional " tvg-logo="https://i.imgur.com/vtGED07.jpg" group-title="VENEZUELA",Venevisión Internacional (720p)
 https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8
 #EXTINF:-1 tvg-id="VevoLatino.us@SD" tvg-name="USA-Vevo Latino " tvg-logo="https://i.imgur.com/D7SwmuB.png" group-title="USA",Vevo Latino (1080p)
 https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="WarnerChannel.us@Panregional" tvg-name="CINE - Warner Channel" tvg-logo="https://1.bp.blogspot.com/-FfuoassQMwg/XaqRIDyHsII/AAAAAAAAAXI/jd8OpoO8C20tOoSbCOmLgf-lG87ZA8V5gCLcBGAsYHQ/s200/18.png" group-title="LATINO",Warner Channel (720p)
 http://181.78.197.59:8000/play/a07s/index.m3u8
+#EXTINF:-1 tvg-id="WarnerChannel.us@Panregional" tvg-name="C/S• WARNER CHANNEL (HD) »1«" tvg-logo="https://i.ibb.co/vJrZD2P/WARNERTV.jpg" group-title="USA",Warner Channel (1080p)
+https://cdnbarinas.tvzamora.com/warner/index.m3u8
 #EXTINF:-1 tvg-id="WillaxTV.pe@SD" tvg-name="PE | WILLAX HD" tvg-logo="https://i.ibb.co/sJyp1mYH/WILLAX.png" group-title="PERU",Willax TV
 http://190.93.224.42/WILLAX/index.m3u8
 #EXTINF:-1 tvg-id="SportitaliaSolocalcio.it@SD" tvg-name="|IT| SPORTITALIA CALCIO" tvg-logo="" group-title="INTERNACIONALES",Sportitalia Solocalcio (1080p)
@@ -377,8 +449,6 @@ https://streams2.sofast.tv/sofast3/v1/019835b55bef1ebd4704326f84ec86/019835ca63d
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",Mundo Series (1080p)
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e3189902-0967-48a7-9d32-9401e34471c6/manifest.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S03 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8ZvIFsT3GFHjaiZ7JLaDD7co5F3.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S03 E01
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298338.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S03 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k2Ktv1CgT8UZif5rENxBf395qSN.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S03 E02
 http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298339.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S03 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cPZAfgWRP0RxNHw6cE3eEr1knRB.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S03 E03
@@ -437,14 +507,62 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/590135.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/590138.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BR | PREMIERE 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Premiere_%282017%29_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="BRASIL",BR | PREMIERE 1
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/236524.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="Dep|| CDO BASICO SD" tvg-name="DEP | CDO BÁSICO SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7c/CDO_2021.png/revision/latest?cb=20211122020635&path-prefix=es" group-title="DEPORTES",DEP | CDO BÁSICO SD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/12826.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="DEP | CLARO SPORTS 1 HD" tvg-logo="https://static.epg.best/co/ClaroSports.co.png" group-title="DEPORTES",DEP | CLARO SPORTS 1 HD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/469052.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="DEP | DIRECTV SPORTS SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/ca/DirecTV_Sports_Latin_America_%282018%29.png" group-title="DEPORTES",DEP | DIRECTV SPORTS SD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/635301.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="DEP | DIRECTV SPORTS  2 HD COL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/DirecTV_Sports_2_Latin_America_%282018%29.png/1200px-DirecTV_Sports_2_Latin_America_%282018%29.png" group-title="DEPORTES",DEP | DIRECTV SPORTS  2 HD COL
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/257326.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="fox.sports.2.ar" tvg-name="DEP | FOX SPORTS 2 FHD" tvg-logo="http://i.ibb.co/D7Dbqf8/Fox-Sports-2-Logo.png" group-title="DEPORTES",DEP | FOX SPORTS 2 FHD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/186606.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="foxsports3.mx" tvg-name="DEP | FOX SPORTS 3 HD" tvg-logo="https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.foromedios.com%2Fgallery%2Fimage%2F10010-fox-sports-3-arg-2023-png%2F&psig=AOvVaw2DU7AY3rBWjZ8IElNCBRVp&ust=1736616782784000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCKjfveXX64oDFQAAAAAdAAAAABAJ" group-title="DEPORTES",DEP | FOX SPORTS 3 HD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/19496.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="MEX | ESPN 2" tvg-logo="https://i.postimg.cc/LXsTfXrz/2.png" group-title="ESPN PACK",MEX | ESPN 2
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/588134.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="ARG | ESPN 2" tvg-logo="https://i.postimg.cc/LXsTfXrz/2.png" group-title="ESPN PACK",ARG | ESPN 2
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/588138.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="futv.cr" tvg-name="CR | FUTV" tvg-logo="https://ticourbano.com/wp-content/uploads/2020/01/FUTV-Costa-Rica-2020.jpg" group-title="COSTA RICA",CR | FUTV
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/11034.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CR | COTO BRUS TV" tvg-logo="https://cotobrustv.com/App/assets/logo.png" group-title="COSTA RICA",CR | COTO BRUS TV
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/610868.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="caracolinternacional.co" tvg-name="CO | CARACOL INTERNACIONAL" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d0/Caracol_Internacional_%28alternate%29.svg/revision/latest/scale-to-width-down/250?cb=20250711022050" group-title="COLOMBIA",CO | CARACOL INTERNACIONAL
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/211350.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | ENT COMEDY" tvg-logo="https://www.40mediagroup.com/channels/sm/ent-comedy.webp" group-title="CINE PREMIUM",CINE | ENT COMEDY
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/680811.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | ENT EXTREME" tvg-logo="https://www.40mediagroup.com/channels/sm/ent-extreme.webp" group-title="CINE PREMIUM",CINE | ENT EXTREME
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/680814.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="film.arts.mx" tvg-name="CINE | FILM & ARTS HD" tvg-logo="http://revistamomentos.co/wp-content/uploads/2017/06/Logo-Film-Arts.png" group-title="CINE PREMIUM",CINE | FILM & ARTS HD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/19535.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="golden.plus.mx" tvg-name="CINE | GOLDEN PLUS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/51/Golden_Plus_2020.png/revision/latest/scale-to-width-down/310?cb=20210512164553&path-prefix=es" group-title="CINE PREMIUM",CINE | GOLDEN PLUS
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/53089.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | GOLDEN PREMIER 2 NORTE HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/90/Golden_Premier_2_2020.png/revision/latest?cb=20201201141739&path-prefix=es" group-title="CINE PREMIUM",CINE | GOLDEN PREMIER 2 NORTE HD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/469057.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="24.horas.es" tvg-name="CINE | UNIVERSAL REALITY FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/34/Universal_Reality.png/revision/latest/scale-to-width-down/250?cb=20211201172008" group-title="CINE PREMIUM",CINE | UNIVERSAL REALITY FHD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/198741.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="foxactionhd.mx" tvg-name="CINE | UNIVERSAL CRIME FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/03/Universal_Crime_2021.png/revision/latest/scale-to-width-down/250?cb=20220102014712&path-prefix=es" group-title="CINE PREMIUM",CINE | UNIVERSAL CRIME FHD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/185163.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Halloween: La maldición de Michael Myers" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gZTdirlRJUAJz36ex46VF1kUrpJ.jpg" group-title="TERROR",Halloween: La maldición de Michael Myers
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/14906.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Operación Trueno" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o0jRoltN36GytnbQt1TIZOZkUbp.jpg" group-title="PELÍCULAS RETRO",Operación Trueno
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/235622.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Avatar: Fuego y ceniza (2025)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vHtH4xdcTbaCVftGwaeGFHfOB3p.jpg" group-title="FICCIÓN DUAL AUDIO",Avatar: Fuego y ceniza (2025)
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/628672.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Avatar: Aang, El último Maestro Aire (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gXyICsxc1amVyziopCT4yhnelNv.jpg" group-title="ESTRENOS 2026",Avatar: Aang, El último Maestro Aire (2026)
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/662711.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ghost in the Shell 2: Innocence" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ltaWpzIbNWUnGlPLLre4tDi0PU8.jpg" group-title="ACCIÓN",Ghost in the Shell 2: Innocence
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/13452.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Aquaman y el reino perdido" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a0QwtpUNIKjOlNoOVmk7d2LFnQW.jpg" group-title="ESTRENOS 2024",Aquaman y el reino perdido
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/529465.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Operación trueno" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2JalaaK8ohnACUSGFcFAKthUiPn.jpg" group-title="PELÍCULAS RETRO",Operación trueno
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/588190.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="TRON: Legacy" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/scGdKNZYwAxqibLSe89PTev6pet.jpg" group-title="VERSIONES ESPECIALES",TRON: Legacy
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/128129.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="X-Men: Fénix oscura" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdByKDkfyVuVSrkllzxKYXiZmTd.jpg" group-title="PELÍCULAS MARVEL",X-Men: Fénix oscura
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/93602.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El hobbit: La batalla de los cinco ejércitos" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6OiNSLcRKJsBLXwb6DEi6IQ0JFk.jpg" group-title="AVENTURA DUAL AUDIO",El hobbit: La batalla de los cinco ejércitos
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/243640.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Terminator" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kbPqRWsGS1siVUeEFVtLKloTG0Y.jpg" group-title="FICCIÓN",Terminator
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/14366.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S01 E09" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S01 E09
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/101459.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S01 E10" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S01 E10
@@ -563,12 +681,6 @@ http://livetv-plus.com:8880/series/CR70706134/CPTJD/644866.mp4
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/646796.mp4
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="INVENCIBLE (2021) S04 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zCgPbsPJ7d1qlXVn1cKvTlcob1H.jpg" group-title="ZONA AMAZON PRIME",INVENCIBLE (2021) S04 E08
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/648067.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="X-Men: Fénix oscura" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdByKDkfyVuVSrkllzxKYXiZmTd.jpg" group-title="PELÍCULAS MARVEL",X-Men: Fénix oscura
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/93602.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El hobbit: La batalla de los cinco ejércitos" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6OiNSLcRKJsBLXwb6DEi6IQ0JFk.jpg" group-title="AVENTURA DUAL AUDIO",El hobbit: La batalla de los cinco ejércitos
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/243640.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Terminator" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kbPqRWsGS1siVUeEFVtLKloTG0Y.jpg" group-title="FICCIÓN",Terminator
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/14366.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S04 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S04 E01
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/423992.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S04 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S04 E02
@@ -583,42 +695,6 @@ http://livetv-plus.com:8880/series/CR70706134/CPTJD/455610.mkv
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/455609.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S04 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S04 E07
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/464004.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="winsportsplus.co" tvg-name="F CO | WIN SPORTS +." tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Win%2B_F%C3%BAtbol_logo.svg/800px-Win%2B_F%C3%BAtbol_logo.svg.png" group-title="FUTBOL COLOMBIANO",F CO | WIN SPORTS +.
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/516933.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="beinsports.us" tvg-name="SPORTS | BEIN SPORTS*" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg/500px-BeIN_Sports_logo_%28vertical_version%29.svg.png" group-title="USA SPORTS ⭐️",SPORTS | BEIN SPORTS*
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/55547.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="fox.sports.2.ar" tvg-name="DEP | FOX SPORTS 2 ARG HD" tvg-logo="http://i.ibb.co/D7Dbqf8/Fox-Sports-2-Logo.png" group-title="DEPORTES",DEP | FOX SPORTS 2 ARG HD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/19652.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="foxsports3.mx" tvg-name="DEP | FOX SPORTS 3 HD" tvg-logo="https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.foromedios.com%2Fgallery%2Fimage%2F10010-fox-sports-3-arg-2023-png%2F&psig=AOvVaw2DU7AY3rBWjZ8IElNCBRVp&ust=1736616782784000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCKjfveXX64oDFQAAAAAdAAAAABAJ" group-title="DEPORTES",DEP | FOX SPORTS 3 HD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/19496.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="MEX | ESPN 2" tvg-logo="https://i.postimg.cc/LXsTfXrz/2.png" group-title="ESPN PACK",MEX | ESPN 2
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/588134.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="td.plus.2.cr" tvg-name="CR | TD+ 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b7/TD_M%C3%A1s_Logo.png" group-title="COSTA RICA",CR | TD+ 2
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/48634.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="futv.cr" tvg-name="CR | FUTV" tvg-logo="https://ticourbano.com/wp-content/uploads/2020/01/FUTV-Costa-Rica-2020.jpg" group-title="COSTA RICA",CR | FUTV
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/11034.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CR | COTO BRUS TV" tvg-logo="https://cotobrustv.com/App/assets/logo.png" group-title="COSTA RICA",CR | COTO BRUS TV
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/610868.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="caracolinternacional.co" tvg-name="CO | CARACOL INTERNACIONAL" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d0/Caracol_Internacional_%28alternate%29.svg/revision/latest/scale-to-width-down/250?cb=20250711022050" group-title="COLOMBIA",CO | CARACOL INTERNACIONAL
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/211350.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Halloween: La maldición de Michael Myers" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gZTdirlRJUAJz36ex46VF1kUrpJ.jpg" group-title="TERROR",Halloween: La maldición de Michael Myers
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/14906.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Operación Trueno" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o0jRoltN36GytnbQt1TIZOZkUbp.jpg" group-title="PELÍCULAS RETRO",Operación Trueno
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/235622.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Avatar: Fuego y ceniza (2025)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vHtH4xdcTbaCVftGwaeGFHfOB3p.jpg" group-title="FICCIÓN DUAL AUDIO",Avatar: Fuego y ceniza (2025)
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/628672.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Avatar: Aang, El último Maestro Aire (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gXyICsxc1amVyziopCT4yhnelNv.jpg" group-title="ESTRENOS 2026",Avatar: Aang, El último Maestro Aire (2026)
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/662711.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ghost in the Shell 2: Innocence" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ltaWpzIbNWUnGlPLLre4tDi0PU8.jpg" group-title="ACCIÓN",Ghost in the Shell 2: Innocence
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/13452.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Aquaman y el reino perdido" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a0QwtpUNIKjOlNoOVmk7d2LFnQW.jpg" group-title="ESTRENOS 2024",Aquaman y el reino perdido
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/529465.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Huida del planeta de los simios" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mCbFub0UiNQi3SBSOjwGNLhEroc.jpg" group-title="ACCIÓN",Huida del planeta de los simios
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/95803.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Operación trueno" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2JalaaK8ohnACUSGFcFAKthUiPn.jpg" group-title="PELÍCULAS RETRO",Operación trueno
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/588190.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="TRON: Legacy" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/scGdKNZYwAxqibLSe89PTev6pet.jpg" group-title="VERSIONES ESPECIALES",TRON: Legacy
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/128129.mp4
 #EXTINF:-1 tvg-id="" tvg-name="The Boys S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/83vFYTHtCqWwaDtZluSU8bmnFYG.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",The Boys S01 E01
 http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/300237.mp4
 #EXTINF:-1 tvg-id="" tvg-name="The Boys S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1XzqWHBFvddrO2sazXzaCTtFEeA.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",The Boys S01 E02
@@ -2719,3 +2795,4 @@ http://livetv-plus.com:8880/series/CR70706134/CPTJD/677874.mp4
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/677875.mp4
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Avatar: Los Siete Refugios (2026) S01 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iMs2rnOGZm37pdGkWGbEtNewvJv.jpg" group-title="ANIMACION",Avatar: Los Siete Refugios (2026) S01 E13
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/677876.mp4
+
