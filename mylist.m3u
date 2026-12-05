@@ -308,11 +308,7 @@ https://cdnbarinas.tvzamora.com/tvchile/index.m3u8
 http://186.33.57.100:8000/play/a27a/index.m3u8
 #EXTINF:-1 tvg-id="TVN.cl@SD" tvg-name="CL | TVN " tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1b/TVN2020.svg/revision/latest/scale-to-width-down/1000?cb=20210906211313" group-title="CHILE",TVN
 https://iptv.bitred.cl/tvn/index.m3u8
-#EXTINF:-1 tvg-id="TVPeru.pe@SD" tvg-name="PE| TV PERU" tvg-logo="http://redworld.pro:8880/images/3e24f2169df093c9157cfed8c0860672.png" group-title="PERU",PE | TV PERÚ
-https://cablered.iptvperu.tv:1936/cablered/tvperu_new/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPeru.pe@SD" tvg-name="PE | TV PERÚ" tvg-logo="https://i.ibb.co/sfbmzW7/TVPERU.png" group-title="PERU",TV Peru
-http://190.93.224.42/TV-PERU/index.m3u8
-#EXTINF:-1 tvg-id="TVPeru.pe@SD" tvg-name="PE: TV PERU" tvg-logo="https://docdog.top/logo/countries/peru/TVPERU.png" group-title="PERU",TVPeru
 http://190.93.224.42/VIVA-TV/index.m3u8
 #EXTINF:-1 tvg-id="Canal2Quellon.cl@SD" tvg-name="CHI-TV Quellón " tvg-logo="https://i.imgur.com/MOwLCwT.png" group-title="CHILE",TV Quellón (1080p) 
 https://pantera1-100gb-cl-movistar.dps.live/tvquellon/tvquellon.smil/playlist.m3u8
@@ -448,9 +444,6 @@ https://streams2.sofast.tv/umaxx/v1/01971c1e82751ebd47042b72b0c032/01971c2023791
 https://streams2.sofast.tv/sofast3/v1/019835b55bef1ebd4704326f84ec86/019835ca63dd1ebd416a5a78cf461/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",Mundo Series (1080p)
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e3189902-0967-48a7-9d32-9401e34471c6/manifest.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S03 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k2Ktv1CgT8UZif5rENxBf395qSN.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S03 E02
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298339.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S03 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cPZAfgWRP0RxNHw6cE3eEr1knRB.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S03 E03
 http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298340.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S03 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n2lU9BoMU44ggA6GlayiPKdBrbU.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S03 E04
@@ -515,12 +508,8 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/635301.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/257326.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="fox.sports.2.ar" tvg-name="DEP | FOX SPORTS 2 FHD" tvg-logo="http://i.ibb.co/D7Dbqf8/Fox-Sports-2-Logo.png" group-title="DEPORTES",DEP | FOX SPORTS 2 FHD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/186606.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="foxsports3.mx" tvg-name="DEP | FOX SPORTS 3 HD" tvg-logo="https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.foromedios.com%2Fgallery%2Fimage%2F10010-fox-sports-3-arg-2023-png%2F&psig=AOvVaw2DU7AY3rBWjZ8IElNCBRVp&ust=1736616782784000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCKjfveXX64oDFQAAAAAdAAAAABAJ" group-title="DEPORTES",DEP | FOX SPORTS 3 HD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/19496.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="MEX | ESPN 2" tvg-logo="https://i.postimg.cc/LXsTfXrz/2.png" group-title="ESPN PACK",MEX | ESPN 2
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/588134.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="ARG | ESPN 2" tvg-logo="https://i.postimg.cc/LXsTfXrz/2.png" group-title="ESPN PACK",ARG | ESPN 2
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/588138.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="futv.cr" tvg-name="CR | FUTV" tvg-logo="https://ticourbano.com/wp-content/uploads/2020/01/FUTV-Costa-Rica-2020.jpg" group-title="COSTA RICA",CR | FUTV
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/11034.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CR | COTO BRUS TV" tvg-logo="https://cotobrustv.com/App/assets/logo.png" group-title="COSTA RICA",CR | COTO BRUS TV
@@ -531,24 +520,48 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/211350.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/680811.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | ENT EXTREME" tvg-logo="https://www.40mediagroup.com/channels/sm/ent-extreme.webp" group-title="CINE PREMIUM",CINE | ENT EXTREME
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/680814.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="film.arts.mx" tvg-name="CINE | FILM & ARTS HD" tvg-logo="http://revistamomentos.co/wp-content/uploads/2017/06/Logo-Film-Arts.png" group-title="CINE PREMIUM",CINE | FILM & ARTS HD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/19535.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="golden.plus.mx" tvg-name="CINE | GOLDEN PLUS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/51/Golden_Plus_2020.png/revision/latest/scale-to-width-down/310?cb=20210512164553&path-prefix=es" group-title="CINE PREMIUM",CINE | GOLDEN PLUS
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/53089.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | GOLDEN PREMIER 2 NORTE HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/90/Golden_Premier_2_2020.png/revision/latest?cb=20201201141739&path-prefix=es" group-title="CINE PREMIUM",CINE | GOLDEN PREMIER 2 NORTE HD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/469057.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="24.horas.es" tvg-name="CINE | UNIVERSAL REALITY FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/34/Universal_Reality.png/revision/latest/scale-to-width-down/250?cb=20211201172008" group-title="CINE PREMIUM",CINE | UNIVERSAL REALITY FHD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/198741.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="foxactionhd.mx" tvg-name="CINE | UNIVERSAL CRIME FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/03/Universal_Crime_2021.png/revision/latest/scale-to-width-down/250?cb=20220102014712&path-prefix=es" group-title="CINE PREMIUM",CINE | UNIVERSAL CRIME FHD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/185163.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="SPORTS | NBCSN  CHICAGO" tvg-logo="https://images.seeklogo.com/logo-png/58/3/nbc-sports-logo-png_seeklogo-582047.png" group-title="USA SPORTS ⭐️",SPORTS | NBCSN  CHICAGO
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/218759.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CR | CANAL 38 OPA" tvg-logo="https://genteopa.com/wp-content/uploads/2024/03/cropped-logo-opa-1.png" group-title="COSTA RICA",CR | CANAL 38 OPA
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/509045.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="winsportsplus.co" tvg-name="CO | WIN SPORTS+ HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Win%2B_F%C3%BAtbol_logo.svg/800px-Win%2B_F%C3%BAtbol_logo.svg.png" group-title="COLOMBIA",CO | WIN SPORTS+ HD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/395946.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="foxcomedyhd.mx" tvg-name="CINE | UNIVERSAL PREMIERE SUR FHD" tvg-logo="https://www.universalplus.com/assets/logo_premiere_hero.png" group-title="CINE PREMIUM",CINE | UNIVERSAL PREMIERE SUR FHD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/198730.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="hbo.mundi.ar" tvg-name="CINE | HBO MUNDI SUR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/HBO_Mundi.svg/1200px-HBO_Mundi.svg.png" group-title="CINE PREMIUM",CINE | HBO MUNDI SUR
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/158467.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="cinecanal.mx" tvg-name="CINE | CINECANAL HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ea/Cinecanal_1995.png/revision/latest?cb=20191214040757&path-prefix=es" group-title="CINE PREMIUM",CINE | CINECANAL HD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/9494.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | EUROPA EUROPA" tvg-logo="https://ewsat.com/img/EUROPA_EUROPA.png" group-title="CINE PREMIUM",CINE | EUROPA EUROPA
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/473708.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="syfy.mx" tvg-name="CINE | SYFY SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c6/SYFY_Logo_2020.png" group-title="CINE PREMIUM",CINE | SYFY SD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/19561.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | ENT MOVIES" tvg-logo="https://www.40mediagroup.com/channels/ent-movies.webp" group-title="CINE PREMIUM",CINE | ENT MOVIES
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/680801.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | ENT CHANNEL" tvg-logo="https://static.elektamedia.com/ch/entch.png" group-title="CINE PREMIUM",CINE | ENT CHANNEL
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/680802.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | ENT DRAMA" tvg-logo="https://www.40mediagroup.com/channels/ent-drama.webp" group-title="CINE PREMIUM",CINE | ENT DRAMA
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/680803.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | ENT CLASSICS" tvg-logo="https://www.40mediagroup.com/channels/ent-classic.webp" group-title="CINE PREMIUM",CINE | ENT CLASSICS
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/680804.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | ENT LIFE" tvg-logo="https://www.40mediagroup.com/channels/ent-life.webp" group-title="CINE PREMIUM",CINE | ENT LIFE
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/680806.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | ENT FAMILY" tvg-logo="https://static.elektamedia.com/ch/entf.png" group-title="CINE PREMIUM",CINE | ENT FAMILY
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/680807.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="EN | SONY COMEDIAS" tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/e9c044f2-3aa1-4fee-94ae-5445d49a988a/delgzci-8a48149c-b3d2-4384-92aa-e37c8f329316.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcL2U5YzA0NGYyLTNhYTEtNGZlZS05NGFlLTU0NDVkNDlhOTg4YVwvZGVsZ3pjaS04YTQ4MTQ5Yy1iM2QyLTQzODQtOTJhYS1lMzdjOGYzMjkzMTYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.Vj5XzqytHKAhgY9rs5faxh_pS49-xEy_Rlp3pbpmE60" group-title="ENTRETENIMIENTO",EN | SONY COMEDIAS
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/276162.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="EN | ETC TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fa/ETC_2016-actual.png" group-title="ENTRETENIMIENTO",EN | ETC TV
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/394826.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Halloween: La maldición de Michael Myers" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gZTdirlRJUAJz36ex46VF1kUrpJ.jpg" group-title="TERROR",Halloween: La maldición de Michael Myers
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/14906.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Operación Trueno" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o0jRoltN36GytnbQt1TIZOZkUbp.jpg" group-title="PELÍCULAS RETRO",Operación Trueno
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/235622.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Avatar: Fuego y ceniza (2025)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vHtH4xdcTbaCVftGwaeGFHfOB3p.jpg" group-title="FICCIÓN DUAL AUDIO",Avatar: Fuego y ceniza (2025)
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/628672.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Avatar: Aang, El último Maestro Aire (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gXyICsxc1amVyziopCT4yhnelNv.jpg" group-title="ESTRENOS 2026",Avatar: Aang, El último Maestro Aire (2026)
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/662711.mp4
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ghost in the Shell 2: Innocence" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ltaWpzIbNWUnGlPLLre4tDi0PU8.jpg" group-title="ACCIÓN",Ghost in the Shell 2: Innocence
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/13452.mp4
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Aquaman y el reino perdido" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a0QwtpUNIKjOlNoOVmk7d2LFnQW.jpg" group-title="ESTRENOS 2024",Aquaman y el reino perdido
@@ -667,8 +680,6 @@ http://livetv-plus.com:8880/series/CR70706134/CPTJD/101508.mkv
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/101509.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S05 E12" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S05 E12
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/101510.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="INVENCIBLE (2021) S04 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zCgPbsPJ7d1qlXVn1cKvTlcob1H.jpg" group-title="ZONA AMAZON PRIME",INVENCIBLE (2021) S04 E02
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/641034.mp4
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="INVENCIBLE (2021) S04 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zCgPbsPJ7d1qlXVn1cKvTlcob1H.jpg" group-title="ZONA AMAZON PRIME",INVENCIBLE (2021) S04 E03
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/641035.mp4
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="INVENCIBLE (2021) S04 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zCgPbsPJ7d1qlXVn1cKvTlcob1H.jpg" group-title="ZONA AMAZON PRIME",INVENCIBLE (2021) S04 E04
@@ -2547,210 +2558,6 @@ http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27720.mkv
 http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27721.mkv
 #EXTINF:-1 tvg-name="Rurouni Kenshin S03E32" tvg-logo="http://tv.proyectox.vip:8080/images/f74d57feb086ae073860be1e6d303c82.jpg" group-title="SERIES-ANIME",Rurouni Kenshin S03E32
 http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/27722.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/i2TH1xoyz3Q09ubl3FZfsQSSpzg.jpg" group-title="SERIES-ANIME",Slam Dunk S01E01
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97355.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kOb1vsckvHMoSWHjnglBvz8VMyZ.jpg" group-title="SERIES-ANIME",Slam Dunk S01E02
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97356.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/r0AaYwGfbqT6923A2HJ52fKZ3fw.jpg" group-title="SERIES-ANIME",Slam Dunk S01E03
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97357.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vxvkzNVmW8K4jEPJiPAFlS65afZ.jpg" group-title="SERIES-ANIME",Slam Dunk S01E04
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97358.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zN0Fu0irvo7YnGYUAp0p8MtQpBQ.jpg" group-title="SERIES-ANIME",Slam Dunk S01E05
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97359.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pDHTJ8t5iczSxUUZXkz57YS48wm.jpg" group-title="SERIES-ANIME",Slam Dunk S01E06
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97360.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pDHTJ8t5iczSxUUZXkz57YS48wm.jpg" group-title="SERIES-ANIME",Slam Dunk S01E06
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97361.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zQ8LzJR3VtAzIoZYh8nQZwv1zyX.jpg" group-title="SERIES-ANIME",Slam Dunk S01E07
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97362.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/caPOdGlwGSiNPdKy8gHyBisqDfA.jpg" group-title="SERIES-ANIME",Slam Dunk S01E08
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97363.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nR64vZyG5jAQQQXguRxuTMhp9jn.jpg" group-title="SERIES-ANIME",Slam Dunk S01E09
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97364.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hPFaHU7t51aVrJts5uBtZHdoYg9.jpg" group-title="SERIES-ANIME",Slam Dunk S01E10
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97365.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E100" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gkYVh0OuqC7bADGgkWwH9eFRjx1.jpg" group-title="SERIES-ANIME",Slam Dunk S01E100
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97455.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E101" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o4rnQI85QOP2LMRJAaNvEQRBKnV.jpg" group-title="SERIES-ANIME",Slam Dunk S01E101
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97456.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wPhhpgtuPKXZYZsMpP1VeOHFpsP.jpg" group-title="SERIES-ANIME",Slam Dunk S01E11
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97366.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8pt9CBtGc07TVuUsYKBEbPxNUj9.jpg" group-title="SERIES-ANIME",Slam Dunk S01E12
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97367.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hBryawRDPICTh2jW5mmGrDnSvl7.jpg" group-title="SERIES-ANIME",Slam Dunk S01E13
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97368.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rAuhCyH5KRYt5hwYzUOzpmDGFb4.jpg" group-title="SERIES-ANIME",Slam Dunk S01E14
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97369.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bKAYBBnvbEbnmktGrreinpBQ0lA.jpg" group-title="SERIES-ANIME",Slam Dunk S01E15
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97370.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5QWR2KSuD1vIwvSealXkYHHYmtm.jpg" group-title="SERIES-ANIME",Slam Dunk S01E16
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97371.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zKyjYnYuIONR7vjFCdi266gLKRs.jpg" group-title="SERIES-ANIME",Slam Dunk S01E17
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97372.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rQhCXkysT7kOGrpbNjVIAjNIigY.jpg" group-title="SERIES-ANIME",Slam Dunk S01E18
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97373.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n3GORsJvxB7W4m7adHxq3dZ540s.jpg" group-title="SERIES-ANIME",Slam Dunk S01E19
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97374.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pLTyDKGwuix9rdFEhqoR7NP62um.jpg" group-title="SERIES-ANIME",Slam Dunk S01E20
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97375.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E21" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/j6RhvciOlc27axfZ5OhlWpxEjC1.jpg" group-title="SERIES-ANIME",Slam Dunk S01E21
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97376.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z8pCydYzoISk3hUCdGY4IaQXpxl.jpg" group-title="SERIES-ANIME",Slam Dunk S01E22
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97377.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E23" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oDQYpWuRdYoGWXSxOPanu71dOv9.jpg" group-title="SERIES-ANIME",Slam Dunk S01E23
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97378.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E24" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rZwGMbRCtNz2YmXor8KpU6exDMv.jpg" group-title="SERIES-ANIME",Slam Dunk S01E24
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97379.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E25" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/A6aBs0WOhV7XNNSu5IlpOoHYWll.jpg" group-title="SERIES-ANIME",Slam Dunk S01E25
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97380.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E26" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5DAmnPhjCcZUKt7smu8LlAt1Dnu.jpg" group-title="SERIES-ANIME",Slam Dunk S01E26
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97381.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E27" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xcTbl5C1i2EI7rGWhMDfwt5cvNR.jpg" group-title="SERIES-ANIME",Slam Dunk S01E27
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97382.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E28" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h7jmUTCDWxOlF7mzT8bsGN8NdNn.jpg" group-title="SERIES-ANIME",Slam Dunk S01E28
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97383.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E29" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yjB8JKQTIhPdBqJNQk0zFf5T1nC.jpg" group-title="SERIES-ANIME",Slam Dunk S01E29
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97384.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E30" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ihB46HR0PPQT9XnxMeoyL55H47W.jpg" group-title="SERIES-ANIME",Slam Dunk S01E30
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97385.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E31" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eQR6IE1CaHw2hVXN6efrUv7RlbO.jpg" group-title="SERIES-ANIME",Slam Dunk S01E31
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97386.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E32" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fIcQ2oOqPjHaWrAYVM7fvG3D5EF.jpg" group-title="SERIES-ANIME",Slam Dunk S01E32
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97387.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E33" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nP0VhVJhIo3xTVNJW36kSokOLA6.jpg" group-title="SERIES-ANIME",Slam Dunk S01E33
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97388.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E34" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yDMwg3oBluFRS3XcEhZOodEWuTY.jpg" group-title="SERIES-ANIME",Slam Dunk S01E34
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97389.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E35" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tjXZhXIpPmVw71twHsUxwgZYQgN.jpg" group-title="SERIES-ANIME",Slam Dunk S01E35
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97390.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E36" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k70H7lHc0NilYN04W4KDQYi9PWD.jpg" group-title="SERIES-ANIME",Slam Dunk S01E36
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97391.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E37" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sYnVDk7skR1XY4Pw74vJ0MfpFMR.jpg" group-title="SERIES-ANIME",Slam Dunk S01E37
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97392.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E38" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iqI6QTiaFAVoj7M5qHzzrHBQlC.jpg" group-title="SERIES-ANIME",Slam Dunk S01E38
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97393.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E39" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nxsDyMuDFz4Ys4e69yy1jTlj0Hk.jpg" group-title="SERIES-ANIME",Slam Dunk S01E39
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97394.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E40" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qWiA1TANxjQMD1aWwpxVSaG4CKR.jpg" group-title="SERIES-ANIME",Slam Dunk S01E40
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97395.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E41" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/u1ZkSdGFkrwOQUEmvXTIbBzE1uM.jpg" group-title="SERIES-ANIME",Slam Dunk S01E41
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97396.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E42" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cpvtB0FMoG1To9pdyASs8v7HweP.jpg" group-title="SERIES-ANIME",Slam Dunk S01E42
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97397.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E43" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wp2jO3cLi58gtVdKMuSxIaRiJJf.jpg" group-title="SERIES-ANIME",Slam Dunk S01E43
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97398.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E44" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vWDrKXsFlmqHjuN8AC2YW5vfsXv.jpg" group-title="SERIES-ANIME",Slam Dunk S01E44
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97399.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E45" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/37gGkIjSBguLFrYCvy6dYKPBYAe.jpg" group-title="SERIES-ANIME",Slam Dunk S01E45
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97400.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E46" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vPyKvr3lhfJAiEQjOhYVZJXz0GF.jpg" group-title="SERIES-ANIME",Slam Dunk S01E46
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97401.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E47" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hcR64AqWaEtoIc9YcxFHw4GsLB3.jpg" group-title="SERIES-ANIME",Slam Dunk S01E47
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97402.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E48" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uDERR7OBHOAbrYUd4uGTotpojHn.jpg" group-title="SERIES-ANIME",Slam Dunk S01E48
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97403.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E49" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2v6LPI4VgtFcTLipaM5z7NnS3Xa.jpg" group-title="SERIES-ANIME",Slam Dunk S01E49
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97404.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E50" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/f2jbE69zT0mj1ntO59gl6zNGHYF.jpg" group-title="SERIES-ANIME",Slam Dunk S01E50
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97405.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E51" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bhuzurqnGLMmiwVBDNOGQZG22MG.jpg" group-title="SERIES-ANIME",Slam Dunk S01E51
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97406.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E52" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w3aNcS6DOzZthCOhLUn6DBjxlSn.jpg" group-title="SERIES-ANIME",Slam Dunk S01E52
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97407.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E53" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/azXBrSOadjvUvoRzd0w0FKh6EEt.jpg" group-title="SERIES-ANIME",Slam Dunk S01E53
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97408.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E54" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6GkBICuxmYx17dgnWC8o2bEDw6a.jpg" group-title="SERIES-ANIME",Slam Dunk S01E54
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97409.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E55" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nJIwN9bojI4HAhpT1QqipqA1BAD.jpg" group-title="SERIES-ANIME",Slam Dunk S01E55
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97410.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E56" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nJIwN9bojI4HAhpT1QqipqA1BAD.jpg" group-title="SERIES-ANIME",Slam Dunk S01E56
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97411.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E57" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kMDQSyxYRq5O5eeGPPJPZAQbeZo.jpg" group-title="SERIES-ANIME",Slam Dunk S01E57
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97412.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E58" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1zoOtrl6u3EVT4jzPArqfJ0DBlz.jpg" group-title="SERIES-ANIME",Slam Dunk S01E58
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97413.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E59" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o8pBs9RAhpZUFs5oryXkatNVjWz.jpg" group-title="SERIES-ANIME",Slam Dunk S01E59
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97414.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E60" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yudmesq6eWji19vF62fEDTVqPnb.jpg" group-title="SERIES-ANIME",Slam Dunk S01E60
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97415.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E61" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/i950j665r3aIsYozPZv399qSQN8.jpg" group-title="SERIES-ANIME",Slam Dunk S01E61
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97416.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E62" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4nSpnfGpRddkBrJXG7O7d53VeUN.jpg" group-title="SERIES-ANIME",Slam Dunk S01E62
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97417.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E63" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hYUEAI1obUu7B87rOXiqmpZ1RB6.jpg" group-title="SERIES-ANIME",Slam Dunk S01E63
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97418.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E64" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kYV97gTkRzg5P1JbMb72UK8DSik.jpg" group-title="SERIES-ANIME",Slam Dunk S01E64
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97419.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E65" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/d1DtKxXyqhx70gXHyG6qX8H0GY1.jpg" group-title="SERIES-ANIME",Slam Dunk S01E65
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97420.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E66" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hrvBkykdx0v50MyUjIXoq9S9Usq.jpg" group-title="SERIES-ANIME",Slam Dunk S01E66
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97421.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E67" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oGOS8G1IOT8USIZknH6cApidk27.jpg" group-title="SERIES-ANIME",Slam Dunk S01E67
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97422.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E68" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yN0BcdYy6iLYnI8O2c5pYZwcIhz.jpg" group-title="SERIES-ANIME",Slam Dunk S01E68
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97423.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E69" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dZVDwPvcVEoNl4GNrGcPcKfI4ws.jpg" group-title="SERIES-ANIME",Slam Dunk S01E69
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97424.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E70" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dE9H31b091Ah8yiCixI0nbqaHPk.jpg" group-title="SERIES-ANIME",Slam Dunk S01E70
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97425.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E71" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xcY9EQdGhumFSt44B9owzQUQbj9.jpg" group-title="SERIES-ANIME",Slam Dunk S01E71
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97426.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E72" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nKOUdIzI3spHMPz5LLFk4HwZotJ.jpg" group-title="SERIES-ANIME",Slam Dunk S01E72
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97427.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E73" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iVkzQeP4Qi3JubapsZQSo31yrzO.jpg" group-title="SERIES-ANIME",Slam Dunk S01E73
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97428.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E74" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zvQoLGv0hHRfl7VHcqSBj24mkH7.jpg" group-title="SERIES-ANIME",Slam Dunk S01E74
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97429.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E75" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iizYeWwrVhvLRDmgZ1PGP0PVrBu.jpg" group-title="SERIES-ANIME",Slam Dunk S01E75
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97430.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E76" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ycYwtkAuZx1I9LCzFlXRES4lEOX.jpg" group-title="SERIES-ANIME",Slam Dunk S01E76
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97431.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E77" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jG8MvopXcERV4QPouVAQ5YeC6kd.jpg" group-title="SERIES-ANIME",Slam Dunk S01E77
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97432.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E78" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iP6EO3mRRHEZRAIBuRU6CLz5D7U.jpg" group-title="SERIES-ANIME",Slam Dunk S01E78
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97433.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E79" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mLqZRYTxS7HfBxGh5xYmyN63scv.jpg" group-title="SERIES-ANIME",Slam Dunk S01E79
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97434.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E80" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7w3DVQdtwWnzcaQivHCS6RhUjXR.jpg" group-title="SERIES-ANIME",Slam Dunk S01E80
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97435.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E81" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kArf6tFk76DaJajtAhkU6e2aGp.jpg" group-title="SERIES-ANIME",Slam Dunk S01E81
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97436.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E82" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kHgaOwLLwb1mBrrHyMBPCjV96eJ.jpg" group-title="SERIES-ANIME",Slam Dunk S01E82
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97437.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E83" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nGVsy7dtyd6H8oT7RHCi8eOJtPr.jpg" group-title="SERIES-ANIME",Slam Dunk S01E83
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97438.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E84" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qu690lbilZtvyNF2gctVQbSqAy6.jpg" group-title="SERIES-ANIME",Slam Dunk S01E84
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97439.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E85" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/adlvSqmxVj9hGYFTUFFc6cwzLdr.jpg" group-title="SERIES-ANIME",Slam Dunk S01E85
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97440.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E86" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/QaGaDKCneEYBtBkI6w6sVSmbAn.jpg" group-title="SERIES-ANIME",Slam Dunk S01E86
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97441.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E87" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rvvqYJf8o8zT5SFnRW3EGd5FIkB.jpg" group-title="SERIES-ANIME",Slam Dunk S01E87
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97442.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E88" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/v7Sk3nCPkm9BmmTKnORoN0IUF6f.jpg" group-title="SERIES-ANIME",Slam Dunk S01E88
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97443.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E89" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l1XJbe9HFwdbPsQ3oVEGjryRgPY.jpg" group-title="SERIES-ANIME",Slam Dunk S01E89
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97444.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E90" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/d2bnv4kRFMUhkZmSksw8csiXnEU.jpg" group-title="SERIES-ANIME",Slam Dunk S01E90
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97445.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E91" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xQMfr6U8mwVaCGVFxu1I3NaKuYY.jpg" group-title="SERIES-ANIME",Slam Dunk S01E91
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97446.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E92" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4ZeOGHJXJevJGxGGmhH1023fBuH.jpg" group-title="SERIES-ANIME",Slam Dunk S01E92
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97447.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E93" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ufVVRbbBMnbrWcuu6WD9ZPhNPUX.jpg" group-title="SERIES-ANIME",Slam Dunk S01E93
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97448.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E94" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9tKTvCXZ1VwlxR7Aygob64KKumR.jpg" group-title="SERIES-ANIME",Slam Dunk S01E94
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97449.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E95" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2zI6NIekmC4lR9la9jgOqIr6uNt.jpg" group-title="SERIES-ANIME",Slam Dunk S01E95
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97450.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E96" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/j71pMoZslZLrAEInxrsnxLftrnp.jpg" group-title="SERIES-ANIME",Slam Dunk S01E96
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97451.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E97" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mmJrw6fRatM9UZFcli48hQhwjU4.jpg" group-title="SERIES-ANIME",Slam Dunk S01E97
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97452.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E98" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4ev6blkUKsWdt2AQrBj9Fj0g1Wi.jpg" group-title="SERIES-ANIME",Slam Dunk S01E98
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97453.mkv
-#EXTINF:-1 tvg-name="Slam Dunk S01E99" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uvqKyVW9BGfYCxeyug4bhesaEKg.jpg" group-title="SERIES-ANIME",Slam Dunk S01E99
-http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/97454.mkv
 #EXTINF:-1 tvg-name="The Last of Us (2023) S01E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3VeY1k8wFyhcrMyQ8jpGegh9beU.jpg" group-title="SERIES-CIENCIA FICCION",The Last of Us (2023) S01E01
 http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/117814.mkv
 #EXTINF:-1 tvg-name="The Last of Us (2023) S01E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vGf7chl6XL7o3yYc8A5m3kjz8px.jpg" group-title="SERIES-CIENCIA FICCION",The Last of Us (2023) S01E02
