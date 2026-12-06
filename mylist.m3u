@@ -10,7 +10,7 @@ https://live.gideo.video/americateve2/master.m3u8
 http://15.204.246.24:8080/AnimalPlanetHD/index.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us@HD" tvg-name="CUL | ANIMAL PLANET " tvg-logo="https://static.epg.best/us/AnimalPlanet.us.png" group-title="LATINO",Animal Planet Latin America HD (1080p)
 https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8
-#EXTINF:-1 tvg-id="Antena3Internacional.es@SD" tvg-name="EN | ANTENA 3 INTERNACIONAL HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a8/Antena_3_Internacional_2025.svg/revision/latest/scale-to-width-down/200?cb=20250128143714" group-title="ENTRETENIMIENTO",Antena 3 Internacional (1080p)
+#EXTINF:-1 tvg-id="Antena3Internacional.es@SD" tvg-name="EN | ANTENA 3 INTERNACIONAL " tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a8/Antena_3_Internacional_2025.svg/revision/latest/scale-to-width-down/200?cb=20250128143714" group-title="ENTRETENIMIENTO",Antena 3 Internacional (1080p)
 http://138.59.177.78:9999/play/a08q/index.m3u8
 #EXTINF:-1 tvg-id="AntofagastaTV.cl@SD" tvg-name="ANTOFAGASTA TV" tvg-logo="https://i.imgur.com/XIQr0fs.png" group-title="CHILE",Antofagasta TV (ATV)
 https://unlimited6-cl.dps.live/atv/atv.smil/playlist.m3u8
@@ -22,8 +22,6 @@ http://181.78.8.199:8000/play/a0cu/index.m3u8
 https://streaming.onnethn.com/AXN_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="AXNLatinAmerica.us@CentralAmerica" tvg-name="AXN HD" tvg-logo="https://i.postimg.cc/ZR26s9ys/AXN-logo-2015-svg.png" group-title="LATINO",AXN Latin America
 http://45.167.1.138:8000/play/a04s
-#EXTINF:-1 tvg-id="BabyTV.uk@LatinAmerica" tvg-name="INF | BABY TV" tvg-logo="https://seeklogo.com/images/B/babytv-logo-8FBC5DB653-seeklogo.com.png" group-title="LATINO",BabyTV Latin America (1080p)
-https://cdnbarinas.tvzamora.com/babytv/index.m3u8
 #EXTINF:-1 tvg-id="Bandamax.mx@SD" tvg-name="MX | Bandamax " tvg-logo="http://www.tmsimg.com/assets/s18101_h3_aa.png" group-title="MEXICO",Bandamax (1080p)
 https://streaming.onnethn.com/Bandamax/index.m3u8
 #EXTINF:-1 tvg-id="beINSPORTSXTRA.us@SD" tvg-name="beIN SPORTS XTRA 1" tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="USA",beIN SPORTS XTRA (1080p)
@@ -89,14 +87,8 @@ http://45.171.108.253:8888/DISNEY_CHANNEL/index.m3u8
 http://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
 #EXTINF:-1 tvg-id="DiscoveryChannelLatinAmerica.us@Panregional" tvg-name="CUL | DISCOVERY CHANNEL LAT" tvg-logo="https://static.epg.best/us/DiscoveryChannel.us.png" group-title="LATINO",Discovery Channel Latin America (1080p)
 https://cdnbarinas.tvzamora.com/discoverychannel/index.m3u8
-#EXTINF:-1 tvg-id="DiscoveryHomeHealthLatinAmerica.mx@Panregional" tvg-name="CUL | DISCOVERY H&H NORTE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Discovery_Home_%26_Health_logo.svg/1200px-Discovery_Home_%26_Health_logo.svg.png" group-title="LATINO",Discovery Home & Health Latin America (1080p)
-https://cdnbarinas.tvzamora.com/homehealth/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Brazil" tvg-name="DISCOVERY KIDS" tvg-logo="http://www.vod-logo.net/photos/c40c90b70cb4b37748d0405639401686.jpg" group-title="LATINO",Discovery Kids Latin America Brazil (720p)
 http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8
-#EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Panregional" tvg-name="DISCOVERY KIDS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/62/Discovery_kids_logo.png" group-title="USA",Discovery Kids Latin America (1080p)
-https://cdnbarinas.tvzamora.com/discoverykids/index.m3u8
-#EXTINF:-1 tvg-id="DiscoveryScienceLatinAmerica.us@SD" tvg-name="CULT | Discovery Science " tvg-logo="https://static.epg.best/br/DiscoveryScience.br.png" group-title="LATINO",Discovery Science Latin America (1080p)
-https://cdnbarinas.tvzamora.com/dscience/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryTurboLatinAmerica.us@Panregional" tvg-name="ZCL• DISCOVERY TURBO" tvg-logo="http://puntoz.net/LOGOS/discovery.turbop.png" group-title="LATINO",Discovery Turbo Latin America (1080p)
 https://cdnbarinas.tvzamora.com/dturbo/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryWorld.us@LatinAmerica" tvg-name="Discovery World " tvg-logo="https://i.ibb.co/D9TxF6V/discworsd.png" group-title="LATINO",Discovery World Brazil (720p)
@@ -152,18 +144,16 @@ http://15.204.246.24:8080/HBOPlusHD/index.m3u8
 #EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us@SD" tvg-name="USA | HBO PLUS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/HBO_Plus.png" group-title="LATINO",HBO+ Latin America (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 https://cdnbarinas.tvzamora.com/hbomas/index.m3u8
-#EXTINF:-1 tvg-id="HBOPopLatinAmerica.us@SD" tvg-name="CINE | HBO POP" tvg-logo="https://i.ibb.co/nmPF9J3/hbopop2.png" group-title="USA",HBO Pop Latin America (1080p) [Geo-blocked]
-http://15.204.246.24:8080/HBOPOPHD/index.m3u8
-#EXTINF:-1 tvg-id="HBOPopLatinAmerica.us@SD" tvg-name="CINE | HBO POP" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/1280px-HBO_Pop.svg.png" group-title="LATINO",HBO Pop Latin America (1080p)
+#EXTINF:-1 tvg-id="HBOPopLatinAmerica.us@SD" tvg-name="CINE | HBO POP" tvg-logo="https://i.ibb.co/nmPF9J3/hbopop2.png" group-title="LATINO",HBO Pop Latin America (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 https://cdnbarinas.tvzamora.com/hbopop/index.m3u8
 #EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="CINE | HBO XTREME " tvg-logo="https://i.postimg.cc/q7SD1rYX/HBO-XTREME-HD.png" group-title="LATINO",HBO Xtreme Latin America (1080p) [Geo-blocked]
 http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8
-#EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="CINE - HBO Xtreme (1080)" tvg-logo="https://1.bp.blogspot.com/-SZ8DsKx6WHk/XkN9AsoXzII/AAAAAAAABWQ/Yxqzc1Ds71kYuQgf7xYBuX7bp0Ajj2pKgCLcBGAsYHQ/s200/66.png" group-title="USA",HBO Xtreme Latin America
-http://181.78.61.202:8000/play/a02a
 #EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="ZCL• HBO XTREME (HD)" tvg-logo="http://puntoz.net/LOGOS/hboxtreamb.png" group-title="CHILE ←",HBO Xtreme Latin America (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8
+#EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="CINE - HBO Xtreme (1080)" tvg-logo="https://1.bp.blogspot.com/-SZ8DsKx6WHk/XkN9AsoXzII/AAAAAAAABWQ/Yxqzc1Ds71kYuQgf7xYBuX7bp0Ajj2pKgCLcBGAsYHQ/s200/66.png" group-title="USA",HBO Xtreme Latin America
+http://181.78.61.202:8000/play/a02a
 #EXTINF:-1 tvg-id="HGTVLatinAmerica.us@Panregional" tvg-name="USA | HGTV" tvg-logo="http://apkip.tv/logos/USA/HGTV.us.png" group-title="USA",HGTV Latin America (1080p)
 https://cdnbarinas.tvzamora.com/hgtv/index.m3u8
 #EXTINF:-1 tvg-id="HistoryLatinAmerica.us@Panregional" tvg-name="HISTORY " tvg-logo="http://redworld.pro:8880/images/808e99e2aae48ae0129de1185b97dccb.png" group-title="USA",History Latin America 
@@ -172,14 +162,10 @@ http://15.204.246.24:8080/HistoryHD/index.m3u8
 http://190.93.224.42/HISTORY/index.m3u8
 #EXTINF:-1 tvg-id="History2LatinAmerica.us@Panregional" tvg-name="CUL | HISTORY 2 HD" tvg-logo="http://redworld.pro:8880/images/f9038ee8520c9eef7f168d1877caac8b.png" group-title="USA",History 2 Latin America (1080p)
 http://181.225.190.242:8000/play/a023
-#EXTINF:-1 tvg-id="HolaTVLatinAmerica.us@SD" tvg-name="Hola TV" tvg-logo="https://i.postimg.cc/W18XTkhW/images-q-tbn-ANd9Gc-SB7ds-4Mo-ezx-SSy-Id-NBMN4Ozp691gqj-Ftv-Q-s.png" group-title="USA",Hola! TV Latin America (1080p)
-http://15.204.246.24:8080/HOLATVHD/index.m3u8
 #EXTINF:-1 tvg-id="JuntosTV.pe@SD" tvg-name="PE | Juntօs ȶʋ" tvg-logo="https://i.ibb.co/sdfG1CfB/JUNTOS.png" group-title="PERU",Juntos TV (576p)
 http://45.70.201.81:8000/play/a019/index.m3u8
 #EXTINF:-1 tvg-id="KTVSport.kw@SD" tvg-name="KSA Sports 1" tvg-logo="https://i.imgur.com/R1hGX1d.png" group-title="DEPORTES",KTV Sport (1080p)
 https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="L1Max.pe@SD" tvg-name="LIGA 1 MAX" tvg-logo="http://redworld.pro:8880/images/32e8419a7ecb8f918c70fdadf783e3d8.png" group-title="PERU",L1 Max
-https://cablered.iptvperu.tv:1936/cablered/liga1max.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Latina.pe@SD" tvg-name="PE| Latina" tvg-logo="https://i.ibb.co/S7ZcBCsh/LATINA.png" group-title="PERU",Latina 
 https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="LatinaClasicos.pe@SD" tvg-name="PE| Latina " tvg-logo="https://i.imgur.com/q0dAWyj.png" group-title="PERU",Latina Clasicos (1080p)
@@ -194,8 +180,6 @@ https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8
 https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Mega2.cl@SD" tvg-name="CL| MEGA 2 HD" tvg-logo="http://redworld.pro:8880/images/e01d921297fdc4476e65a6ec8af447c8.png" group-title="CHILE",Mega 2 
 http://15.204.196.147:22880/MEGA2-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
-#EXTINF:-1 tvg-id="Mega2.cl@SD" tvg-name="CHI-Mega 2" tvg-logo="" group-title="CHILE",Mega 2 (1080p)
-http://15.204.246.24:8080/Mega2HD/index.m3u8
 #EXTINF:-1 tvg-id="MegaFiccion.cl@SD",Mega Ficcion (1080p)
 http://15.204.196.147:22880/MEGAFICCION-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
 #EXTINF:-1 tvg-id="MegavisionCanal21.sv@SD" tvg-name="EL SALVADOR| MEGAVISION CANAL 21" tvg-logo="https://i.imgur.com/HbdYU9k.png" group-title="El Salvador",Megavisión Canal 21 
@@ -246,8 +230,6 @@ https://cdnbarinas.tvzamora.com/starchannel/index.m3u8
 http://15.204.246.24:8080/StudioUniversalHD/index.m3u8
 #EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Panregional" tvg-name="STUDIO UNIVERSAL" tvg-logo="https://i.ibb.co/jL5S1mw/STUDIO.png" group-title="USA",Studio Universal Latin America (1080p)
 http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8
-#EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Panregional" tvg-name="STUDIO UNIVERSAL (HD)" tvg-logo="http://puntoz.net/LOGOS/studiouniversalp.png" group-title="LATINO",Studio Universal Latin America
-https://cdnbarinas.tvzamora.com/studiouniversal/index.m3u8
 #EXTINF:-1 tvg-id="TCMLatinAmerica.us@Chile" tvg-name="CINE | TCM " tvg-logo="https://logos.xbots.com.mx/3936.png" group-title="CHILE",TCM Latin America Chile (1080p)
 https://streaming.onnethn.com/TCM_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalTDC.ar@SD" tvg-name="TDC TV Santa Fe  tvg-logo="https://i.imgur.com/nPG38B2.png" group-title="Argentina",Canal TDC
@@ -278,15 +260,13 @@ https://xumo-xumoent-ch827-uj0ch.fast.nbcuni.com/live/master.m3u8
 http://181.119.177.253:8000/play/a0da
 #EXTINF:-1 tvg-id="Teletica7.cr@SD" tvg-name="CR | TELETICA 7" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8b/Teletica_%28Canal_7_2015_con_eslogan%29.svg/revision/latest/scale-to-width-down/200?cb=20211222005729&path-prefix=es" group-title="COSTA RICA",Teletica 7 (1080p)
 http://190.61.101.11:7050/play/a07t/index.m3u8
-#EXTINF:-1 tvg-id="TlnovelasMexico.mx@SD" tvg-name="Telenovelas ᴴᴰ" tvg-logo="https://cdn.mitvstatic.com/channels/mx_tlnovelas_m.png" group-title="MEXICO",Tlnovelas Mexico (1080p)
-http://167.249.23.102:8000/play/a0g8/index.m3u8
 #EXTINF:-1 tvg-id="TeleOnce.pr@HD" tvg-name="PR | TeleOnce" tvg-logo="https://i.imgur.com/Crt3P4N.png" group-title="PUERTO RICO",TeleOnce (1080p)
 https://live.11-cdn.com/TeleOnce/3fc63fe00050c646635f16b071cd33e2.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Telepacifico.co@SD" tvg-name="CO || Telepacifico HD" tvg-logo="https://i.postimg.cc/yd7fWhVK/TELEFACIFICO-HD.png" group-title="COLOMBIA",Telepacifico (1080p) [Geo-blocked]
 https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC021/040/playlist.m3u8
 #EXTINF:-1 tvg-id="ThemaTelevision.cl@SD" tvg-name="CL: Thema TV (La Serena)" tvg-logo="https://media.cms-mspress.com/tenant/64d40e70a65312e85f6da676/mediaLibrary/photo/ce0adbb3-7586-44a8-a49d-ca56b34f3575-extra-large-standard-q100.webp" group-title="CHILE",Thema Televisión (La Serena)
 https://unlimited1-us.dps.live/thema/thema.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="FXLatinAmerica.us@Panregional" tvg-name="EN | FX FHD "  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="USA",FX Latin America 
+#EXTINF:-1 tvg-id="FXLatinAmerica.us@Panregional" tvg-name="EN | FX  "  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="USA",FX Latin America 
 http://15.204.246.24:8080/FXHD/index.m3u8
 #EXTINF:-1 tvg-id="TLCLatinAmerica.us@Panregional" tvg-name="USA | TLC " tvg-logo="http://apkip.tv/logos/USA/TLC.us.png" group-title="USA",TLC Latin America (1080p)
 https://cdnbarinas.tvzamora.com/tlc/index.m3u8
@@ -316,8 +296,6 @@ https://pantera1-100gb-cl-movistar.dps.live/tvquellon/tvquellon.smil/playlist.m3
 https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us@Colombia" tvg-name="UNIVERSAL CHANNEL " tvg-logo="http://www.vod-logo.net/photos/a1e1a4fa3d12c6e582f6e0d6286397fc.jpg" group-title="USA",Universal TV Latin America Colombia (1080p)
 http://38.134.250.110:8000/play/a006/index.m3u8
-#EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us@Panregional" tvg-name="UNIVERSAL TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/dc/Universal_TV_Logo_2018.png" group-title="LATINO",Universal TV Latin America (1080p)
-https://cdnbarinas.tvzamora.com/universalchannel/index.m3u8
 #EXTINF:-1 tvg-id="UniversalCinema.us@SD" tvg-name="CINE | UNIVERSAL CINEMA " tvg-logo="https://www.universalplus.com/assets/logo_cinema_hero.png" group-title="USA",Universal Cinema (1080p)
 http://45.167.1.138:8000/play/a06m
 #EXTINF:-1 tvg-id="UnivisionLatinAmerica.mx@SD" tvg-name="UNIVISION" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png" group-title="LATINO",Univision Latin America
@@ -326,15 +304,13 @@ http://15.204.246.24:8080/UnivisionHD/index.m3u8
 http://168.228.44.241:9997/play/a09d/index.m3u8
 #EXTINF:-1 tvg-id="UnsionTV.ec@SD" tvg-name="EC || UNSION DTV" tvg-logo="https://i.imgur.com/HQGBqGU.png" group-title="ECUADOR",Unsion TV (1080p)
 http://provedores.unsion.tv:8081/srt/1/playlist.m3u8
-#EXTINF:-1 tvg-id="USANetworkLatinAmerica.us@Panregional" tvg-name="ET | USA Network" tvg-logo="https://tmsimg.fancybits.co/assets/s11207_ll_h3_ae.png" group-title="USA",USA Network Latin America (1080p)
-https://cdnbarinas.tvzamora.com/usanetwork/index.m3u8
 #EXTINF:-1 tvg-id="VenevisionInternacional.ve@SD" tvg-name="Venevision Internacional " tvg-logo="https://i.imgur.com/vtGED07.jpg" group-title="VENEZUELA",Venevisión Internacional (720p)
 https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8
 #EXTINF:-1 tvg-id="VevoLatino.us@SD" tvg-name="USA-Vevo Latino " tvg-logo="https://i.imgur.com/D7SwmuB.png" group-title="USA",Vevo Latino (1080p)
 https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="WarnerChannel.us@Panregional" tvg-name="CINE - Warner Channel" tvg-logo="https://1.bp.blogspot.com/-FfuoassQMwg/XaqRIDyHsII/AAAAAAAAAXI/jd8OpoO8C20tOoSbCOmLgf-lG87ZA8V5gCLcBGAsYHQ/s200/18.png" group-title="LATINO",Warner Channel (720p)
 http://181.78.197.59:8000/play/a07s/index.m3u8
-#EXTINF:-1 tvg-id="WarnerChannel.us@Panregional" tvg-name="C/S• WARNER CHANNEL (HD) »1«" tvg-logo="https://i.ibb.co/vJrZD2P/WARNERTV.jpg" group-title="USA",Warner Channel (1080p)
+#EXTINF:-1 tvg-id="WarnerChannel.us@Panregional" tvg-name="C/S• WARNER CHANNEL (HD) " tvg-logo="https://i.ibb.co/vJrZD2P/WARNERTV.jpg" group-title="USA",Warner Channel (1080p)
 https://cdnbarinas.tvzamora.com/warner/index.m3u8
 #EXTINF:-1 tvg-id="WillaxTV.pe@SD" tvg-name="PE | WILLAX HD" tvg-logo="https://i.ibb.co/sJyp1mYH/WILLAX.png" group-title="PERU",Willax TV
 http://190.93.224.42/WILLAX/index.m3u8
@@ -444,52 +420,9 @@ https://streams2.sofast.tv/umaxx/v1/01971c1e82751ebd47042b72b0c032/01971c2023791
 https://streams2.sofast.tv/sofast3/v1/019835b55bef1ebd4704326f84ec86/019835ca63dd1ebd416a5a78cf461/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",Mundo Series (1080p)
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e3189902-0967-48a7-9d32-9401e34471c6/manifest.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S03 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cPZAfgWRP0RxNHw6cE3eEr1knRB.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S03 E03
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298340.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S03 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n2lU9BoMU44ggA6GlayiPKdBrbU.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S03 E04
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298341.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S03 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/e6ZSWEtw37SiULhw96BBNq7iwTb.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S03 E05
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298342.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S03 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jrQbrrQBARKHClODO8bH8gDxBwW.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S03 E06
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298343.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S03 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/82uEJqvH6FbiqipG9IYztePMRbO.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S03 E07
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298344.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S03 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wlpJLbBqQKhVepnAuFxaK9h8cJd.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S03 E08
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298345.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S03 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lE50225dvp4QkSCMs7OasuPCqep.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S03 E09
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298346.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S03 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s8khPwW6y7737YAJwfdzcFhpAUy.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S03 E10
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298347.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S04 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n97iv8wyYGIPIlopX9Ac2XeLkHm.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S04 E01
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298348.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S04 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5c1yZlB1P3kegLlFW2tRlFmTfze.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S04 E02
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298349.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S04 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uQX7SqZX40vfow0ZuPp1IUbN5sb.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S04 E03
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298350.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S04 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wb8zbWEBtTlSpd0zvJhZ0qDWTXe.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S04 E04
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298351.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S04 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/npveuBuAJ59XxBa63VJVwD3h8nC.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S04 E05
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298352.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S04 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/g3E7JUyz5TmCKFZ6vsyatzZMEkD.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S04 E06
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298353.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S04 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tIWS26YdBFzFA3EdpSmGlShfrlv.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S04 E07
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298354.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S04 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/m7mGpRE4Ngzm44syAz4j8IjlGlk.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S04 E08
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298355.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S04 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nYznCs8h44uERN0NDUed1WESYb.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S04 E09
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298356.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S04 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yKYzhJ5uPwRMBc17b2nK1CYVRhs.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S04 E10
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298357.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S04 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tfaDACXAgCQ3hJ9anRZldWzS4H8.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S04 E11
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298358.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S04 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aSs3PVYpmFhdaGKRkAqB9jiqzO3.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S04 E12
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298359.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Mr. Robot S04 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hnuTJOLHUj84IqyMQFyNDSSNv1e.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",Mr. Robot S04 E13
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/298360.mkv
+
 #EXTINF:-1 tvg-id="" tvg-name="Space HD" tvg-logo="http://127.0.0.1/" group-title="⭐️ CINE PREMIUM",Space HD
 http://superxlatino.com:8880/ZvnEucP8PBMC/Yz2jqkzspubV/567894
-#EXTINF:-1 xm-ott="{ID}" tvg-id="beinsportsxtran.us" tvg-name="DEP | BEIN SPORTS XTRA Ñ" tvg-logo="https://f9q4g5j6.ssl.hwcdn.net/626c38d9be96454421548539/900" group-title="DEPORTES",DEP | BEIN SPORTS XTRA Ñ
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/259731.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: D4ZN 2 FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/200px-DAZN_Logo_Master.svg.png" group-title="PORTUGAL+",PT: D4ZN 2 FHD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/590131.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: D4ZN 3 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/200px-DAZN_Logo_Master.svg.png" group-title="PORTUGAL+",PT: D4ZN 3 HD
@@ -514,8 +447,6 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/588134.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/11034.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CR | COTO BRUS TV" tvg-logo="https://cotobrustv.com/App/assets/logo.png" group-title="COSTA RICA",CR | COTO BRUS TV
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/610868.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="caracolinternacional.co" tvg-name="CO | CARACOL INTERNACIONAL" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d0/Caracol_Internacional_%28alternate%29.svg/revision/latest/scale-to-width-down/250?cb=20250711022050" group-title="COLOMBIA",CO | CARACOL INTERNACIONAL
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/211350.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | ENT COMEDY" tvg-logo="https://www.40mediagroup.com/channels/sm/ent-comedy.webp" group-title="CINE PREMIUM",CINE | ENT COMEDY
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/680811.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | ENT EXTREME" tvg-logo="https://www.40mediagroup.com/channels/sm/ent-extreme.webp" group-title="CINE PREMIUM",CINE | ENT EXTREME
@@ -526,14 +457,12 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/469057.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/198741.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="foxactionhd.mx" tvg-name="CINE | UNIVERSAL CRIME FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/03/Universal_Crime_2021.png/revision/latest/scale-to-width-down/250?cb=20220102014712&path-prefix=es" group-title="CINE PREMIUM",CINE | UNIVERSAL CRIME FHD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/185163.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="SPORTS | NBCSN  CHICAGO" tvg-logo="https://images.seeklogo.com/logo-png/58/3/nbc-sports-logo-png_seeklogo-582047.png" group-title="USA SPORTS ⭐️",SPORTS | NBCSN  CHICAGO
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/218759.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CR | CANAL 38 OPA" tvg-logo="https://genteopa.com/wp-content/uploads/2024/03/cropped-logo-opa-1.png" group-title="COSTA RICA",CR | CANAL 38 OPA
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/509045.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="winsportsplus.co" tvg-name="CO | WIN SPORTS+ HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Win%2B_F%C3%BAtbol_logo.svg/800px-Win%2B_F%C3%BAtbol_logo.svg.png" group-title="COLOMBIA",CO | WIN SPORTS+ HD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/395946.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="foxcomedyhd.mx" tvg-name="CINE | UNIVERSAL PREMIERE SUR FHD" tvg-logo="https://www.universalplus.com/assets/logo_premiere_hero.png" group-title="CINE PREMIUM",CINE | UNIVERSAL PREMIERE SUR FHD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/198730.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="SPORTS | NBCSN  CHICAGO" tvg-logo="https://images.seeklogo.com/logo-png/58/3/nbc-sports-logo-png_seeklogo-582047.png" group-title="USA SPORTS ⭐️",SPORTS | NBCSN  CHICAGO
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/218759.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="winsportsplus.co" tvg-name="CO | WIN SPORTS+ HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Win%2B_F%C3%BAtbol_logo.svg/800px-Win%2B_F%C3%BAtbol_logo.svg.png" group-title="COLOMBIA",CO | WIN SPORTS+ HD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/395946.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="hbo.mundi.ar" tvg-name="CINE | HBO MUNDI SUR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/HBO_Mundi.svg/1200px-HBO_Mundi.svg.png" group-title="CINE PREMIUM",CINE | HBO MUNDI SUR
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/158467.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="cinecanal.mx" tvg-name="CINE | CINECANAL HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ea/Cinecanal_1995.png/revision/latest?cb=20191214040757&path-prefix=es" group-title="CINE PREMIUM",CINE | CINECANAL HD
@@ -556,26 +485,6 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/680806.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/680807.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="EN | SONY COMEDIAS" tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/e9c044f2-3aa1-4fee-94ae-5445d49a988a/delgzci-8a48149c-b3d2-4384-92aa-e37c8f329316.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcL2U5YzA0NGYyLTNhYTEtNGZlZS05NGFlLTU0NDVkNDlhOTg4YVwvZGVsZ3pjaS04YTQ4MTQ5Yy1iM2QyLTQzODQtOTJhYS1lMzdjOGYzMjkzMTYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.Vj5XzqytHKAhgY9rs5faxh_pS49-xEy_Rlp3pbpmE60" group-title="ENTRETENIMIENTO",EN | SONY COMEDIAS
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/276162.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="EN | ETC TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fa/ETC_2016-actual.png" group-title="ENTRETENIMIENTO",EN | ETC TV
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/394826.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Halloween: La maldición de Michael Myers" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gZTdirlRJUAJz36ex46VF1kUrpJ.jpg" group-title="TERROR",Halloween: La maldición de Michael Myers
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/14906.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Operación Trueno" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o0jRoltN36GytnbQt1TIZOZkUbp.jpg" group-title="PELÍCULAS RETRO",Operación Trueno
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/235622.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ghost in the Shell 2: Innocence" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ltaWpzIbNWUnGlPLLre4tDi0PU8.jpg" group-title="ACCIÓN",Ghost in the Shell 2: Innocence
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/13452.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Aquaman y el reino perdido" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a0QwtpUNIKjOlNoOVmk7d2LFnQW.jpg" group-title="ESTRENOS 2024",Aquaman y el reino perdido
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/529465.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Operación trueno" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2JalaaK8ohnACUSGFcFAKthUiPn.jpg" group-title="PELÍCULAS RETRO",Operación trueno
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/588190.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="TRON: Legacy" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/scGdKNZYwAxqibLSe89PTev6pet.jpg" group-title="VERSIONES ESPECIALES",TRON: Legacy
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/128129.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="X-Men: Fénix oscura" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdByKDkfyVuVSrkllzxKYXiZmTd.jpg" group-title="PELÍCULAS MARVEL",X-Men: Fénix oscura
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/93602.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El hobbit: La batalla de los cinco ejércitos" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6OiNSLcRKJsBLXwb6DEi6IQ0JFk.jpg" group-title="AVENTURA DUAL AUDIO",El hobbit: La batalla de los cinco ejércitos
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/243640.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Terminator" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kbPqRWsGS1siVUeEFVtLKloTG0Y.jpg" group-title="FICCIÓN",Terminator
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/14366.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S01 E09" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S01 E09
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/101459.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S01 E10" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S01 E10
@@ -680,18 +589,6 @@ http://livetv-plus.com:8880/series/CR70706134/CPTJD/101508.mkv
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/101509.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BoJack Horseman S05 E12" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/pB9L0jAnEQLMKgexqCEocEW8TA.jpg" group-title="ZONA NETFLIX",BoJack Horseman S05 E12
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/101510.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="INVENCIBLE (2021) S04 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zCgPbsPJ7d1qlXVn1cKvTlcob1H.jpg" group-title="ZONA AMAZON PRIME",INVENCIBLE (2021) S04 E03
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/641035.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="INVENCIBLE (2021) S04 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zCgPbsPJ7d1qlXVn1cKvTlcob1H.jpg" group-title="ZONA AMAZON PRIME",INVENCIBLE (2021) S04 E04
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/642437.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="INVENCIBLE (2021) S04 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zCgPbsPJ7d1qlXVn1cKvTlcob1H.jpg" group-title="ZONA AMAZON PRIME",INVENCIBLE (2021) S04 E05
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/643734.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="INVENCIBLE (2021) S04 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zCgPbsPJ7d1qlXVn1cKvTlcob1H.jpg" group-title="ZONA AMAZON PRIME",INVENCIBLE (2021) S04 E06
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/644866.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="INVENCIBLE (2021) S04 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zCgPbsPJ7d1qlXVn1cKvTlcob1H.jpg" group-title="ZONA AMAZON PRIME",INVENCIBLE (2021) S04 E07
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/646796.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="INVENCIBLE (2021) S04 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zCgPbsPJ7d1qlXVn1cKvTlcob1H.jpg" group-title="ZONA AMAZON PRIME",INVENCIBLE (2021) S04 E08
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/648067.mp4
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S04 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S04 E01
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/423992.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S04 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S04 E02
@@ -706,156 +603,6 @@ http://livetv-plus.com:8880/series/CR70706134/CPTJD/455610.mkv
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/455609.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Doom Patrol S04 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" group-title="FICCIÓN",Doom Patrol S04 E07
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/464004.mp4
-#EXTINF:-1 tvg-id="" tvg-name="The Boys S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/83vFYTHtCqWwaDtZluSU8bmnFYG.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",The Boys S01 E01
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/300237.mp4
-#EXTINF:-1 tvg-id="" tvg-name="The Boys S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1XzqWHBFvddrO2sazXzaCTtFEeA.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",The Boys S01 E02
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/300238.mp4
-#EXTINF:-1 tvg-id="" tvg-name="The Boys S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mF7TK7LMbWhlLz1Q5M1662TiKvP.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",The Boys S01 E03
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/300239.mp4
-#EXTINF:-1 tvg-id="" tvg-name="The Boys S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4wq1ZX7GYEFhSttQoTFJ4WyqV22.jpg" group-title="⚡️SERIES DE AMAZON PRIME VIDEO♾️",The Boys S01 E04
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/300240.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Ted Lasso S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8YJqx02JNMu9gNX7Ok7qgaNJJgl.jpg" group-title="⚡️APPLE TV♾️",Ted Lasso S01 E01
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/324702.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ted Lasso S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2pNZYWhkY0DdUyVU8FEaYDSSfTW.jpg" group-title="⚡️APPLE TV♾️",Ted Lasso S01 E02
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/324703.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ted Lasso S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tiuQbGLBgXltDTZ95YyL2vCoIKr.jpg" group-title="⚡️APPLE TV♾️",Ted Lasso S01 E03
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/324704.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ted Lasso S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fbWzpmQlFENbnS6GbvHZhzywozo.jpg" group-title="⚡️APPLE TV♾️",Ted Lasso S01 E04
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/324705.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ted Lasso S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p4KDV9hxszklNHdkRm564qWfq9R.jpg" group-title="⚡️APPLE TV♾️",Ted Lasso S01 E05
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/324706.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ted Lasso S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o9g5v73OPWNA0lP4R0QrOgTrH0k.jpg" group-title="⚡️APPLE TV♾️",Ted Lasso S01 E06
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/324707.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ted Lasso S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iHc295TFzpmAMstLQvJe00oiF6G.jpg" group-title="⚡️APPLE TV♾️",Ted Lasso S01 E07
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/324708.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ted Lasso S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bEs22idG5SWG1qObfyMnCGavjMN.jpg" group-title="⚡️APPLE TV♾️",Ted Lasso S01 E08
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/324709.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ted Lasso S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rmNyV9dUPi7VeluqxYq0OFFCKNs.jpg" group-title="⚡️APPLE TV♾️",Ted Lasso S01 E09
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/324710.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ted Lasso S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/i6AD9UGfac5wyP2wADG5cWS7EIZ.jpg" group-title="⚡️APPLE TV♾️",Ted Lasso S01 E10
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/324711.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ted Lasso S02 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aF1iNdd5TPohcgju8Rp2bd1Xw2j.jpg" group-title="⚡️APPLE TV♾️",Ted Lasso S02 E01
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/324712.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ted Lasso S02 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/87k8iaXYpfzpCkHpZ80naE4K6z4.jpg" group-title="⚡️APPLE TV♾️",Ted Lasso S02 E02
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/324713.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ted Lasso S02 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/f9HkUQ5aGCdseKy971ljwiiUREn.jpg" group-title="⚡️APPLE TV♾️",Ted Lasso S02 E03
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/324714.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ted Lasso S02 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ps8bQRagfz1N4GD1RYdcacuETmV.jpg" group-title="⚡️APPLE TV♾️",Ted Lasso S02 E04
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/324715.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ted Lasso S02 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fd9D6vtC4oXwGoo6fMEs8bOlJ7I.jpg" group-title="⚡️APPLE TV♾️",Ted Lasso S02 E05
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/324716.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ted Lasso S02 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9ZTUnRqBUid0GDZXZI5PAS0kcNt.jpg" group-title="⚡️APPLE TV♾️",Ted Lasso S02 E06
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/324717.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ted Lasso S02 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dc4tFi28QBr88Ceg5gr3a6Hv52k.jpg" group-title="⚡️APPLE TV♾️",Ted Lasso S02 E07
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/324718.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ted Lasso S02 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dj17acHQ9wz6uaADDzBL1D1mmCp.jpg" group-title="⚡️APPLE TV♾️",Ted Lasso S02 E08
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/324719.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ted Lasso S02 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2cofiHu8S96oZry9ovOJhIpO8gN.jpg" group-title="⚡️APPLE TV♾️",Ted Lasso S02 E09
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/324720.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ted Lasso S02 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1ViXiMxiKH7WYYB6OfQzkoegdK9.jpg" group-title="⚡️APPLE TV♾️",Ted Lasso S02 E10
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/324721.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ted Lasso S02 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/clp0O56bsvz707xQAI44KfSMOft.jpg" group-title="⚡️APPLE TV♾️",Ted Lasso S02 E11
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/324722.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ted Lasso S02 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rc1YAVoHcTexCtVL8RGqdorzVUP.jpg" group-title="⚡️APPLE TV♾️",Ted Lasso S02 E12
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/324723.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Fire force S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2OWHHF5wGZ7cU1VlqDc4L2nwhng.jpg" group-title="⚡️SERIES DE ANIMES♾️",Fire force S01 E01
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/275496.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Fire force S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o0Y2Ln91IMj3uUIM1hJj6eqcHWQ.jpg" group-title="⚡️SERIES DE ANIMES♾️",Fire force S01 E02
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/275497.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Fire force S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6aiFNvCcv5593e4a6CVsN1VvJv7.jpg" group-title="⚡️SERIES DE ANIMES♾️",Fire force S01 E03
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/275498.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Fire force S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cHIyHmCOUaEl3W8bLqIjXZ5J7sk.jpg" group-title="⚡️SERIES DE ANIMES♾️",Fire force S01 E04
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/275499.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Fire force S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5MXiQW13qR4SMLUKMupDGIVX2KR.jpg" group-title="⚡️SERIES DE ANIMES♾️",Fire force S01 E05
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/275500.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Fire force S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ykWfYxu1VGROLptPqOim49yjI8r.jpg" group-title="⚡️SERIES DE ANIMES♾️",Fire force S01 E06
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/275501.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Fire force S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/124ZSqCAPZnrBW35brkVuK0DURQ.jpg" group-title="⚡️SERIES DE ANIMES♾️",Fire force S01 E07
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/275502.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Fire force S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nrrPvzxEwN75T3s0TF5UMzB4xQn.jpg" group-title="⚡️SERIES DE ANIMES♾️",Fire force S01 E08
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/275503.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Fire force S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eWLGY5LrVFKPKs5go4mrwvfjKEy.jpg" group-title="⚡️SERIES DE ANIMES♾️",Fire force S01 E09
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/275504.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Fire force S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9srqqZAzMW7S6snGGr5yDkl0VFy.jpg" group-title="⚡️SERIES DE ANIMES♾️",Fire force S01 E10
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/275505.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Fire force S01 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4kErkTtZZaMvnJDi0be3EVyZEee.jpg" group-title="⚡️SERIES DE ANIMES♾️",Fire force S01 E11
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/275506.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Fire force S01 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/biVy4na1k6lS1uZKRZSanai5v6J.jpg" group-title="⚡️SERIES DE ANIMES♾️",Fire force S01 E12
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/275507.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Fire force S01 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qnbZ77nAPD2nl9sVfIhutZlWr2j.jpg" group-title="⚡️SERIES DE ANIMES♾️",Fire force S01 E13
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/275508.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Fire force S01 E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/duudBJkS71aRder9CUMykMYTxbb.jpg" group-title="⚡️SERIES DE ANIMES♾️",Fire force S01 E14
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/275509.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Fire force S01 E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l0LrgVnbrFh9fWeaq7C5vgqil6K.jpg" group-title="⚡️SERIES DE ANIMES♾️",Fire force S01 E15
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/275510.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Fire force S01 E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fBXakIvdE0UZkeMG3fk2ZD1II9F.jpg" group-title="⚡️SERIES DE ANIMES♾️",Fire force S01 E16
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/275511.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Fire force S01 E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oYMOoCjLQ5nhQTUxOhjH7MuRdVx.jpg" group-title="⚡️SERIES DE ANIMES♾️",Fire force S01 E17
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/275512.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Fire force S01 E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hPShwKq5tm8r4VnohuGanYkpXyy.jpg" group-title="⚡️SERIES DE ANIMES♾️",Fire force S01 E18
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/275513.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Fire force S01 E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uEMHxCagxXalMrKOXqzjQ9NDWbq.jpg" group-title="⚡️SERIES DE ANIMES♾️",Fire force S01 E19
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/275514.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Fire force S01 E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p7YIyNsv4KhYR3OhvtwGViu2rge.jpg" group-title="⚡️SERIES DE ANIMES♾️",Fire force S01 E20
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/275515.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Fire force S01 E21" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wJ9Z8v6s6liuEYtOpDzsgslaS1X.jpg" group-title="⚡️SERIES DE ANIMES♾️",Fire force S01 E21
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/275516.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Fire force S01 E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AcjSO3Ky8aEXlyJO3DD6rWYbypM.jpg" group-title="⚡️SERIES DE ANIMES♾️",Fire force S01 E22
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/275517.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Fire force S01 E23" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4BdI9SH6LYCO98ck7ICVXLX5VJB.jpg" group-title="⚡️SERIES DE ANIMES♾️",Fire force S01 E23
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/275518.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Fire force S01 E24" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9KatPe3wyu7us8bAswBbf9doHXy.jpg" group-title="⚡️SERIES DE ANIMES♾️",Fire force S01 E24
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/275519.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Edens Zero S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qwKYWcy5mmtaz6KV5J8Pkqfg4Z8.jpg" group-title="⚡️SERIES DE ANIMES♾️",Edens Zero S01 E01
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274534.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Edens Zero S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/t4sHDCQnWTdgzOhZQY76r5HZE5i.jpg" group-title="⚡️SERIES DE ANIMES♾️",Edens Zero S01 E02
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274535.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Edens Zero S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vz766s2yRxcHV6lClsC2pTsED79.jpg" group-title="⚡️SERIES DE ANIMES♾️",Edens Zero S01 E03
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274536.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Edens Zero S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlt1SOz4PPztFY59uUqEsEc6xMg.jpg" group-title="⚡️SERIES DE ANIMES♾️",Edens Zero S01 E04
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274537.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Edens Zero S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/65bP4LJGzxUECNLqg7bhQgAiZDh.jpg" group-title="⚡️SERIES DE ANIMES♾️",Edens Zero S01 E05
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274538.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Edens Zero S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pYkV7NnTRoBuNGNGsmwZa2T029L.jpg" group-title="⚡️SERIES DE ANIMES♾️",Edens Zero S01 E06
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274539.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Edens Zero S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eC4x46hgTsOSXUqrPZs2peO7Gww.jpg" group-title="⚡️SERIES DE ANIMES♾️",Edens Zero S01 E07
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274540.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Edens Zero S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7kEhyFgdD98VS6YxopEVeZSIGSi.jpg" group-title="⚡️SERIES DE ANIMES♾️",Edens Zero S01 E08
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274541.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Edens Zero S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/14SpUKC0wMLBNSNMtjA7c0Z66em.jpg" group-title="⚡️SERIES DE ANIMES♾️",Edens Zero S01 E09
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274542.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Edens Zero S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uN8Z5of02zJFaDQPxxuPoTfmfmN.jpg" group-title="⚡️SERIES DE ANIMES♾️",Edens Zero S01 E10
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274543.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Edens Zero S01 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ubqeKJZdrntqgrgzcgBcOlLZXyj.jpg" group-title="⚡️SERIES DE ANIMES♾️",Edens Zero S01 E11
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274544.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Edens Zero S01 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vJafjQmws074rXLAxbha6DDH5DH.jpg" group-title="⚡️SERIES DE ANIMES♾️",Edens Zero S01 E12
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274545.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Edens Zero S01 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gKXJQCGTtPJMseE8lexc4azaAFu.jpg" group-title="⚡️SERIES DE ANIMES♾️",Edens Zero S01 E13
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274546.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Edens Zero S01 E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h8T7AdfFSyQoqQHodJrxSPWJrDT.jpg" group-title="⚡️SERIES DE ANIMES♾️",Edens Zero S01 E14
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274547.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Edens Zero S01 E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hjPT1nwBXt62GwWhO0xJ2z5PD4a.jpg" group-title="⚡️SERIES DE ANIMES♾️",Edens Zero S01 E15
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274548.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Edens Zero S01 E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lkelvoxCFLrfbpo12TlWJ0Eixmb.jpg" group-title="⚡️SERIES DE ANIMES♾️",Edens Zero S01 E16
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274549.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Edens Zero S01 E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jlJzEdG7wWtiT6Eoqk2ApfjqHBF.jpg" group-title="⚡️SERIES DE ANIMES♾️",Edens Zero S01 E17
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274550.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Edens Zero S01 E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nZvobblvi6GROQLL8Dn89psrN4e.jpg" group-title="⚡️SERIES DE ANIMES♾️",Edens Zero S01 E18
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274551.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Edens Zero S01 E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVFHVMkiKltWUUEWGJvB3uE3ddP.jpg" group-title="⚡️SERIES DE ANIMES♾️",Edens Zero S01 E19
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274552.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Edens Zero S01 E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jaUsXdTPv99lhOaGDbvTPgA7ya5.jpg" group-title="⚡️SERIES DE ANIMES♾️",Edens Zero S01 E20
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274553.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Edens Zero S01 E21" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xAMyjNbtEDWOA3R7XQXz8aoX7V8.jpg" group-title="⚡️SERIES DE ANIMES♾️",Edens Zero S01 E21
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274554.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Edens Zero S01 E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ji5fF2bNc7ISiWV54dbl9Z9jH6E.jpg" group-title="⚡️SERIES DE ANIMES♾️",Edens Zero S01 E22
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274555.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Edens Zero S01 E23" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ceQ5Ed2Oej2hlXO4T276fqGCbe4.jpg" group-title="⚡️SERIES DE ANIMES♾️",Edens Zero S01 E23
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274556.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Edens Zero S01 E24" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/e4n2MRwrB6DrbkIXs7RMxclHUMF.jpg" group-title="⚡️SERIES DE ANIMES♾️",Edens Zero S01 E24
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274557.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Edens Zero S01 E25" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iBMMoXepXQp3HFz2N01GlUhs1iN.jpg" group-title="⚡️SERIES DE ANIMES♾️",Edens Zero S01 E25
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274558.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Mis Aventuras con Superman S01 E01" tvg-logo="http://redworld.pro:8880/images/65afc02be48f0ddc0ad0e1ae1ae07e77.jpg" group-title="⭐️ Series HBO ",Mis Aventuras con Superman S01 E01
 http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/500750.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Mis Aventuras con Superman S01 E02" tvg-logo="http://redworld.pro:8880/images/706a2ff6b7e5bd838c72f44da89fb86d.jpg" group-title="⭐️ Series HBO ",Mis Aventuras con Superman S01 E02
@@ -1216,656 +963,6 @@ http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/547997.mp4
 http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/547998.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Batman: El enmascarado S02 E10" tvg-logo="http://redworld.pro:8880/images/84dcd3bf2e5f6a44cea9b2ef27e00172.jpg" group-title="⭐️ Series Amazon ",Batman: El enmascarado S02 E10
 http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/547999.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Ergo Proxy S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3r59v0UtqTmyHbQUGwCOs5amZL3.jpg" group-title="⚡️SERIES DE ANIMES♾️",Ergo Proxy S01 E01
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274730.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ergo Proxy S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sVwE9Ku1BPKucehM6XYjY42koln.jpg" group-title="⚡️SERIES DE ANIMES♾️",Ergo Proxy S01 E02
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274731.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ergo Proxy S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/43fmlHxfuIfeonjYkGEGsgbVyg0.jpg" group-title="⚡️SERIES DE ANIMES♾️",Ergo Proxy S01 E03
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274732.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ergo Proxy S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/upN44IWHpdacePk2j6psJl4a4mH.jpg" group-title="⚡️SERIES DE ANIMES♾️",Ergo Proxy S01 E04
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274733.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ergo Proxy S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xcnubKKWeCjs0vdsCtU5mp9uPq4.jpg" group-title="⚡️SERIES DE ANIMES♾️",Ergo Proxy S01 E05
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274734.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ergo Proxy S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pxWGVDYc1fuH4BkCSFIaAqSFi15.jpg" group-title="⚡️SERIES DE ANIMES♾️",Ergo Proxy S01 E06
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274735.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ergo Proxy S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nmuakZSsBb8NXP2tYwaWowswH2a.jpg" group-title="⚡️SERIES DE ANIMES♾️",Ergo Proxy S01 E07
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274736.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ergo Proxy S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xTZz2UVjo8uC836C0NhIQM1b3og.jpg" group-title="⚡️SERIES DE ANIMES♾️",Ergo Proxy S01 E08
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274737.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ergo Proxy S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cYY8rH1of6eBvKrCBWA5QEfKEgd.jpg" group-title="⚡️SERIES DE ANIMES♾️",Ergo Proxy S01 E09
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274738.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ergo Proxy S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l6EQ4EWSJtW5sNMD36MEATK1t4A.jpg" group-title="⚡️SERIES DE ANIMES♾️",Ergo Proxy S01 E10
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274739.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ergo Proxy S01 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vFqwYSPXANnkkfT7uzdmU15eYUp.jpg" group-title="⚡️SERIES DE ANIMES♾️",Ergo Proxy S01 E11
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274740.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ergo Proxy S01 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pnlDVvPrfStTD8DqqrYgkfb3STj.jpg" group-title="⚡️SERIES DE ANIMES♾️",Ergo Proxy S01 E12
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274741.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ergo Proxy S01 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aURmis9sa1ZXyyTfcIrooh2ah9M.jpg" group-title="⚡️SERIES DE ANIMES♾️",Ergo Proxy S01 E13
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274742.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ergo Proxy S01 E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/e48QJCdAPR6vVjU8b8PGyygbVFp.jpg" group-title="⚡️SERIES DE ANIMES♾️",Ergo Proxy S01 E14
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274743.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ergo Proxy S01 E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lM5vFult54NHhKOVdfmNPD49QKJ.jpg" group-title="⚡️SERIES DE ANIMES♾️",Ergo Proxy S01 E15
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274744.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ergo Proxy S01 E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kqbdZb1RK3OMliUp7COMpFV7icA.jpg" group-title="⚡️SERIES DE ANIMES♾️",Ergo Proxy S01 E16
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274745.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ergo Proxy S01 E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1DIDxYp0Bg1BwkfWikLY9nkmMG6.jpg" group-title="⚡️SERIES DE ANIMES♾️",Ergo Proxy S01 E17
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274746.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ergo Proxy S01 E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ngSXGAGuOl5RmonTSOzn64eC2EN.jpg" group-title="⚡️SERIES DE ANIMES♾️",Ergo Proxy S01 E18
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274747.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ergo Proxy S01 E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z2pTB5xDsxgeVXVWUKxH4DQuKPk.jpg" group-title="⚡️SERIES DE ANIMES♾️",Ergo Proxy S01 E19
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274748.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ergo Proxy S01 E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w7ivE38xDZ87K9MYtSumiBoVjon.jpg" group-title="⚡️SERIES DE ANIMES♾️",Ergo Proxy S01 E20
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274749.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ergo Proxy S01 E21" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kLlsiZxHvGqhjcPXBEbLyRwy8f.jpg" group-title="⚡️SERIES DE ANIMES♾️",Ergo Proxy S01 E21
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274750.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ergo Proxy S01 E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nn8fAy2sYUPFHGoQcnlGwXcAULR.jpg" group-title="⚡️SERIES DE ANIMES♾️",Ergo Proxy S01 E22
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274751.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Ergo Proxy S01 E23" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4jFk3wAXeD2XyoMIUUGbPbtDuv1.jpg" group-title="⚡️SERIES DE ANIMES♾️",Ergo Proxy S01 E23
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/274752.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Blood of Zeus S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1YOhH7ddRIzKscb6qFaXdklTle9.jpg" group-title="⚡️SERIES DE ANIMES♾️",Blood of Zeus S01 E01
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270996.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Blood of Zeus S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gqLVOTyDO6uBBWF4B3CsNuiZ9Zn.jpg" group-title="⚡️SERIES DE ANIMES♾️",Blood of Zeus S01 E02
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270997.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Blood of Zeus S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6CRkz7GzMa6ZGVMPKvGTndVMWHq.jpg" group-title="⚡️SERIES DE ANIMES♾️",Blood of Zeus S01 E03
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270998.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Blood of Zeus S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oCuzlmYDcPSTh8UJBsHif1ha0Pw.jpg" group-title="⚡️SERIES DE ANIMES♾️",Blood of Zeus S01 E04
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270999.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Blood of Zeus S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yks5dSUlhmixdjXHC4klWjCm3oI.jpg" group-title="⚡️SERIES DE ANIMES♾️",Blood of Zeus S01 E05
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/271000.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Blood of Zeus S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mCi6bl5RHdamHb53X9124dJBjYi.jpg" group-title="⚡️SERIES DE ANIMES♾️",Blood of Zeus S01 E06
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/271001.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Blood of Zeus S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/adDgVELhGo2IAu33iX5S1HP7CMT.jpg" group-title="⚡️SERIES DE ANIMES♾️",Blood of Zeus S01 E07
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/271002.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Blood of Zeus S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lNoWgOZxRMmcPepjFtgFJRqqmeK.jpg" group-title="⚡️SERIES DE ANIMES♾️",Blood of Zeus S01 E08
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/271003.mkv
-#EXTINF:-1 tvg-id="" tvg-name="DOTA: Dragons Blood S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xEl12QQlguUq7ChrfelaSGP0SnY.jpg" group-title="⚡️SERIES DE ANIMES♾️",DOTA: Dragons Blood S01 E01
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/273462.mkv
-#EXTINF:-1 tvg-id="" tvg-name="DOTA: Dragons Blood S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eZbkK2Tyrz3K33eVBQqSgBuTHLc.jpg" group-title="⚡️SERIES DE ANIMES♾️",DOTA: Dragons Blood S01 E02
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/273463.mkv
-#EXTINF:-1 tvg-id="" tvg-name="DOTA: Dragons Blood S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hveWY07yrytThWvpb4KeaYlqjtB.jpg" group-title="⚡️SERIES DE ANIMES♾️",DOTA: Dragons Blood S01 E03
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/273464.mkv
-#EXTINF:-1 tvg-id="" tvg-name="DOTA: Dragons Blood S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6VOuYz2Bmj7bjxD4CURsL0Qo72l.jpg" group-title="⚡️SERIES DE ANIMES♾️",DOTA: Dragons Blood S01 E04
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/273465.mkv
-#EXTINF:-1 tvg-id="" tvg-name="DOTA: Dragons Blood S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/j3KNQw2n9MNxM91mA70qGPDs1ih.jpg" group-title="⚡️SERIES DE ANIMES♾️",DOTA: Dragons Blood S01 E05
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/273466.mkv
-#EXTINF:-1 tvg-id="" tvg-name="DOTA: Dragons Blood S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1KozFGFBWQ3W1RoYzkdUD7TdC3p.jpg" group-title="⚡️SERIES DE ANIMES♾️",DOTA: Dragons Blood S01 E06
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/273467.mkv
-#EXTINF:-1 tvg-id="" tvg-name="DOTA: Dragons Blood S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vGS57dEIEGX5Ce4RPBtnwa9k9nE.jpg" group-title="⚡️SERIES DE ANIMES♾️",DOTA: Dragons Blood S01 E07
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/273468.mkv
-#EXTINF:-1 tvg-id="" tvg-name="DOTA: Dragons Blood S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lX9xR1gSTHgAuPLDYI5ckIjAhDZ.jpg" group-title="⚡️SERIES DE ANIMES♾️",DOTA: Dragons Blood S01 E08
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/273469.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Kaguya-sama: Love Is War S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1tcnck8JUDtljCT8f621R00DXRz.jpg" group-title="⚡️SERIES DE ANIMES♾️",Kaguya-sama: Love Is War S01 E01
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/275323.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Kaguya-sama: Love Is War S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8UalRaM1N38WUabAgZ82KjxPGTV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Kaguya-sama: Love Is War S01 E02
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/275324.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Kaguya-sama: Love Is War S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zQQxttrevh1NOWkwC29TbKI9vPb.jpg" group-title="⚡️SERIES DE ANIMES♾️",Kaguya-sama: Love Is War S01 E03
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/275325.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Kaguya-sama: Love Is War S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xWuhC8r0h9yhQAF6V8NZKbOYnQo.jpg" group-title="⚡️SERIES DE ANIMES♾️",Kaguya-sama: Love Is War S01 E04
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/275326.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iqfTpMZgkfNWCuJ5ARP9quFTfCy.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E01
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270405.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mgjnfc5WNJHqc1fcjs142i4FQoV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E02
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270406.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lNpLK24kmmBBKagbiUxrjDXXy6e.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E03
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270407.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lPQ74xbdjcIeAKzTca8lEP2oa6M.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E04
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270408.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rz9OAKCRx9MS4jHqPceUa4oChU2.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E05
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270409.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8tNu4mIHSzpcf5fsWWmF7lYabsn.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E06
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270410.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1Y4O6wSTG1NGfDzaFebcvXDSLnk.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E07
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270411.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kJ5jRPh2pCj6Yx6Vl6h27CxwTMF.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E08
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270412.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7lj3ih6Ox1bYiWyoz8mn10DckX2.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E09
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270413.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lflcDTxXhLMbVth97l5ZVkBK1Am.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E10
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270414.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3V29WNQbIUErUoSZZ8oNZsrjhp7.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E11
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270415.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fsNSRC15s3AR4LDLsMoQvSqtsa6.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E12
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270416.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fCe54JT3DLt75BTA82tTnIbaLwK.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E13
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270417.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dTwAmzPDmYgFY8f93vbuMDH3fJb.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E14
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270418.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lskySJ0ixxB3fEdkfe7y8xbSAqF.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E15
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270419.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qFGrOUls64SLs9mxcYbPD7G1kGp.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E16
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270420.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k4AItwytmTFZ7vVOOqbp56fv8l.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E17
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270421.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aLUsnh3kS5jNQ2uKlRBYRYn5Vzr.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E18
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270422.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oTE2JE8KXDAJGfnboNSSyVap1RA.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E19
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270423.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s0CyH1FCYihQ5blGGGfOKKle9ni.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E20
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270424.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E21" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gBCfSSH56cOUrBxXzoHF84fV96d.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E21
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270425.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qafcCaB2VzOoaZEzJktiLks7WR8.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E22
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270426.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E23" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2xrQPBM9XRvQ0h5xFmOMnVw3CW0.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E23
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270427.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E24" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YGyGDLZGHpbx8T8OkpxgG28GKv.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E24
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270428.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E25" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vCNvbxpyYjBYWJ0iHxymUfvv2m2.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E25
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270429.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E26" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jOJLsmDooo11MSUeQRHMXwzN1Wr.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E26
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270430.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E27" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/c91Pd5K7CwwkcHDIxykyA6Iu2vJ.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E27
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270431.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E28" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vnBti0nmWaecswtnSDj8wdfJzYa.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E28
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270432.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E29" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4EVBZXZbV4HJYjNXkUsQywC0X07.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E29
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270433.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E30" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/f22BYPzFEJa9ApjsmmQAT9KGTj0.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E30
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270434.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E31" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4fSeA6UL1yDxa2MYmW6KJzaORog.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E31
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270435.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E32" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4CJ2Ex93jov4YSb6jIn9aNjNw5i.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E32
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270436.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E33" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lgPOxPFeT9c7OPLxTbdBqMoLNZZ.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E33
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270437.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E34" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/97EwzWeJMIgExiqQfpm1TrcvI0o.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E34
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270438.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E35" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7aVwoJixXXfwDQrYZCmKfx1uhej.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E35
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270439.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E36" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/40bbQ7PNdsBgn2axrBtlqRoMZXI.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E36
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270440.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E37" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jXAbKGTju1XaKEsk5h8bXMzk6DR.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E37
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270441.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E38" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YxXjOQfWoh3hnYp21m168tGsBW.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E38
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270442.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E39" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ek4RgYaZKKlUoUvG0oT9Lt1udmy.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E39
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270443.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E40" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dpArb9AnKEAjzoNrajPZ8GZhSiQ.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E40
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270444.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E41" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4FTsVpZP2tku96kevYAvqLhtYQo.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E41
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270445.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E42" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uXzO2MAKRIOGymiKkmiu3sWRRYr.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E42
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270446.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E43" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/m5pNfLfg8RPxnGOIaiKlGnZl4wz.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E43
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270447.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E44" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9rMXmBnt1eTj0geCkIrPLi7A5K4.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E44
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270448.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E45" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1tfVhMvsBARdK05dRXOfYf4IbdX.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E45
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270449.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E46" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h5R65RxlaavHyINXrBLMCVhp4ZM.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E46
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270450.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E47" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sudnNR86qmefBMAy86lUi25f1rQ.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E47
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270451.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E48" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fAb6FUbhv7HGWFN9254raxpR7Ai.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E48
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270452.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E49" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tKFPBwamG03jMTcDM5CDa0ErkKV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E49
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270453.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E50" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7wD74CGeOkVvFkaCG9VnYNdqAH2.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E50
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270454.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E51" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hscgvhCDQq9r799Y9GY6OhDmObC.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E51
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270455.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E52" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ytwnXZrEjxASActbNhm7fxYBxAC.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E52
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270456.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E53" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kZzMUux5MiSO4orwDWWNDOx5Z9k.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E53
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270457.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E54" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ujtuw7kwjEotZonv5h0OZxxbDsx.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E54
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270458.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E55" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/34cvG4HHC9uup1KaYOchi7CI0XE.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E55
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270459.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E56" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fqOrhYR8RSOZEkySSeSsmFANa4K.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E56
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270460.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E57" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/miX63NGwQz8roMPMZ1dKjGZnEzX.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E57
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270461.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E58" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2VjXHRetfQX7KTtwMeXzJmpNyay.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E58
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270462.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E59" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9VD8zGw9PMvdhbaksFGJpBMkLYM.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E59
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270463.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E60" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ylNqQ3naDHG9iXA33RhrD2ZZylw.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E60
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270464.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E61" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aJFuN2bjRiTdiWrO3TcaAdLnTS7.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E61
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270465.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E62" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cuMlsSTU6FwaP9OqMunrkqbK08M.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E62
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270466.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E63" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l9vck3EkCbMPBbNg85uQEU9uTK5.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E63
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270467.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E64" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/prkmOgThRgT9Avyli0VO66LcKW7.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E64
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270468.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E65" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wznXXtrP2Fib68WhMuLi0bxwORd.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E65
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270469.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E66" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xc0sKTuYyaLK7xxJuQt2JuhKpX5.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E66
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270470.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E67" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/maJslpBLvPiebrmeLUH3PRaPOfu.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E67
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270471.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E68" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8iJBZNECbTGY8My49C4QqhZtWNT.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E68
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270472.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E69" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rpI9hrw51WVmrafdwyiZU8Aa6Ki.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E69
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270473.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E70" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3C0IWHeQQhv005JZCx30KVKifHF.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E70
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270474.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E71" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2l0W3awVqHNu6ZvMjEy0IlfZUN4.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E71
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270475.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E72" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5aOxMuzT8GNjqpub8lT4yLVv63p.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E72
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270476.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E73" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y3ATxrLAmtPG1Mr9GqR1nwpUTxM.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E73
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270477.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E74" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jtsIUmzOtyPZQi7AeQ4tGpD7SW1.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E74
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270478.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E75" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/49Csu7tXP03yqwrlxqu5CE7OSoA.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E75
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270479.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E76" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3ypbkrgCjK8kKCzWzWp0f45PmZb.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E76
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270480.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E77" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lYfdIId9uxQ0OJgUY39RGMf8vgd.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E77
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270481.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E78" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zXNPqIJhgyfQnec0qIdBTozkuQn.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E78
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270482.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E79" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dccJ1Gb9X7u7jK5ox8eMIRxsgT3.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E79
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270483.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E80" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tWTrssrgy2wZfveTPNylBQgiUev.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E80
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270484.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E81" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eoaG1MsnwJcJSvAd4o5Db1weDr8.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E81
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270485.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E82" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fjOmOGI8qyVFU5eccjLqkLo2mi4.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E82
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270486.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E83" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kfWIJLdf1utUS5SLbqO7BK83495.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E83
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270487.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E84" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ssqDBptQyoMGxGTGrGTlMGpW1x6.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E84
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270488.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E85" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/j8036xB728bq3vbigJLak1Z381F.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E85
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270489.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E86" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lgeS3Py5sZNI4FqbTvza5PBTxFQ.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E86
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270490.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E87" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zoEYSZe33EBaeyEKa84stxpUONF.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E87
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270491.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E88" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/usWTUBjToEOQlol469b3Mtt4VeA.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E88
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270492.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E89" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3VXx5JBX1GbVMwsPJIXrqQchpZL.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E89
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270493.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E90" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5fcbB3HVnxqzWnYkqXRMxgjGXWt.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E90
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270494.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E91" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wqrCB7mbOlOWHaSIH0DPn6u8kNG.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E91
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270495.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E92" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/e8S6xQv7CNmZTAZe4RrleXmHXl6.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E92
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270496.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E93" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xklcUFWRYbRcNdcCL3KmEdus6WJ.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E93
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270497.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E94" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/77KuRmcqU48mkTrgXWsCcCdYxL4.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E94
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270498.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E95" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zc6DFHP7vKg0gpnIN8p5jx1O8cQ.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E95
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270499.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E96" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7fhP1cMS3xiFLCDTVyYCu3vWYR1.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E96
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270500.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E97" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/deKEWmFL2zzWq19gtWxKseZBDN1.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E97
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270501.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E98" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/icMR32cRWzS1DLkm0wMKPdklvLH.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E98
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270502.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E99" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jwDMho8AIpscE1cq8ThVsX4H9td.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E99
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270503.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E100" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jYZV70cPPrdev8dmIAqS4ttj1WR.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E100
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270504.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E101" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nmxwZ4IkfzdXDtoesVO6oorsoOF.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E101
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270505.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E102" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6RVcTPx1u8N1udkUZuNRltAwvU6.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E102
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270506.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E103" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AdBtD5KQdIDabAhG0cAULzQyE15.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E103
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270507.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E104" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mm665UsapBErlwzz33BpYPdz5wE.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E104
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270508.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E105" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/j5zkv8MbNhXPrzFnnt28fvPAWSN.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E105
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270509.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E106" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kMaFdEcxYujKYyEhtkQtofucecs.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E106
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270510.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E107" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7xyrmZLalMqhlakLm8qBEaWN6PX.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E107
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270511.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E108" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/loCKQ5Mj1LZlSCQdLXSU9OdY0LD.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E108
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270512.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E109" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/loA8H9kAmMr6guUZq5AE37U3iaL.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E109
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270513.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E110" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l8uA3Oj2HgxvUeEKYUnNHDmQlSf.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E110
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270514.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E111" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fv4FjqLvjMTXKmiaPWqn97xbiCQ.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E111
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270515.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E112" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5l9Dtb32ylV0VoNhIromSo7Y9rs.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E112
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270516.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E113" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4L7IQoPcGqoggrkgNJumgkVNmUi.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E113
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270517.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E114" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sNQU4dHGEc8WTxDZVAf1d3WUzrL.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E114
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270518.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E115" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bnnLEqmRFS7FFJEpKwa0AbnnL9a.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E115
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270519.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E116" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/68qCFuEYeF5bjKH4ukOk8noXAGt.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E116
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270520.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E117" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pArp92rlvtsH0ih0A80zhqY7IXP.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E117
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270521.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E118" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s8WX6jC0kV8wLtrS64FvMLTtsgr.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E118
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270522.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E119" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oE9WkCeWswjxSuBxj0O4RT5GrtP.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E119
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270523.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E120" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bnduzMHztL0iucZjvV5paVlIsSB.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E120
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270524.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E121" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jV9HP2ojHs03X84cZYDV4OrirlY.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E121
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270525.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E122" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sEjpXcSix7iyKvh44D8P45Ph9B8.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E122
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270526.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E123" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/f6cO8OLv0AwCpmFPk9XZz5kc4db.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E123
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270527.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E124" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7HCCZixPnPmg5pTAJJVyOqTrZJ8.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E124
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270528.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E125" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4GlM3Ywt0mYRWTUYMEsKICBsQVT.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E125
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270529.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E126" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yQgIz0OTokG155Z2jXmWoUvp03u.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E126
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270530.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E127" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/f2bUcumTMBLQLxjWbKpDrpb1o46.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E127
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270531.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E128" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/F8xpWiWOYvIoNNGILu0IotIjJO.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E128
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270532.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E129" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gGxgx8kLcN6Ns3W2G65SCFb2qlx.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E129
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270533.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E130" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/f8JMOsn0AnmKZLou1tqRRbMMG9k.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E130
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270534.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E131" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4BTSm1JUaz2Ly1mw4hlXYH4ryWP.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E131
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270535.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E132" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9R7oLI05RJqZiLuwoJwpaIH7vqo.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E132
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270536.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E133" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/E9CJOfuGRh4WHPnY7zEtfPPXJ3.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E133
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270537.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E134" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wrmRkkBlhM3WxSX00rWh2UZA0i7.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E134
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270538.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E135" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zJpLrkcGZ8kVAyZerDD9H8jJXTb.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E135
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270539.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E136" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZyop7dvG1aRkteDZE4P4X3cC9H.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E136
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270540.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E137" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/f8M13K7Q7lcVTiXLCbE2yfji61V.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E137
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270541.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E138" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iS3knHEdsDGN48QEL9py29gLPqW.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E138
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270542.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E139" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/stNsLfhpE10YKNRbhNE1xVfh3m9.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E139
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270543.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E140" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z9a1oQ4hglBU1pH8N2lUjgr1Ca2.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E140
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270544.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E141" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5iANyfgVlGr1Ahi3KFE4cwNxJwQ.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E141
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270545.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E142" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dLZGzbVfolmJTEMpA0Xq9I8Ezvt.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E142
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270546.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E143" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gD1ugZDbcxGXtJS26xPscQ5z4G7.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E143
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270547.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E144" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6Wiua7FCQEWTzEfVCO46Ut8SSW2.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E144
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270548.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E145" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dSVtWc78EEwNDPzKuEYewaUWpU9.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E145
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270549.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E146" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p8YxGiLdJIcaaapfXTbn6g29lE8.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E146
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270550.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E147" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sUiSd6heNKdSvbzHGfAxqbV11yN.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E147
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270551.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E148" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fjRYVXMY4cxKt9n51eXQ3bzfsPu.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E148
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270552.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E149" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/A2JuVUwzf1jikwJ9NMxv28gIenw.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E149
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270553.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E150" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nZrnDYDJP9MLg4vYdAFjoBY5Rw5.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E150
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270554.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E151" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/opY5I9TLW03gBeXu2Dta5ENMsSd.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E151
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270555.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E152" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4AIlew00OrhzmPu85Ubdl2WEmps.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E152
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270556.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E153" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vwtlbFuicpm9Ao0oP4GUKBe1xZh.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E153
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270557.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E154" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iVGVjSGocFtSceWy3fXgQ4X8A8E.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E154
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270558.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E155" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hpMz7qepTm6ilWvEfyXyVVKxpSt.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E155
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270559.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E156" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qaSFZ0XqwQUZpagVwXGGvNPRV3M.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E156
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270560.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E157" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yJYbPhc2i4aMECGTEiQmxylb7xd.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E157
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270561.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E158" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7nNYcOMham20GI01Y0BsRllN49X.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E158
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270562.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E159" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oIm40cgTNGzPT5pNJRQbnKBc6gq.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E159
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270563.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E160" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8k592OBIXuWCaoXs9W2cSMF8jmU.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E160
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270564.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E161" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gUqHBLy1VEVqIvi6028CcteW9Hk.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E161
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270565.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E162" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eY8LuM46YCOqokARAx5qPfQPW6f.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E162
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270566.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E163" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6ANoBurvklREeTprTZpQguEULV6.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E163
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270567.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E164" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eQiaPuUuw1MmTN1qJvU6YfVh1DW.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E164
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270568.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E165" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/c9wA9WZpGunkrnfbtCkufKPLVd7.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E165
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270569.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E166" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xXXd5vnUVGWsLJ9Nh16CL72Achm.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E166
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270570.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E167" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k1S7G5hJjQpbes99ZwjcBXyQtBY.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E167
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270571.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E168" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kgabVYAX1KvaMV9Hy0N0Wp6cn0c.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E168
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270572.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E169" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dhjRfk9fFPaHREMHQzoVfRXP1JL.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E169
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270573.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E170" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ceVorBj8hp6RFF8ez3fcFEVgwr5.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E170
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270574.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Black Clover (2016) S01 E171" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xoqmJpO3jGxEldDCItXuGj2MVTV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Black Clover (2016) S01 E171
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/270575.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Horimiya S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cQj59g8z7qsRHGNgRXCQgPj75eu.jpg" group-title="⚡️SERIES DE ANIMES♾️",Horimiya S01 E01
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/276811.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Horimiya S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tDQeg0d0LLx25wa9maO0E8ACTmB.jpg" group-title="⚡️SERIES DE ANIMES♾️",Horimiya S01 E02
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/276812.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Horimiya S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7pPxMUZ2QekyXXzlok9sjUA1YL2.jpg" group-title="⚡️SERIES DE ANIMES♾️",Horimiya S01 E03
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/276813.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Horimiya S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/j6cAQmR2rXkzKWFMVi5rnI994cT.jpg" group-title="⚡️SERIES DE ANIMES♾️",Horimiya S01 E04
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/276814.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Horimiya S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w2VvBglepsM1kzMEc9Jg7IEvRpp.jpg" group-title="⚡️SERIES DE ANIMES♾️",Horimiya S01 E05
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/276815.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Horimiya S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/m95Ht21etRFa7gbbRtGOquZkcEN.jpg" group-title="⚡️SERIES DE ANIMES♾️",Horimiya S01 E06
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/276816.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Horimiya S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/amOJrfWKHQrCAwulOWucNah352L.jpg" group-title="⚡️SERIES DE ANIMES♾️",Horimiya S01 E07
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/276817.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Horimiya S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/Gm9w8e7PBjokUc9xe3QsgSZLuH.jpg" group-title="⚡️SERIES DE ANIMES♾️",Horimiya S01 E08
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/276818.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Horimiya S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uPQKGIo24CBiAe6a7iEP5RHJkUH.jpg" group-title="⚡️SERIES DE ANIMES♾️",Horimiya S01 E09
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/276819.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Horimiya S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jLDRjqmbli0s9yvwGMicXWQCGsr.jpg" group-title="⚡️SERIES DE ANIMES♾️",Horimiya S01 E10
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/276820.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Horimiya S01 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fjNZZfiJSNeGPVUey7voBGoorQw.jpg" group-title="⚡️SERIES DE ANIMES♾️",Horimiya S01 E11
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/276821.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Horimiya S01 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/512Badr031fSqikz8kn7Fr2UHqW.jpg" group-title="⚡️SERIES DE ANIMES♾️",Horimiya S01 E12
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/276822.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yTv5jCsmewlQdxb5zsiJkICY67b.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E01
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279549.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8L7iQ6FCibGAc8NWHfSQSHy7tLL.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E02
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279550.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tpug8mU9GxM0qWAzxF7oQRBOaeo.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E03
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279551.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3jioQbblxERuTAS00pdvdT4Pgby.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E04
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279552.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vVCoQpNEckaNyENV0iSYAnps2xK.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E05
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279553.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2AEZbvNcoOJGIe1rCKQH7DW7uDy.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E06
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279554.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kiTMn2gkPzO5c36asHkAcnarSyc.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E07
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279555.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eZwuPAWlls4LogQYDCUuTMMwStJ.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E08
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279556.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4rhq1DPFuWI7HatyY8BB3sBlwJp.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E09
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279557.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gdokWnXTo7srHnLDsZcCQwr0dNE.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E10
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279558.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s8xzpeq3Kz8UX6EGWm8B9dkFK86.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E11
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279559.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aSEqGXEStt6xvssRzs0J4WlYgyY.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E12
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279560.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E13
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279561.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E14
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279562.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E15
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279563.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E16
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279564.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E17
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279565.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E18
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279566.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E19
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279567.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E20
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279568.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E21" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E21
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279569.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E22
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279570.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E23" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E23
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279571.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E24" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E24
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279572.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E25" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E25
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279573.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E26" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E26
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279574.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E27" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E27
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279575.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E28" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E28
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279576.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E29" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E29
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279577.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E30" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E30
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279578.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E31" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E31
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279579.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E32" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E32
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279580.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E33" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E33
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279581.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E34" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E34
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279582.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E35" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E35
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279583.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E36" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E36
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279584.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E37" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E37
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279585.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E38" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E38
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279586.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E39" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E39
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279587.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E40" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E40
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279588.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E41" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E41
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279589.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E42" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E42
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279590.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E43" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E43
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279591.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E44" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E44
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279592.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E45" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E45
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279593.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E46" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E46
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279594.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E47" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E47
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279595.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E48" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E48
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279596.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E49" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E49
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279597.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E50" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E50
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279598.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E51" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E51
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279599.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E52" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E52
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279600.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E53" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E53
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279601.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E54" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E54
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279602.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E55" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E55
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279603.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E56" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E56
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279604.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E57" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E57
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279605.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E58" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E58
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279606.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E59" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E59
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279607.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E60" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E60
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279608.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E61" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E61
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279609.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E62" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E62
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279610.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E63" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E63
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279611.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E64" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E64
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279612.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E65" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E65
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279613.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E66" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E66
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279614.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E67" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E67
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279615.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E68" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E68
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279616.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E69" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E69
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279617.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E70" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E70
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279618.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E71" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E71
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279619.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E72" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E72
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279620.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E73" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E73
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279621.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E74" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E74
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279622.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E75" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E75
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279623.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E76" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E76
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279624.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E77" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E77
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279625.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E78" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E78
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279626.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E79" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E79
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279627.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E80" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E80
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279628.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E81" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E81
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279629.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E82" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E82
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279630.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E83" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E83
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279631.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E84" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E84
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279632.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E85" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E85
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279633.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E86" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E86
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279634.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E87" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E87
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279635.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E88" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E88
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279636.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E89" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E89
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279637.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E90" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E90
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279638.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E91" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E91
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279639.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E92" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E92
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279640.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E93" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E93
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279641.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E94" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E94
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279642.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E95" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E95
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279643.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E96" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E96
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279644.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E97" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E97
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279645.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E98" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E98
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279646.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Monogatari S01 E99" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4dqGLKI58tv4klAXX4KBtS520wV.jpg" group-title="⚡️SERIES DE ANIMES♾️",Monogatari S01 E99
-http://iptvpremium.ink:55577/series/iptvdf12262/543fgr4/279647.mkv
 #EXTINF:-1 tvg-name="Dragon Ball Super: Beerus S01E01" tvg-logo="https://image.tmdb.org/t/p/w1280/xxAiGiQVJqJtqSbdQIAGIFPIvSD.jpg" group-title="SERIES-ESTRENOS 2026",Dragon Ball Super: Beerus S01E01
 http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/229527.mkv
 #EXTINF:-1 tvg-name="El increíble mundo de Gumball S01E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/32fvVRmuVAo5KEgUKO6m0d5fNN.jpg" group-title="SERIES-INFANTILES",El increíble mundo de Gumball S01E01
@@ -2576,30 +1673,15 @@ http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/117820.mkv
 http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/117821.mkv
 #EXTINF:-1 tvg-name="The Last of Us (2023) S01E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4WZ9E8IGl9tkka9JPh325Lc1kfh.jpg" group-title="SERIES-CIENCIA FICCION",The Last of Us (2023) S01E09
 http://nn.nnyx4k.com:8444/series/richard.castro.alvear/oe1HYAD8F5/117822.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Avatar: Los Siete Refugios (2026) S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iMs2rnOGZm37pdGkWGbEtNewvJv.jpg" group-title="ANIMACION",Avatar: Los Siete Refugios (2026) S01 E01
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/677864.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Avatar: Los Siete Refugios (2026) S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iMs2rnOGZm37pdGkWGbEtNewvJv.jpg" group-title="ANIMACION",Avatar: Los Siete Refugios (2026) S01 E02
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/677865.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Avatar: Los Siete Refugios (2026) S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iMs2rnOGZm37pdGkWGbEtNewvJv.jpg" group-title="ANIMACION",Avatar: Los Siete Refugios (2026) S01 E03
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/677866.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Avatar: Los Siete Refugios (2026) S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iMs2rnOGZm37pdGkWGbEtNewvJv.jpg" group-title="ANIMACION",Avatar: Los Siete Refugios (2026) S01 E04
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/677867.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Avatar: Los Siete Refugios (2026) S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iMs2rnOGZm37pdGkWGbEtNewvJv.jpg" group-title="ANIMACION",Avatar: Los Siete Refugios (2026) S01 E05
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/677868.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Avatar: Los Siete Refugios (2026) S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iMs2rnOGZm37pdGkWGbEtNewvJv.jpg" group-title="ANIMACION",Avatar: Los Siete Refugios (2026) S01 E06
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/677869.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Avatar: Los Siete Refugios (2026) S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iMs2rnOGZm37pdGkWGbEtNewvJv.jpg" group-title="ANIMACION",Avatar: Los Siete Refugios (2026) S01 E07
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/677870.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Avatar: Los Siete Refugios (2026) S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iMs2rnOGZm37pdGkWGbEtNewvJv.jpg" group-title="ANIMACION",Avatar: Los Siete Refugios (2026) S01 E08
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/677871.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Avatar: Los Siete Refugios (2026) S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iMs2rnOGZm37pdGkWGbEtNewvJv.jpg" group-title="ANIMACION",Avatar: Los Siete Refugios (2026) S01 E09
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/677872.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Avatar: Los Siete Refugios (2026) S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iMs2rnOGZm37pdGkWGbEtNewvJv.jpg" group-title="ANIMACION",Avatar: Los Siete Refugios (2026) S01 E10
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/677873.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Avatar: Los Siete Refugios (2026) S01 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iMs2rnOGZm37pdGkWGbEtNewvJv.jpg" group-title="ANIMACION",Avatar: Los Siete Refugios (2026) S01 E11
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/677874.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Avatar: Los Siete Refugios (2026) S01 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iMs2rnOGZm37pdGkWGbEtNewvJv.jpg" group-title="ANIMACION",Avatar: Los Siete Refugios (2026) S01 E12
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/677875.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Avatar: Los Siete Refugios (2026) S01 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iMs2rnOGZm37pdGkWGbEtNewvJv.jpg" group-title="ANIMACION",Avatar: Los Siete Refugios (2026) S01 E13
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/677876.mp4
-
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="MX | FOX SPORTS PREMIUM" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f2/Fox_Sports_Premium_%28Argentina%29_-_2018_logo.png" group-title="FOX SPORTS PACK",MX | FOX SPORTS PREMIUM
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/588170.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="trutv.ar" tvg-name="EN | ADULT SWIM" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/2560px-Adult_Swim_2003_logo.svg.png" group-title="ENTRETENIMIENTO",EN | ADULT SWIM
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/19466.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="EN | SONY ÉXITOS" tvg-logo="https://play-lh.googleusercontent.com/7DRaDczy1zOuBcLdixMRf_NAxAFq6BuNJ1OQdlmN-nuSWfGYj_phTEpa_PiFqHxMRF_-=w240-h480-rw" group-title="ENTRETENIMIENTO",EN | SONY ÉXITOS
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/619024.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="nickelodeon.mx" tvg-name="INF | NICKELODEON SD" tvg-logo="http://upload.wikimedia.org/wikipedia/commons/8/85/Nick_%28Logo%29.png" group-title="INFANTILES",INF | NICKELODEON SD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/9576.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="nick.jr.mx" tvg-name="INF | NICK JR HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/05/Nick_Jr.logo.png" group-title="INFANTILES",INF | NICK JR HD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/242022.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="INF | BOING HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/87/Boing_TV.png" group-title="INFANTILES",INF | BOING HD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/186608.ts
