@@ -1,16 +1,19 @@
 #EXTM3U 
 #EXT-X-SESSION-DATA:DATA-ID="com.xui.1_8_1r10"
-#EXTINF:-1 tvg-id="" tvg-name="13 Cultura | CL" tvg-logo="https://cdn.m3u.cl/logo/1193_13_Cultura.png" group-title="→ GEO CHILE (REGIONAL) ←",13 Cultura | CL
+#EXTINF:-1 tvg-id="CinemaxLatinAmerica.us@HD" tvg-name="US | CINEMAX " tvg-logo="https://static.epg.best/us/Cinemax.us.png" group-title="LATINO",Cinemax Latin America HD (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://cdnbarinas.tvzamora.com/cinemax/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="13 Cultura | CL" tvg-logo="https://cdn.m3u.cl/logo/1193_13_Cultura.png" group-title="→ GEO CHILE",13 Cultura 
 https://redirector.dps.live/hls/13cultura/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="CL• 13 FESTIVAL (HD)" tvg-logo="https://i.postimg.cc/YCnWrsrF/13P.png" group-title="CHILE",CL• 13 FESTIVAL (HD)
+#EXTINF:-1 tvg-id="" tvg-name="CL• 13 FESTIVAL (HD)" tvg-logo="https://i.postimg.cc/YCnWrsrF/13P.png" group-title="CHILE",13 FESTIVAL (HD)
 https://redirector.dps.live/hls/13festival/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="CL• 13 TELESERIES (HD)" tvg-logo="https://i.postimg.cc/GhnPVVth/13t.png" group-title="CHILE",CL• 13 TELESERIES (HD)
+#EXTINF:-1 tvg-id="" tvg-name="CL• 13 TELESERIES (HD)" tvg-logo="https://i.postimg.cc/GhnPVVth/13t.png" group-title="CHILE",13 TELESERIES (HD)
 https://redirector.dps.live/hls/13t/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="13T.cl@SD" tvg-name="CL | 13 TELESERIES" tvg-logo="https://i.imgur.com/csBNi2L.png" group-title="CHILE",13 Teleseries (720p)
 https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="13 Pop | CL" tvg-logo="https://cdn.m3u.cl/logo/1033_13_Pop.png" group-title="→ GEO CHILE (REGIONAL) ←",13 Pop | CL
+#EXTINF:-1 tvg-id="" tvg-name="13 Pop | CL" tvg-logo="https://cdn.m3u.cl/logo/1033_13_Pop.png" group-title="CHILE",13 Pop 
 https://redirector.dps.live/hls/13pop/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="13 Viajes | CL" tvg-logo="https://cdn.m3u.cl/logo/1684_13_Viajes.png" group-title="→ GEO CHILE (REGIONAL) ←",13 Viajes | CL
+#EXTINF:-1 tvg-id="" tvg-name="13 Viajes | CL" tvg-logo="https://cdn.m3u.cl/logo/1684_13_Viajes.png" group-title="CHILE",13 Viajes 
 https://redirector.dps.live/hls/13viajes/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="AhoraTV.do@SD" tvg-name="Ahora TV (720p)" tvg-logo="https://i.imgur.com/dyJyuXc.png" group-title="REP. DOMINICANA",Ahora TV (1080p)
 https://stream.haislin.com/ahoratv/index.m3u8
@@ -22,10 +25,12 @@ https://live.gideo.video/americateve2/master.m3u8
 http://15.204.246.24:8080/AnimalPlanetHD/index.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us@HD" tvg-name="CUL | ANIMAL PLANET " tvg-logo="https://static.epg.best/us/AnimalPlanet.us.png" group-title="LATINO",Animal Planet Latin America HD (1080p)
 https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8
-#EXTINF:-1 tvg-id="Antena3Internacional.es@SD" tvg-name="EN | ANTENA 3 INTERNACIONAL " tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a8/Antena_3_Internacional_2025.svg/revision/latest/scale-to-width-down/200?cb=20250128143714" group-title="ENTRETENIMIENTO",Antena 3 Internacional (1080p)
+#EXTINF:-1 tvg-id="Antena3Internacional.es@SD" tvg-name="EN | ANTENA 3 INTERNACIONAL" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a8/Antena_3_Internacional_2025.svg/revision/latest/scale-to-width-down/200?cb=20250128143714" group-title="ENTRETENIMIENTO",Antena 3 Internacional (1080p)
 http://138.59.177.78:9999/play/a08q/index.m3u8
 #EXTINF:-1 tvg-id="AntofagastaTV.cl@SD" tvg-name="ANTOFAGASTA TV" tvg-logo="https://i.imgur.com/XIQr0fs.png" group-title="CHILE",Antofagasta TV (ATV)
 https://unlimited6-cl.dps.live/atv/atv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Antofagasta TV | CL" tvg-logo="https://cdn.m3u.cl/logo/71_Antofagasta_TV.png" group-title="→ GEO CHILE",Antofagasta TV 
+https://unlimited1-cl-isp.dps.live/atv/atv.smil/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="AXNLatinAmerica.us@Andes" tvg-name="LA: AXN" tvg-logo="https://docdog.top/logo/countries/latino/axn.png" group-title="LATINO",AxN Latin America Andes 
 http://15.204.246.24:8080/AXNHD/index.m3u8
 #EXTINF:-1 tvg-id="AXNLatinAmerica.us@Andes" tvg-name="AXN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/37/AXN_Logo.PNG" group-title="LATINO",AXN Latin America Andes (1080p)
@@ -38,12 +43,18 @@ http://45.167.1.138:8000/play/a04s
 https://streaming.onnethn.com/Bandamax/index.m3u8
 #EXTINF:-1 tvg-id="beINSPORTSXTRA.us@SD" tvg-name="beIN SPORTS XTRA 1" tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="USA",beIN SPORTS XTRA (1080p)
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal10.sv@SD" tvg-name="SV | CANAL 10" tvg-logo="http://redworld.pro:8880/images/cd6a352a8383b27243e5422bc15abc7f.png" group-title="El Salvador",Canal 10 (1080p)
+http://186.33.57.100:8000/play/a1xa/index.m3u8
 #EXTINF:-1 tvg-id="Canal11.hn@SD" tvg-name="HN | CANAL 11" tvg-logo="https://www.lyngsat.com/logo/tv/cc/canal_11_hn.png" group-title="HONDURAS",Canal 11 (1080p) [Not 24/7]
 https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/canal11hn/canal11hn.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="canal13.cl" tvg-name="CL | CANAL 13" tvg-logo="http://redworld.pro:8880/images/a67edae422309f893a73707b38e9ca09.png" group-title="CHILE",Canal 13
 http://15.204.246.24:8080/Canal13HD/index.m3u8
+#EXTINF:-1 tvg-id="Canal13.cl@SD" tvg-name="CL | CANAL 13 " tvg-logo="http://imgfz.com/i/me042UC.jpeg" group-title="CHILE",Canal 13 (1080p)
+http://186.33.57.100:8000/play/a1yh/index.m3u8
 #EXTINF:-1 tvg-id="TVSurCanal14.cr@SD" tvg-name="CR | Canal 14 Tv Sur" tvg-logo="https://i.imgur.com/OpHYYZA.png" group-title="COSTA RICA",TV Sur Canal 14 (1080p)
 https://k20.usastreams.com:8081/tvsur/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Canal 21 TV (1080p)" tvg-logo="https://i.imgur.com/Am7yMXg.png" group-title="ARGENTINA",Canal 21 Misiones 
+https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="Canal26.mx@SD" tvg-name="Canal 26 Aguascalientes" tvg-logo="https://pbs.twimg.com/profile_images/1580594591933370368/QMSaUePL_400x400.jpg" group-title="MEXICO",Canal 26
 https://5fe2654d6127d.streamlock.net:443/telemetrika3/_definst_/videotelemetrika3/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalOnce.mx@HD" tvg-name="MX | CANAL ONCE FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/16/Antiguo_logo_de_Canal_Once_%28once_TV%29.png" group-title="MEXICO",Canal Once (1080p)
@@ -78,11 +89,8 @@ http://45.226.205.96:48000/play/a0af/index.m3u8
 https://rcntv-rcnmas-1-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RCNNovelas.co@SD" tvg-name="CO | RCN Novelas " tvg-logo="https://i.ibb.co/dW0RXN7/rcnnovelas.png" group-title="COLOMBIA",RCN Novelas (1080p)
 https://stream1.bitred.cl/rcn-novelas/index.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@Brazil" tvg-name="INF | CARTOON NETWORK " tvg-logo="https://tmsimg.fancybits.co/assets/s12131_ll_h3_aa.png" group-title="LATINO",Cartoon Network Latin America Brazil (720p)
+#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@Brazil" tvg-name="INF | CARTOON NETWORK" tvg-logo="https://tmsimg.fancybits.co/assets/s12131_ll_h3_aa.png" group-title="LATINO",Cartoon Network Latin America Brazil (720p)
 http://15.204.246.24:8080/CartoonNetworkHD/index.m3u8
-#EXTINF:-1 tvg-id="CinemaxLatinAmerica.us@HD" tvg-name="US | CINEMAX " tvg-logo="https://static.epg.best/us/Cinemax.us.png" group-title="LATINO",Cinemax Latin America HD (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://cdnbarinas.tvzamora.com/cinemax/index.m3u8
 #EXTINF:-1 tvg-id="CNNenEspanol.us@SD" tvg-name="CNN ESPAÑOL" tvg-logo="https://secure.gravatar.com/blavatar/b238e5839cd6b86e354c397f8c58c295?s=200&ts=1559688083" group-title="USA",CNN en Espanol (1080p)
 https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CNN en Español" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/919cb801-a714-4e26-b4b1-9fe8e5586375.jpeg" group-title="RAKUTEN ESP",CNN en Español
@@ -99,13 +107,15 @@ https://video0.rogohosting.com:19360/8006/8006.m3u8
 http://15.204.246.24:8080/DHEHD/index.m3u8
 #EXTINF:-1 tvg-id="DHE.us@SD" tvg-name="DHE" tvg-logo="https://i.ibb.co/MBvTm7y/dhe.png" group-title="USA",DHE (1080p)
 https://cablered.iptvperu.tv:1936/cablered/dhe_new/playlist.m3u8
+#EXTINF:-1 tvg-id="ChileVision.cl@SD" tvg-name="Chilevisión" tvg-logo="https://i.imgur.com/2Pu8yXf.png" group-title="CHILE",ChileVision (1080p)
+http://186.33.57.100:8000/play/a13e/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-name="DISNEY CHANNEL" tvg-logo="https://i.pinimg.com/originals/60/11/f4/6011f4f6ad9969379a9dc9b63dad8a35.png" group-title="ARGENTINA",Disney Channel
 http://15.204.246.24:8080/DisneyHD/index.m3u8
-#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-name="DISNEY CHANNEL " tvg-logo="https://i.ibb.co/L0tyPPn/disner3e3w.pnghttps://i.ibb.co/L0tyPPn/disner3e3w.png" group-title="USA",Disney Channel Latin America 
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-name="DISNEY CHANNEL " tvg-logo="https://i.ibb.co/L0tyPPn/disner3e3w.pnghttps://i.ibb.co/L0tyPPn/disner3e3w.png" group-title="LATINO",Disney Channel Latin America 
 http://45.171.108.253:8888/DISNEY_CHANNEL/index.m3u8
-#EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@South" tvg-name="DISNEY JR" tvg-logo="https://docdog.top/logo/countries/mexico/disneyjr.png" group-title="ARGENTINA",Disney Jr. Latin America South
+#EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@South" tvg-name="DISNEY JR" tvg-logo="http://i.ibb.co/56XMCnL/640px-Disney-Junior-svg.png" group-title="LATINO",Disney Jr. Latin America South
 http://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
-#EXTINF:-1 tvg-id="DiscoveryChannelLatinAmerica.us@Panregional" tvg-name="CUL | DISCOVERY CHANNEL LAT" tvg-logo="https://static.epg.best/us/DiscoveryChannel.us.png" group-title="LATINO",Discovery Channel Latin America (1080p)
+#EXTINF:-1 tvg-id="DiscoveryChannelLatinAmerica.us@Panregional" tvg-name="CUL | DISCOVERY CHANNEL " tvg-logo="https://static.epg.best/us/DiscoveryChannel.us.png" group-title="LATINO",Discovery Channel Latin America (1080p)
 https://cdnbarinas.tvzamora.com/discoverychannel/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Brazil" tvg-name="DISCOVERY KIDS" tvg-logo="http://www.vod-logo.net/photos/c40c90b70cb4b37748d0405639401686.jpg" group-title="LATINO",Discovery Kids Latin America Brazil (720p)
 http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8
@@ -119,7 +129,7 @@ https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
 https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8
 #EXTINF:-1 tvg-id="Ecuavisa.ec@Quito" tvg-id="ecuavisa.ec" tvg-name="EC | ECUAVISA QUITO HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f2/Ecuavisa_Logo_2019.png" group-title="ECUADOR",Ecuavisa (1080p)
 http://186.33.57.100:8000/play/a2cl/index.m3u8
-#EXTINF:-1 tvg-id="ElGourmet.ar@South" tvg-name="EN | EL GOURMET HD" tvg-logo="https://i.ibb.co/gVTnyDm/GOUE.png" group-title="ARGENTINA",El Gourmet South (1080p)
+#EXTINF:-1 tvg-id="ElGourmet.ar@South" tvg-name="EN | EL GOURMET " tvg-logo="https://i.ibb.co/gVTnyDm/GOUE.png" group-title="ARGENTINA",El Gourmet South (1080p)
 https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
 #EXTINF:-1 tvg-id="ElNueve.ar@SD" tvg-name="ARG | El Nueve" tvg-logo="https://i.imgur.com/cJHP7bU.png" group-title="ARGENTINA",El Nueve 
 http://15.204.246.24:8080/elnueveHD/index.m3u8
@@ -127,9 +137,9 @@ http://15.204.246.24:8080/elnueveHD/index.m3u8
 https://cdnbarinas.tvzamora.com/eltrece/index.m3u8
 #EXTINF:-1 tvg-id="EnerGeek.cl@HD" tvg-name="EnerGeek (720p)" tvg-logo="https://cdn.energeek.cl/logos/Marca-512.png" group-title="CHILE",EnerGeek (1080p)
 https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=IPTVgh26
-#EXTINF:-1 tvg-id="" tvg-name="EnerGeek FAN ✪ | CL" tvg-logo="https://cdn.m3u.cl/logo/1112_EnerGeek_FAN.png" group-title="CHILE",EnerGeek FAN 
+#EXTINF:-1 tvg-id="" tvg-name="EnerGeek FAN | CL" tvg-logo="https://cdn.m3u.cl/logo/1112_EnerGeek_FAN.png" group-title="CHILE",EnerGeek FAN 
 https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=D3m0M3UCLWeb&PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="EnerGeek Radio ✪ | CL" tvg-logo="https://cdn.m3u.cl/logo/1266_EnerGeek_Radio.png" group-title="CHILE",EnerGeek Radio 
+#EXTINF:-1 tvg-id="" tvg-name="EnerGeek Radio | CL" tvg-logo="https://cdn.m3u.cl/logo/1266_EnerGeek_Radio.png" group-title="CHILE",EnerGeek Radio 
 https://cl-2.backend.energeek.cl/bkp/egradioweb/index.m3u8?token=D3m0M3UCLWeb&PlaylistM3UCL
 #EXTINF:-1 tvg-id="entelevision.do@SD" tvg-name="Entelevisión (720p)" tvg-logo="https://i.imgur.com/gVtLpMD.png" group-title="REP. DOMINICANA",entelevision (1080p) [Not 24/7]
 https://stream.haislin.com/entelevision/index.m3u8
@@ -143,52 +153,56 @@ http://168.228.44.241:9997/play/a06p/index.m3u8
 https://video2.makrodigital.com/fmmundo/fmmundo/playlist.m3u8
 #EXTINF:-1 tvg-id="FoxSports1.us@HD" tvg-name="USA: FOX SPORTS 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e5/Fox_Sports_Netherlands_Logo.png" group-title="USA",FOX Sports
 https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8
-#EXTINF:-1 tvg-id="FOXCentral.mx@CostaRica" tvg-name="FOX" tvg-logo="http://restreamlatam.online:80/images/8uStHqx6XBm2WBfeN1XPida4uGljdjBREW0qZHLONxNK0WFJbysojAW6SPqCxcgaXYZMWu2VWIheWEXpZPziLA.png" group-title="USA",FOX Central (1080p)
+#EXTINF:-1 tvg-id="FOXCentral.mx@CostaRica" tvg-name="FOX" tvg-logo="http://restreamlatam.online:80/images/8uStHqx6XBm2WBfeN1XPida4uGljdjBREW0qZHLONxNK0WFJbysojAW6SPqCxcgaXYZMWu2VWIheWEXpZPziLA.png" group-title="USA",FOX Central
 http://181.78.106.127:5000/play/a009/index.m3u8
 #EXTINF:-1 tvg-id="FOXCentral.mx@CostaRica" tvg-name="CR | FOX " tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt1cOfLyUd0fEsZRTkjf9PU3gt65Zk4FtH5xS0lPuZOlXjU3gJI6oKHQ4&s=10" group-title="COSTA RICA",FOX Central (1080p)
 http://186.33.57.100:8000/play/a2om/index.m3u8
-#EXTINF:-1 tvg-id="FOXCentral.mx@ElSalvador",FOX Central ElSalvador (1080p)
+#EXTINF:-1 tvg-id="FOXCentral.mx@ElSalvador" tvg-name="SV | FOX" tvg-logo="http://147.135.16.159:72/fox_new_m.png" group-title="EL SALVADOR",FOX Central ElSalvador (1080p)
 http://186.33.57.100:8000/play/a2po/index.m3u8
-#EXTINF:-1 tvg-id="FOXCentral.mx@Guatemala" tvg-name="GUA | FOX GT" tvg-logo="" group-title="GUATEMALA",FOX Central Guatemala (1080p)
+#EXTINF:-1 tvg-id="FOXCentral.mx@Guatemala" tvg-name="GUA | FOX GT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/96/FOX_wordmark-orange.svg" group-title="GUATEMALA",FOX Central Guatemala (1080p)
 http://186.33.57.100:8000/play/a2on/index.m3u8
-#EXTINF:-1 tvg-id="FOXCentral.mx@Nicaragua",FOX Central Nicaragua (1080p)
+#EXTINF:-1 tvg-id="FOXCentral.mx@Nicaragua"tvg-name="ET | FOX" tvg-logo="https://w7.pngwing.com/pngs/831/264/png-transparent-fox-channel-television-show-fox-international-channels-fox-life-fox-television-angle-animals.png" group-title="USA",FOX Central Nicaragua (1080p)
 http://186.33.57.100:8000/play/a2r5/index.m3u8
 #EXTINF:-1 tvg-id="FOX.mx@HD" tvg-name="US: Fox HD" tvg-logo="https://imgx.fubo.tv/station_logos/fox_new_c.png" group-title="MEXICO",FOX (1080p)
 http://186.33.57.100:8000/play/a1t9/index.m3u8
+#EXTINF:-1 tvg-id="FUTV.cr@SD" tvg-name="CR | FUTV" tvg-logo="https://ticourbano.com/wp-content/uploads/2020/01/FUTV-Costa-Rica-2020.jpg" group-title="COSTA RICA",FUTV (720p)
+http://186.33.57.100:8000/play/a179/index.m3u8
+#EXTINF:-1 tvg-id="FXLatinAmerica.us@Panregional" tvg-name="EN | FX "  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="USA",FX Latin America 
+http://15.204.246.24:8080/FXHD/index.m3u8
 #EXTINF:-1 tvg-id="HBOLatinAmerica.us@SD" tvg-name="HBO " tvg-logo="https://assets.stickpng.com/images/6132214100feb70004beb7ca.png" group-title="USA",HBO Latin America (720p)
 http://15.204.246.24:8080/HBOHD/index.m3u8
-#EXTINF:-1 tvg-id="HBO2LatinAmerica.us@HD" tvg-name="HBO 2 HD" tvg-logo="https://i.ibb.co/KV2tjc7/hbo2.png" group-title="LATINO",HBO 2 Latin America HD (720p)
-http://15.204.246.24:8080/HBO2HD/index.m3u8
 #EXTINF:-1 tvg-id="HBO2LatinAmerica.us@HD" tvg-name="CINE US | HBO 2" tvg-logo="https://static.epg.best/br/HBO2.br.png" group-title="USA",HBO 2 Latin America HD (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 https://cdnbarinas.tvzamora.com/hbo2/index.m3u8
-#EXTINF:-1 tvg-id="HBOFamilyLatinAmerica.us@SD" tvg-name="HBO FAMILY " tvg-logo="https://i.ibb.co/LRWCv9G/hbofam1.png" group-title="LATINO",HBO Family Latin America (720p) 
-http://15.204.246.24:8080/HBOFamilyHD/index.m3u8
+#EXTINF:-1 tvg-id="HBO2LatinAmerica.us@HD" tvg-name="HBO 2 HD" tvg-logo="https://i.ibb.co/KV2tjc7/hbo2.png" group-title="LATINO",HBO 2 Latin America HD (720p)
+http://15.204.246.24:8080/HBO2HD/index.m3u8
 #EXTINF:-1 tvg-id="HBOFamilyLatinAmerica.us@HD" tvg-name="USA | HBO FAMILY" tvg-logo="http://apkip.tv/logos/USA/HBOFamily.us.png" group-title="USA",HBO Family Latin America HD (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 https://cdnbarinas.tvzamora.com/hbofamily/index.m3u8
-#EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us@SD" tvg-name="HBO PLUS" tvg-logo="https://i.ibb.co/HVFhb7C/hbo-3.png" group-title="USA",HBO+ Latin America (720p) 
-http://15.204.246.24:8080/HBOPlusHD/index.m3u8
+#EXTINF:-1 tvg-id="HBOFamilyLatinAmerica.us@SD" tvg-name="HBO FAMILY " tvg-logo="https://i.ibb.co/LRWCv9G/hbofam1.png" group-title="LATINO",HBO Family Latin America (720p) 
+http://15.204.246.24:8080/HBOFamilyHD/index.m3u8
 #EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us@SD" tvg-name="USA | HBO PLUS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/HBO_Plus.png" group-title="LATINO",HBO+ Latin America (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 https://cdnbarinas.tvzamora.com/hbomas/index.m3u8
+#EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us@SD" tvg-name="HBO PLUS" tvg-logo="https://i.ibb.co/HVFhb7C/hbo-3.png" group-title="USA",HBO+ Latin America (720p) 
+http://15.204.246.24:8080/HBOPlusHD/index.m3u8
 #EXTINF:-1 tvg-id="HBOPopLatinAmerica.us@SD" tvg-name="CINE | HBO POP" tvg-logo="https://i.ibb.co/nmPF9J3/hbopop2.png" group-title="LATINO",HBO Pop Latin America (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 https://cdnbarinas.tvzamora.com/hbopop/index.m3u8
-#EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="CINE | HBO XTREME " tvg-logo="https://i.postimg.cc/q7SD1rYX/HBO-XTREME-HD.png" group-title="LATINO",HBO Xtreme Latin America (1080p) [Geo-blocked]
-http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8
-#EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="ZCL• HBO XTREME (HD)" tvg-logo="http://puntoz.net/LOGOS/hboxtreamb.png" group-title="CHILE ←",HBO Xtreme Latin America (1080p)
+#EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="HBO XTREME (HD)" tvg-logo="http://puntoz.net/LOGOS/hboxtreamb.png" group-title="LATINO",HBO Xtreme Latin America (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8
+#EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="CINE | HBO XTREME " tvg-logo="https://i.postimg.cc/q7SD1rYX/HBO-XTREME-HD.png" group-title="LATINO",HBO Xtreme Latin America (1080p) [Geo-blocked]
+http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8
 #EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="CINE - HBO Xtreme (1080)" tvg-logo="https://1.bp.blogspot.com/-SZ8DsKx6WHk/XkN9AsoXzII/AAAAAAAABWQ/Yxqzc1Ds71kYuQgf7xYBuX7bp0Ajj2pKgCLcBGAsYHQ/s200/66.png" group-title="USA",HBO Xtreme Latin America
 http://181.78.61.202:8000/play/a02a
 #EXTINF:-1 tvg-id="HGTVLatinAmerica.us@Panregional" tvg-name="USA | HGTV" tvg-logo="http://apkip.tv/logos/USA/HGTV.us.png" group-title="USA",HGTV Latin America (1080p)
 https://cdnbarinas.tvzamora.com/hgtv/index.m3u8
-#EXTINF:-1 tvg-id="HistoryLatinAmerica.us@Panregional" tvg-name="HISTORY " tvg-logo="http://redworld.pro:8880/images/808e99e2aae48ae0129de1185b97dccb.png" group-title="USA",History Latin America 
+#EXTINF:-1 tvg-id="HistoryLatinAmerica.us@Panregional" tvg-name="HISTORY " tvg-logo="http://apkip.tv/logos/USA/History.us.png" group-title="USA",History Latin America 
 http://15.204.246.24:8080/HistoryHD/index.m3u8
 #EXTINF:-1 tvg-id="HistoryLatinAmerica.us@Panregional" tvg-name="History Channel HD | MX" tvg-logo="https://i.ibb.co/wgfpK2W/3245325437656876ty.png" group-title="LATINO",History Latin America (1080p)
 http://190.93.224.42/HISTORY/index.m3u8
-#EXTINF:-1 tvg-id="History2LatinAmerica.us@Panregional" tvg-name="CUL | HISTORY 2 HD" tvg-logo="http://redworld.pro:8880/images/f9038ee8520c9eef7f168d1877caac8b.png" group-title="USA",History 2 Latin America (1080p)
+#EXTINF:-1 tvg-id="History2LatinAmerica.us@Panregional" tvg-name="CUL | HISTORY 2 HD" tvg-logo="http://redworld.pro:8880/images/f9038ee8520c9eef7f168d1877caac8b.png" group-title="LATINO",History 2 Latin America (1080p)
 http://181.225.190.242:8000/play/a023
 #EXTINF:-1 tvg-id="IslitaTV.cl@SD" tvg-name="Islita TV (1080p)" tvg-logo="https://i.imgur.com/YGLbCeC.png" group-title="CHILE",Islita TV (1080p)
 https://tv.arkeo.cl:1936/unetev/unetev/playlist.m3u8
@@ -196,6 +210,10 @@ https://tv.arkeo.cl:1936/unetev/unetev/playlist.m3u8
 http://45.70.201.81:8000/play/a019/index.m3u8
 #EXTINF:-1 tvg-id="KTVSport.kw@SD" tvg-name="KSA Sports 1" tvg-logo="https://i.imgur.com/R1hGX1d.png" group-title="DEPORTES",KTV Sport (1080p)
 https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-id="L1.pe@SD" tvg-name="PE | L1 OP1 - (Ex Liga 1)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG1HgNv5Y27wtO0u-5c-rXNtH7dxAZ_8KGLw&usqp=CAU" group-title="PERU",L1 (1080p)
+http://186.33.57.100:8000/play/a2hh/index.m3u8
+#EXTINF:-1 tvg-id="L1Max.pe@SD" tvg-name="PE | L1MAX " tvg-logo="http://ltv.ddns.net:8080/images/L1MAX.png" group-title="PERU",L1 Max (1080p)
+http://186.33.57.100:8000/play/a2lc/index.m3u8
 #EXTINF:-1 tvg-id="Latina.pe@SD" tvg-name="PE| Latina" tvg-logo="https://i.ibb.co/S7ZcBCsh/LATINA.png" group-title="PERU",Latina 
 https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="LatinaClasicos.pe@SD" tvg-name="PE| Latina " tvg-logo="https://i.imgur.com/q0dAWyj.png" group-title="PERU",Latina Clasicos (1080p)
@@ -206,13 +224,11 @@ https://streaming.onnethn.com/LAS_ESTRELLAS_HD/playlist.m3u8
 https://tv-mgmt.gtd.cl/bpk-tv/LARED/default/index.m3u8
 #EXTINF:-1 tvg-id="MakroDigitalTelevision.ec@SD"  tvg-name="MakroDigital Television (1080p)" tvg-logo="https://makrodigitaltelevision.com/logo.jpg" group-title="ECUADOR",MakroDigital Television (1080p)
 http://205.235.6.29:8000/play/a0wp/index.m3u8
-#EXTINF:-1 tvg-id="MarqueeSportsNetwork.us@SD" tvg-name="SPORTS | MARQUEE SPORTS NETWORK" tvg-logo="https://www.bleachernation.com/wp-content/uploads/2020/02/marquee-sports-network-feature-tv.jpg" group-title="USA",Marquee Sports Network (576p)
-https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8
 #EXTINF:-1 tvg-id="MAXAnime.ve@SD" tvg-name="MAX Anime (720p)" tvg-logo="https://i.imgur.com/Oj3hEBh.jpg" group-title="LATINO",MAX Anime (1080p)
 https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
 #EXTINF:-1 tvg-id="mega.cl" tvg-name="MEGA (HD)" tvg-logo="https://i.postimg.cc/FHz0t4yc/mega.png" group-title="CHILE",MEGA 
 https://unlimited2-cl-isp.dps.live/mega/mega.smil/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="Mega.cl@SD" tvg-name="CL | MEGA " tvg-logo="https://i.imgur.com/2OL8sHD.png" group-title="CHILE",Mega (1080p)
+#EXTINF:-1 tvg-id="Mega.cl@SD" tvg-name="CL | MEGA" tvg-logo="https://i.imgur.com/2OL8sHD.png" group-title="CHILE",Mega (1080p)
 http://186.33.57.100:8000/play/a1h4/index.m3u8
 #EXTINF:-1 tvg-id="Mega2.cl@SD" tvg-name="CL| MEGA 2 HD" tvg-logo="http://redworld.pro:8880/images/e01d921297fdc4476e65a6ec8af447c8.png" group-title="CHILE",Mega 2 
 http://15.204.196.147:22880/MEGA2-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
@@ -220,7 +236,7 @@ http://15.204.196.147:22880/MEGA2-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
 http://15.204.196.147:22880/MEGAFICCION-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
 #EXTINF:-1 tvg-id="MegavisionCanal21.sv@SD" tvg-name="EL SALVADOR| MEGAVISION CANAL 21" tvg-logo="https://i.imgur.com/HbdYU9k.png" group-title="El Salvador",Megavisión Canal 21 
 https://mgvchannel21-ioriver-cdn.encoders.immergo.tv/master.m3u8
-#EXTINF:-1 tvg-id="MTVLatinAmerica.us@Panregional" tvg-name="MTV " tvg-logo="http://sunset-app.com/picons/musica/mtvtv.jpg" group-title="USA",MTV Latin America
+#EXTINF:-1 tvg-id="MTVLatinAmerica.us@Panregional" tvg-name="MTV " tvg-logo="http://sunset-app.com/picons/musica/mtvtv.jpg" group-title="LATINO",MTV Latin America
 http://181.78.79.131:8000/play/a0nc
 #EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us@Panregional" tvg-name="USA: National Geographic HD" tvg-logo="https://i.postimg.cc/T1nwr9Hs/latest-24-removebg-preview.png" group-title="USA",National Geographic Latin America (1080p)
 http://15.204.246.24:8080/NatGeoHD/index.m3u8
@@ -228,7 +244,7 @@ http://15.204.246.24:8080/NatGeoHD/index.m3u8
 http://190.93.224.42/NAT-GEO/index.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us@Panregional" tvg-name="National Geographic" tvg-logo="http://redworld.pro:8880/images/7a9d62e859726cf7afa212b05ad79f7f.png" group-title="USA",National Geographic
 http://181.78.79.131:8000/play/a0pt
-#EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us@Panregional" tvg-name="National Geographic (TV)" tvg-logo="https://1.bp.blogspot.com/-MGoRDUDmarw/Xaukg9DsL8I/AAAAAAAAAgg/9FgoGgGAUWMkAdNxwa_1hcuBYf8ElS9BACLcBGAsYHQ/s200/9.png" group-title="LATINO",National Geographic America (1080p)
+#EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us@Panregional" tvg-name="National Geographic (TV)" tvg-logo="http://apkip.tv/logos/USA/NationalGeographic.us.png" group-title="LATINO",National Geographic America (1080p)
 http://181.78.12.119:16123/play/ch30
 #EXTINF:-1 tvg-id="NBC.us@KNTV" tvg-name="US: NBC" tvg-logo="https://sc.dish.com/shared/images/station-logos/UNVSO.png" group-title="USA",KNTV-DT1 (1080p)
 https://d368vp0qqzvkid.cloudfront.net/11603/88889711/hls/master.m3u8?ads.xumo_channelId=88889711a&ads.xumo_ifaType=&ads.xumo_providerId=3822&ads.xumo_providerName=NBCNBA
@@ -236,10 +252,10 @@ https://d368vp0qqzvkid.cloudfront.net/11603/88889711/hls/master.m3u8?ads.xumo_ch
 http://50.229.129.155/0.ts
 #EXTINF:-1 tvg-id="NBCSportsNOW.us@SD" tvg-name="USA: NBC SPORTS BAY AREA" tvg-logo="https://s10019.cdn.ncms.io/wp-content/uploads/2023/03/NBC-sports-bay-area.png" group-title="USA",NBC Sports (1080p)
 https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="NET TV (720p)" tvg-logo="https://i.imgur.com/IhJ0BjF.png" group-title="ARGENTINA",NET TV (720p)
-https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="NETTV.ar@SD" tvg-name="NET TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/21/NETTV2018.png/revision/latest/scale-to-width-down/1000?cb=20210315130135&path-prefix=es" group-title="Argentina",NET TV (1080p)
+#EXTINF:-1 tvg-id="NETTV.ar@SD" tvg-name="NET TV" tvg-logo="http://imgfz.com/i/mUYgsSv.png" group-title="ARGENTINA",NET TV (1080p)
 http://45.226.205.96:48000/play/a09p/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="NET TV (720p)" tvg-logo="https://i.imgur.com/IhJ0BjF.png" group-title="ARGENTINA",Net TV | AR
+https://unlimited1-cl-isp.dps.live/nettv/nettv.smil/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="ORBITTV.do@SD" tvg-name="RD: ORBIT TV " tvg-logo="https://immaa.xyz/ORBITTV.png" group-title="REP. DOMINICANA",ORBIT TV (1080p) [Not 24/7]
 https://cnn.hostlagarto.com/orbittv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="ORBITTV.do@SD" tvg-logo="https://i.imgur.com/lizQs3n.png" group-title="REP. DOMINICANA",ORBIT TV (1080p)
@@ -248,13 +264,15 @@ https://edge.essastream.com/orbittv/index.m3u8
 http://45.171.108.253:8888/PANAMERICANA/index.m3u8
 #EXTINF:-1 tvg-id="PasionesLatinAmerica.us@SD" tvg-name="PASIONES " tvg-logo="https://i.imgur.com/VGnbWjO.png" group-title="COLOMBIA",Pasiones 
 http://15.204.246.24:8080/PasionesHD/index.m3u8
-#EXTINF:-1 tvg-id="PopcornCentral.mx@SD" tvg-name="PopCorn Central" tvg-logo="https://i.imgur.com/ULGVjyC.png" group-title="México",Popcorn Central (1080p)
+#EXTINF:-1 tvg-id="PopcornCentral.mx@SD" tvg-name="PopCorn Central" tvg-logo="https://i.imgur.com/ULGVjyC.png" group-title="MEXICO",Popcorn Central (1080p)
 https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
 #EXTINF:-1 tvg-id="RedPlus.co@SD" tvg-name="COL-Red+ " tvg-logo="https://i.imgur.com/kuqkTMC.png" group-title="COLOMBIA",Red+ (1080p)
 https://inforedvos.lcdn.claro.net.co/Content/HLS_HLS_DIR/Live/channel(REDMASHDWEB)/master.m3u8
-#EXTINF:-1 tvg-id="RCGTV.mx@SD" tvg-name="COA: RCG TV (1080p)" tvg-logo="https://i.imgur.com/kYtAR26.png" group-title="MÉXICO",RCG TV (1080p)
+#EXTINF:-1 tvg-id="RedUno.bo@SantaCruz" tvg-name="BO | RED UNO" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a3/RedUNObolivia2022.png/revision/latest/scale-to-width-down/250?cb=20221211200709&path-prefix=es" group-title="BOLIVIA",Red Uno (1080p)
+http://186.33.57.100:8000/play/a2h3/index.m3u8
+#EXTINF:-1 tvg-id="RCGTV.mx@SD" tvg-name="COA: RCG TV (1080p)" tvg-logo="https://i.imgur.com/kYtAR26.png" group-title="MEXICO",RCG TV (1080p)
 https://video1.getstreamhosting.com:1936/8172/8172/playlist.m3u8
-#EXTINF:-1 tvg-id="SBTNacional.br@SD" tvg-name="SBT HD" tvg-logo="https://logonoid.com/images/sbt-logo.png" group-title="BRASIL",SBT Nacional (720p)
+#EXTINF:-1 tvg-id="SBTNacional.br@SD" tvg-name="SBT " tvg-logo="https://logonoid.com/images/sbt-logo.png" group-title="BRASIL",SBT Nacional (720p)
 https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8
 #EXTINF:-1 tvg-id="SonyChannelAndes.us@SD" tvg-name="SONY " tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" group-title="USA",Sony Channel
 http://15.204.246.24:8080/SonyHD/index.m3u8
@@ -272,14 +290,12 @@ http://15.204.246.24:8080/StudioUniversalHD/index.m3u8
 http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8
 #EXTINF:-1 tvg-id="TCMLatinAmerica.us@Chile" tvg-name="CINE | TCM " tvg-logo="https://logos.xbots.com.mx/3936.png" group-title="CHILE",TCM Latin America Chile (1080p)
 https://streaming.onnethn.com/TCM_HD/playlist.m3u8
-#EXTINF:-1 tvg-id="TCMLatinAmerica.us@Panregional" tvg-name="USA | TCM UHD" tvg-logo="https://tmsimg.fancybits.co/assets/s64312_ll_h3_aa.png" group-title="USA",TCM Latin America (1080p)
+#EXTINF:-1 tvg-id="TCMLatinAmerica.us@Panregional" tvg-name="USA | TCM " tvg-logo="https://tmsimg.fancybits.co/assets/s64312_ll_h3_aa.png" group-title="LATINO",TCM Latin America (1080p)
 https://tinyurl.com/COLtcm
-#EXTINF:-1 tvg-id="CanalTDC.ar@SD" tvg-name="TDC TV Santa Fe  tvg-logo="https://i.imgur.com/nPG38B2.png" group-title="Argentina",Canal TDC
-https://tdcserver.com:19360/tdconlione-2/tdconlione-2.m3u8
+#EXTINF:-1 tvg-id="CanalTDC.ar@SD" tvg-name="TDC TV Santa Fe" tvg-logo="https://i.imgur.com/nPG38B2.png" group-title="Argentina",Canal TDC
+https://tdcserver.com:19360/tdconlione-2/tdconlione-2.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="TeleAntillas.do@SD" tvg-name="RD | TELE ANTILLAS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/95/Teleantillas2004vertical.svg/revision/latest/scale-to-width-down/1200?cb=20210516223621&path-prefix=es" group-title="REP. DOMINICANA",Tele Antillas (1080p)
 http://45.171.108.253:8888/TELEANTILLAS/index.m3u8
-#EXTINF:-1 tvg-id="Teleantioquia.co@SD" tvg-name="CO | TELEANTIOQUIA" tvg-logo="https://i.postimg.cc/cCFbC0rn/1000-2.png" group-title="COLOMBIA",Teleantioquia (1080p)
-http://181.78.82.130:8000/play/a0rs/index.m3u8
 #EXTINF:-1 tvg-id="TeleFormula.mx@SD" tvg-name="MX Teleformula" tvg-logo="https://i.imgur.com/y0a0xwY.png" group-title="MEXICO",TeleFórmula (720p)
 https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
 #EXTINF:-1 tvg-id="Telelima.pe@SD" tvg-name="Telelima (720p)" tvg-logo="https://i.imgur.com/HzWRvXc.png" group-title="PERU",Telelima (1080p)
@@ -288,8 +304,6 @@ https://live.telelima.net/web/index.m3u8
 https://s.emisoras.tv:8081/telemas/index.m3u8
 #EXTINF:-1 tvg-id="Telemetro.pa@SD"  tvg-name="PANAMA | Telemetro" tvg-logo="https://i.imgur.com/vJJrGgV.png" group-title="PANAMA",Telemetro (720p)
 http://181.78.121.15:8000/play/a001/index.m3u8
-#EXTINF:-1 tvg-id="Telemedellin.co@SD" tvg-name="CO | Telemedellin" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Telemedell%C3%ADn_2011.png" group-title="COLOMBIA",Telemedellin (1080p)
-http://181.78.82.130:8000/play/a0ru/index.m3u8
 #EXTINF:-1 tvg-id="Telemundo.us@EastHD" tvg-name="TELEMUNDO" tvg-logo="https://i.ibb.co/T2K5jGx/r4354545.png" group-title="USA",Telemundo East HD (1080p)
 https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8
 #EXTINF:-1 tvg-id="Telemundo.us@WTMOCD" tvg-name="Telemundo 31 WTMO Orlando" tvg-logo="https://i.ibb.co/FK5nMz0/TELEW12.png" group-title="USA",WTMO-CD 31.1 (720p)
@@ -300,7 +314,7 @@ https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master_1080.m3u8
 #EXTINF:-1 tvg-id="TelemundoInternacional.us@South" tvg-name="LAT | TELEMUNDO INTERNACIONAL SD" tvg-logo="http://vignette.wikia.nocookie.net/logopedia/images/9/9a/TelemundoInt2018.png" group-title="USA",Telemundo Internacional (1080p)
 https://cdnbarinas.tvzamora.com/telemundo/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Noticias Telemundo Ahora" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3000005RS_20260421T142020SQUARE.png" group-title="US",Telemundo Noticias Ahora (1080p)
+#EXTINF:-1 tvg-id="" tvg-name="Noticias Telemundo Ahora" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3000005RS_20260421T142020SQUARE.png" group-title="USA",Telemundo Noticias Ahora (1080p)
 https://xumo-xumoent-ch827-uj0ch.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="Teletica7.cr@SD" tvg-name="CR | Teletica 7 " tvg-logo="http://redworld.pro:8880/images/aa7753b36872cd299835880f126002d8.png" group-title="COSTA RICA",Teletica 7 (720p)
 http://181.119.177.253:8000/play/a0da
@@ -308,12 +322,12 @@ http://181.119.177.253:8000/play/a0da
 http://190.61.101.11:7050/play/a07t/index.m3u8
 #EXTINF:-1 tvg-id="TeleOnce.pr@HD" tvg-name="PR | TeleOnce" tvg-logo="https://i.imgur.com/Crt3P4N.png" group-title="PUERTO RICO",TeleOnce (1080p)
 https://live.11-cdn.com/TeleOnce/3fc63fe00050c646635f16b071cd33e2.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="Telepacifico.co@SD" tvg-name="CO || Telepacifico HD" tvg-logo="https://i.postimg.cc/yd7fWhVK/TELEFACIFICO-HD.png" group-title="COLOMBIA",Telepacifico (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="Telepacifico.co@SD" tvg-name="CO | Telepacifico HD" tvg-logo="https://i.postimg.cc/yd7fWhVK/TELEFACIFICO-HD.png" group-title="COLOMBIA",Telepacifico (1080p)
 https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC021/040/playlist.m3u8
 #EXTINF:-1 tvg-id="ThemaTelevision.cl@SD" tvg-name="CL: Thema TV (La Serena)" tvg-logo="https://media.cms-mspress.com/tenant/64d40e70a65312e85f6da676/mediaLibrary/photo/ce0adbb3-7586-44a8-a49d-ca56b34f3575-extra-large-standard-q100.webp" group-title="CHILE",Thema Televisión (La Serena)
 https://unlimited1-us.dps.live/thema/thema.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="FXLatinAmerica.us@Panregional" tvg-name="EN | FX  "  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="USA",FX Latin America 
-http://15.204.246.24:8080/FXHD/index.m3u8
+#EXTINF:-1 tvg-id="TigoSports.bo@SD" tvg-name="BO | TIGO SPORTS 1" tvg-logo="https://play-lh.googleusercontent.com/ATDzhvgLEh3EvWctHOUoyuvkNU-NgisI8mTTCmzJEvnfsuOVtFGOqLH0MrK2B2DyhZvT" group-title="BOLIVIA",Tigo Sports (1080p)
+http://186.33.57.100:8000/play/a1az/index.m3u8
 #EXTINF:-1 tvg-id="TLCLatinAmerica.us@Panregional" tvg-name="USA | TLC " tvg-logo="http://apkip.tv/logos/USA/TLC.us.png" group-title="USA",TLC Latin America (1080p)
 https://cdnbarinas.tvzamora.com/tlc/index.m3u8
 #EXTINF:-1 tvg-id="TNTLatinAmerica.us@Brazil" tvg-name="CINE | TNT " tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREx6xag_8jHvToBLGBqlHfK3Y6oMAi5cqnLw&usqp=CAU" group-title="BRASIL",TNT Latin America Brazil (720p)
@@ -330,6 +344,8 @@ http://181.78.211.244:8005/play/a06z/index.m3u8
 http://157.100.248.242:8080/TVCHD/index.m3u8
 #EXTINF:-1 tvg-id="TVChile.cl@SD" tvg-name="CL | TV CHILE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Logo_de_TV_Chile.png" group-title="CHILE",TV Chile (1080p)
 https://cdnbarinas.tvzamora.com/tvchile/index.m3u8
+#EXTINF:-1 tvg-id="tvmas.cl" tvg-name="CL• TV+ (HD)" tvg-logo="https://i.postimg.cc/RFM1qHr6/tv.png" group-title="CHILE",TV+ (HD)
+https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="TVMax.pa@SD" tvg-name="PA | TV MAX" tvg-logo="https://i.imgur.com/XcrkfGh.png" group-title="PANAMÁ",TVMax (1080p)
 http://186.33.57.100:8000/play/a27a/index.m3u8
 #EXTINF:-1 tvg-id="TVN.cl@SD" tvg-name="CL | TVN " tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1b/TVN2020.svg/revision/latest/scale-to-width-down/1000?cb=20210906211313" group-title="CHILE",TVN
@@ -342,7 +358,7 @@ http://190.93.224.42/VIVA-TV/index.m3u8
 https://pantera1-100gb-cl-movistar.dps.live/tvquellon/tvquellon.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ufcnetwork.us" tvg-name="USA | UFC FIGHT PASS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiLrGbYJ8rW58YXUksTu0ZYW8Zg2c-PmfzIg&usqp=CAU" group-title="USA",UFC (1080p)
 https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us@Colombia" tvg-name="UNIVERSAL CHANNEL " tvg-logo="http://www.vod-logo.net/photos/a1e1a4fa3d12c6e582f6e0d6286397fc.jpg" group-title="USA",Universal TV Latin America Colombia (1080p)
+#EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us@Colombia" tvg-name="UNIVERSAL CHANNEL" tvg-logo="http://www.vod-logo.net/photos/a1e1a4fa3d12c6e582f6e0d6286397fc.jpg" group-title="LATINO",Universal TV Latin America Colombia (1080p)
 http://38.134.250.110:8000/play/a006/index.m3u8
 #EXTINF:-1 tvg-id="UniversalCinema.us@SD" tvg-name="CINE | UNIVERSAL CINEMA " tvg-logo="https://www.universalplus.com/assets/logo_cinema_hero.png" group-title="USA",Universal Cinema (1080p)
 http://45.167.1.138:8000/play/a06m
@@ -356,22 +372,16 @@ http://provedores.unsion.tv:8081/srt/1/playlist.m3u8
 https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8
 #EXTINF:-1 tvg-id="VevoLatino.us@SD" tvg-name="USA-Vevo Latino " tvg-logo="https://i.imgur.com/D7SwmuB.png" group-title="USA",Vevo Latino (1080p)
 https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="WarnerChannel.us@Panregional" tvg-name="CINE - Warner Channel" tvg-logo="https://1.bp.blogspot.com/-FfuoassQMwg/XaqRIDyHsII/AAAAAAAAAXI/jd8OpoO8C20tOoSbCOmLgf-lG87ZA8V5gCLcBGAsYHQ/s200/18.png" group-title="LATINO",Warner Channel (720p)
+#EXTINF:-1 tvg-id="VillaAltagraciaTV.do@SD" tvg-name="VillaAltagracia TV" tvg-logo="https://i.imgur.com/uQAeKKa.png" group-title="REP. DOMINICANA",Villa Altagracia TV (1080p)
+https://cdn.streamrd.cloud/watch/villa-altagracia-tv.m3u8
+#EXTINF:-1 tvg-id="WarnerChannel.us@Panregional" tvg-name="CINE - Warner Channel" tvg-logo="https://1.bp.blogspot.com/-FfuoassQMwg/XaqRIDyHsII/AAAAAAAAAXI/jd8OpoO8C20tOoSbCOmLgf-lG87ZA8V5gCLcBGAsYHQ/s200/18.png" group-title="LATINO",Warner Channel 
 http://181.78.197.59:8000/play/a07s/index.m3u8
-#EXTINF:-1 tvg-id="WarnerChannel.us@Colombia" tvg-name=" WARNER" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/55/Warner_TV.svg/revision/latest/scale-to-width-down/200?cb=20191207183909" group-title="ZONA IZZI",Warner Channel Colombia (1080p)
-https://tinyurl.com/COLwarnerchannel
-#EXTINF:-1 tvg-id="WillaxTV.pe@SD" tvg-name="PE | WILLAX HD" tvg-logo="https://i.ibb.co/sJyp1mYH/WILLAX.png" group-title="PERU",Willax TV
+#EXTINF:-1 tvg-id="WillaxTV.pe@SD" tvg-name="PE | WILLAX " tvg-logo="https://i.ibb.co/sJyp1mYH/WILLAX.png" group-title="PERU",Willax TV
 http://190.93.224.42/WILLAX/index.m3u8
 #EXTINF:-1 tvg-id="SportitaliaSolocalcio.it@SD" tvg-name="|IT| SPORTITALIA CALCIO" tvg-logo="" group-title="INTERNACIONALES",Sportitalia Solocalcio (1080p)
 https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="SportExtra.ro@SD" tvg-name="Sport Extra HD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/sport-extra-ro.png" group-title="ROMANIA",Sport Extra (576p)
-http://91.235.165.117:8001/play/a087/index.m3u8
-#EXTINF:-1 tvg-id="PrimaSport2.ro@SD" tvg-name="Prima Sport 2 " tvg-logo="" group-title="ROMANIA",Prima Sport 2 
-http://91.235.165.117:8001/play/a07y/index.m3u8
-#EXTINF:-1 tvg-id="PrimaSport3.ro@SD" tvg-name="Prima SPORT 3 FHD" tvg-logo="https://www.mxgp.com/sites/default/files/news/image/Look%20Sport%203.png" group-title="ROMANIA",Prima Sport 3 (576p)
-http://91.235.165.117:8001/play/a07z/index.m3u8
-#EXTINF:-1 tvg-id="PrimaSport4.ro@SD" tvg-name="RO: PRIMA SPORT 4" tvg-logo="" group-title="ROMANIA",Prima Sport 4 (576p)
-http://91.235.165.117:8001/play/a080/index.m3u8
+#EXTINF:-1 tvg-id="Chikitoonz.pe@SD" tvg-name="Chikitoonz (1080p)" tvg-logo="" group-title="PERU",Chikitoonz (1080p)
+http://45.70.201.81:8000/play/a00p/index.m3u8
 #EXTINF:-1 tvg-id="CanaldelSol.do@SD" tvg-logo="https://i.imgur.com/gK0M1jB.png" group-title="REP. DOMINICANA",Canal del Sol (1080p)
 https://stream.canaldelsol.com/sol26/live_1080.m3u8
 #EXTINF:-1 tvg-id="FRATATV.do@SD" tvg-logo="https://i.imgur.com/VxeTREd.png" group-title="REP. DOMINICANA",FRATA TV (1080p) [Not 24/7]
@@ -392,20 +402,24 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Arena4.hu@SD",Arena4
 http://88.212.7.14/live/arena4/index.m3u8
-#EXTINF:-1 tvg-id="CanalMultivision.do@SD",Canal Multivision (720p) [Not 24/7]
-https://183.giatvcdn.com/ssh101/ssh101/canalmulti24/playlist.m3u8
-#EXTINF:-1 tvg-id="Chikitoonz.pe@SD" tvg-name="Chikitoonz (1080p)" tvg-logo="" group-title="PERU",Chikitoonz (1080p)
-http://45.70.201.81:8000/play/a00p/index.m3u8
-#EXTINF:-1 tvg-id="HogarTV.co@SD",Hogar TV (1080p)
-http://181.78.211.244:8005/play/a06w/index.m3u8
 #EXTINF:-1 tvg-id="BicolorPlus.pe@SD",Bicolor+ (720p)
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="BicolorPlusPremium2.pe@SD",Bicolor+ Premium 2 (720p)
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="BicolorPlusPremium3.pe@SD",Bicolor+ Premium 3 (720p)
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="CanalGuapa.py@SD",Canal Guapa (1080p)
+https://guapa-live.argosworkspace.com/guapa/index.m3u8
+#EXTINF:-1 tvg-id="CanalMultivision.do@SD",Canal Multivision (720p) [Not 24/7]
+https://183.giatvcdn.com/ssh101/ssh101/canalmulti24/playlist.m3u8
+#EXTINF:-1 tvg-id="CGTNSpanish.cn@SD" tvg-name="CGTN ESPAÑOL HD" tvg-logo="http://ltv.ddns.net:8080/images/ea2f7b38-f20b-44d8-aa52-1c1354246929.jpg" group-title="INTERNACIONALES",CGTN Spanish (1080p)
+https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CGTN" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/830975d8-58b0-443f-a276-f9eb93ef9364.jpeg" group-title="RAKUTEN ESP",CGTN
+https://amg01314-cgtn-amg01314c3-rakuten-uk-1318.playouts.now.amagi.tv/cgtn-es-rakuten/playlist.m3u8?ads_amagi_channel=878&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=com.rakuten.tv&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_classification=7&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_env=prod&ads_gam_correlator=&ads_gdpr_consent=&ads_market=es&ads_os_language=&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_ppid=&ads_rtv_content_id=5546&ads_rtv_content_language=spa&ads_rtvid=271859&ads_streaming_id=85d4d485-e2b6-46a6-b499-c9e9086710e3&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_uxloc=&ads_user_type=visitor
 #EXTINF:-1 tvg-id="ConstanzaTV.do@SD",ConstanzaTV (720p) [Not 24/7]
 https://183.giatvcdn.com/ssh101/ssh101/ctv8hd/playlist.m3u8
+#EXTINF:-1 tvg-id="HogarTV.co@SD",Hogar TV (1080p)
+http://181.78.211.244:8005/play/a06w/index.m3u8
 #EXTINF:-1 tvg-id="M4Sport.hu@SD",M4 Sport (1080p)
 http://88.212.7.14/live/uatlmvixrr/index.m3u8
 #EXTINF:-1 tvg-id="NewsoftheWorld.us@Spanish",NOW News Spanish (1080p)
@@ -418,79 +432,67 @@ http://190.122.104.210:5080/LiveApp/streams/sitv2.m3u8
 https://streamingcws30.com/suyapa/videosuyapa/playlist.m3u8
 #EXTINF:-1 tvg-id="TelevisionCaribe.us@HD",Television Caribe (1080p)
 https://televisioncaribe.com/index.m3u8
-#EXTINF:-1 tvg-id="TVCotuiCanal31.do@SD",TV Cotui Canal 31 (1080p) [Not 24/7]
-https://183.giatvcdn.com/ssh101/ssh101/tvcotui/playlist.m3u8
 #EXTINF:-1 tvg-id="TVMontanaCanal10.do@SD",TV Montana Canal 10 (720p) [Not 24/7]
 https://183.giatvcdn.com/ssh101/ssh101/tvmontana10tv/playlist.m3u8
 #EXTINF:-1 tvg-id="vijuPlusSport.ru@SD",viju+ Sport
 https://stream8.cinerama.uz/1229/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="VillaAltagraciaTV.do@SD" tvg-name="VillaAltagracia TV" tvg-logo="https://i.imgur.com/uQAeKKa.png" group-title="➡ ESPAÑA ",Villa Altagracia TV (1080p)
-https://cdn.streamrd.cloud/watch/villa-altagracia-tv.m3u8
 #EXTINF:-1 tvg-id="VisionLatina.pa@SD",Vision Latina (1080p)
 https://cdn-cloudfront.us-east-1.prod.ingest.aws-infra.dacast.com/live/64917431-2f51-0a46-d4d0-04d111b2393f/master.m3u8
-#EXTINF:-1 tvg-id="CanalGuapa.py@SD",Canal Guapa (1080p)
-https://guapa-live.argosworkspace.com/guapa/index.m3u8
-#EXTINF:-1 tvg-id="CGTNSpanish.cn@SD" tvg-name="CGTN ESPAÑOL HD" tvg-logo="http://ltv.ddns.net:8080/images/ea2f7b38-f20b-44d8-aa52-1c1354246929.jpg" group-title="INTERNACIONALES",CGTN Spanish (1080p)
-https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CGTN" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/830975d8-58b0-443f-a276-f9eb93ef9364.jpeg" group-title="RAKUTEN ESP",CGTN
-https://amg01314-cgtn-amg01314c3-rakuten-uk-1318.playouts.now.amagi.tv/cgtn-es-rakuten/playlist.m3u8?ads_amagi_channel=878&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=com.rakuten.tv&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_classification=7&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_env=prod&ads_gam_correlator=&ads_gdpr_consent=&ads_market=es&ads_os_language=&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_ppid=&ads_rtv_content_id=5546&ads_rtv_content_language=spa&ads_rtvid=271859&ads_streaming_id=85d4d485-e2b6-46a6-b499-c9e9086710e3&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_uxloc=&ads_user_type=visitor
 #EXTINF:-1 tvg-id="VosTV.bo@SD",Vos TV (1080p)
 https://edge.enhdtv.com/vostv/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Ciudad Magica TV | AR" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3299-800x450-FFFFFF.jpg" group-title="Argentina",CIUDAD MAGICA
-https://tuvideoonline.com.ar:3145/live/grupocitylive.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Bombi TV | CL" tvg-logo="https://cdn.m3u.cl/logo/1615_Bombi_TV.png" group-title="CHILE",Bombi TV | CL
+https://tv.arkeo.cl:1936/bombitv/bombitv/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="" tvg-name="Canal 2 de San Antonio | CL" tvg-logo="https://cdn.m3u.cl/logo/76_Canal_2_de_San_Antonio.png" group-title="CHILE",Canal 2 de San Antonio | CL
+https://unlimited1-cl-isp.dps.live/canal2/canal2.smil/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="" tvg-name="Canal 2 Quellon | CL" tvg-logo="https://cdn.m3u.cl/logo/86_Canal_2_Quellon.png" group-title="CHILE",Canal 2 Quellon | CL
+https://unlimited1-cl-isp.dps.live/tvquellon/tvquellon.smil/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="" tvg-name="Canal 2 Misiones | AR" tvg-logo="https://cdn.m3u.cl/logo/1182_Canal_2_Misiones.png" group-title="CHILE",Canal 2 Misiones | AR
+https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="" tvg-name="Canal 9 Bío Bí­o TV | CL" tvg-logo="https://cdn.m3u.cl/logo/353_Canal_9_Bio_Bi­o_TV.png" group-title="CHILE",Canal 9 Bío Bí­o TV | CL
+https://unlimited1-cl-isp.dps.live/c9/c9.smil/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="" tvg-name="Central TV  | CL" tvg-logo="https://cdn.m3u.cl/logo/1706_Central_TV.png" group-title="CHILE",Central TV ✪ | CL
+https://freya.mivideo.pro/centraltv/video.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="" tvg-name="Ciudad Magica TV | AR" tvg-logo="https://cdn.m3u.cl/logo/1132_Ciudad_Magica_TV.png" group-title="Argentina",CIUDAD MAGICA TV
+https://tuvideoonline.com.ar:3145/live/grupocitylive.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="" tvg-name="C y G TV | CL" tvg-logo="https://cdn.m3u.cl/logo/1626_C_y_G_TV.png" group-title="CHILE",C y G TV | CL
+https://stream.cygtv.cl/live/cygtv/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="" tvg-name="El 3 de Conce | CL" tvg-logo="https://cdn.m3u.cl/logo/65_El_3_de_Conce.png" group-title="CHILE",El 3 de Conce | CL
+https://5ff3d9babae13.streamlock.net:443/xedkektnqj/xedkektnqj/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="Ideas en 5 Minutos" tvg-logo="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/b5fc34b2-b51a-4418-a52d-bd479fd3d6e1.jpeg" group-title="RAKUTEN ESP",Ideas en 5 minutos (1080p)
 https://soul-5mincraftspa-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Interactiva TV Señal 2  | CL" tvg-logo="https://cdn.m3u.cl/logo/1670_Interactiva_TV_Senal_2.png" group-title="CHILE",Interactiva TV Señal 2 ✪ | CL
+https://tv.arkeo.cl:1936/interactivatv/interactivatv/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="" tvg-name="Kanal D Drama (1080p)" tvg-logo="https://i.imgur.com/WIeZMKT.png" group-title="ARGENTINA",Kanal D Drama (1080p)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-samsungspain/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",Latino Classic TV (1080p)
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4d419a88-a62c-496f-b8a1-984e746f8259/manifest.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",Mi Raza Canal (1080p)
 https://streams2.sofast.tv/umaxx/v1/01971c1e82751ebd47042b72b0c032/01971c2023791ea506492f5bf73b63/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Milodon TV | CL" tvg-logo="https://cdn.m3u.cl/logo/1407_Milodon_TV.png" group-title="CHILE",Milodon TV | CL
+https://video3.servidordevideo.net:3585/live/upbsfzhdlive.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",Mi Raza Canal Plus (1080p)
 https://streams2.sofast.tv/sofast3/v1/019835b55bef1ebd4704326f84ec86/019835ca63dd1ebd416a5a78cf461/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",Mundo Series (1080p)
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e3189902-0967-48a7-9d32-9401e34471c6/manifest.m3u8
-#EXTINF:-1 tvg-id="L1.pe@SD" tvg-name="PE | L1 OP1 - (Ex Liga 1)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG1HgNv5Y27wtO0u-5c-rXNtH7dxAZ_8KGLw&usqp=CAU" group-title="PERU",L1 (1080p)
-http://186.33.57.100:8000/play/a2hh/index.m3u8
-#EXTINF:-1 tvg-id="L1Max.pe@SD" tvg-name="PE | L1MAX OP1" tvg-logo="http://ltv.ddns.net:8080/images/L1MAX.png" group-title="PERU",L1 Max (1080p)
-http://186.33.57.100:8000/play/a2lc/index.m3u8
-#EXTINF:-1 tvg-id="Canal10.sv@SD" tvg-name="SV | CANAL 10" tvg-logo="http://redworld.pro:8880/images/cd6a352a8383b27243e5422bc15abc7f.png" group-title="El Salvador",Canal 10 (1080p)
-http://186.33.57.100:8000/play/a1xa/index.m3u8
-#EXTINF:-1 tvg-id="RedUno.bo@SantaCruz" tvg-name="BO | RED UNO" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a3/RedUNObolivia2022.png/revision/latest/scale-to-width-down/250?cb=20221211200709&path-prefix=es" group-title="BOLIVIA",Red Uno (1080p)
-http://186.33.57.100:8000/play/a2h3/index.m3u8
-#EXTINF:-1 tvg-id="TigoSports.bo@SD" tvg-name="BO | TIGO SPORTS 1 HD" tvg-logo="https://play-lh.googleusercontent.com/ATDzhvgLEh3EvWctHOUoyuvkNU-NgisI8mTTCmzJEvnfsuOVtFGOqLH0MrK2B2DyhZvT" group-title="BOLIVIA",Tigo Sports (1080p)
-http://186.33.57.100:8000/play/a1az/index.m3u8
-#EXTINF:-1 tvg-id="ChileVision.cl@SD" tvg-name="Chilevisión" tvg-logo="https://i.imgur.com/2Pu8yXf.png" group-title="☀ Free TV/IPTV",ChileVision (1080p)
-http://186.33.57.100:8000/play/a13e/index.m3u8
-#EXTINF:-1 tvg-id="Canal13.cl@SD",Canal 13 (1080p)
-http://186.33.57.100:8000/play/a1yh/index.m3u8
-#EXTINF:-1 tvg-id="FUTV.cr@SD" tvg-id="futv.cr" tvg-name="CR | FUTV" tvg-logo="https://ticourbano.com/wp-content/uploads/2020/01/FUTV-Costa-Rica-2020.jpg" group-title="COSTA RICA",FUTV (720p)
-http://186.33.57.100:8000/play/a179/index.m3u8
-#EXTINF:-1 tvg-id="tvmas.cl" tvg-name="CL• TV+ (HD) »2«" tvg-logo="https://i.postimg.cc/RFM1qHr6/tv.png" group-title="→ CHILE ←",CL• TV+ (HD) »2«
-https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="Canal 21 TV (1080p)" tvg-logo="https://i.imgur.com/Am7yMXg.png" group-title="→ ARGENTINA ←",Canal 21 TV (1080p)
-https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Kanal D Drama (1080p)" tvg-logo="https://i.imgur.com/WIeZMKT.png" group-title="→ ARGENTINA ←",Kanal D Drama (1080p)
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-samsungspain/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Retro Plus TV Señal 3 ✪ | CL" tvg-logo="https://cdn.m3u.cl/logo/465_Retro_Plus_TV_Senal_3.png" group-title="→ GEO CHILE (REGIONAL) ←",Retro Plus TV Señal 3 ✪ | CL
-https://srt01.logicahost.com.br/senal3/index.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="Central TV ✪ | CL" tvg-logo="https://cdn.m3u.cl/logo/1706_Central_TV.png" group-title="→ GEO CHILE (REGIONAL) ←",Central TV ✪ | CL
-https://freya.mivideo.pro/centraltv/video.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="Radio Mágica TV Señal 2 ✪ | CL" tvg-logo="https://cdn.m3u.cl/logo/1802_Radio_Magica_TV_Senal_2.png" group-title="→ GEO CHILE (REGIONAL) ←",Radio Mágica TV Señal 2 ✪ | CL
-https://stmv5.voxtvhd.com.br/radiomagicatv2/radiomagicatv2/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="Pirque TV ✪ | CL" tvg-logo="https://cdn.m3u.cl/logo/1792_Pirque_TV.png" group-title="→ GEO CHILE (REGIONAL) ←",Pirque TV ✪ | CL
+#EXTINF:-1 tvg-id="" tvg-name="Pirque TV  | CL" tvg-logo="https://cdn.m3u.cl/logo/1792_Pirque_TV.png" group-title="CHILE",Pirque TV ✪ | CL
 https://eu1.servers10.com:8081/laureltv/index.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="San Nicolas TV ✪ | CL" tvg-logo="https://cdn.m3u.cl/logo/1700_San_Nicolas_TV.png" group-title="→ GEO CHILE (REGIONAL) ←",San Nicolas TV ✪ | CL
+#EXTINF:-1 tvg-id="" tvg-name="Radio Mágica TV Señal 2  | CL" tvg-logo="https://cdn.m3u.cl/logo/1802_Radio_Magica_TV_Senal_2.png" group-title="CHILE",Radio Mágica TV Señal 2 ✪ | CL
+https://stmv5.voxtvhd.com.br/radiomagicatv2/radiomagicatv2/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="" tvg-name="Región Televisión Ñuble | CL" tvg-logo="https://cdn.m3u.cl/logo/903_Region_Television_Nuble.png" group-title="→ GEO CHILE",Región Televisión Ñuble | CL
+https://tv.arkeo.cl:1936/canalrtv/canalrtv/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="" tvg-name="Retro Plus TV Señal 3  | CL" tvg-logo="https://cdn.m3u.cl/logo/465_Retro_Plus_TV_Senal_3.png" group-title="CHILE",Retro Plus TV Señal 3 ✪ | CL
+https://srt01.logicahost.com.br/senal3/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="" tvg-name="San Nicolas TV  | CL" tvg-logo="https://cdn.m3u.cl/logo/1700_San_Nicolas_TV.png" group-title="CHILE",San Nicolas TV ✪ | CL
 https://v4.tustreaming.cl/sannicolastv/index.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="Interactiva TV Señal 2 ✪ | CL" tvg-logo="https://cdn.m3u.cl/logo/1670_Interactiva_TV_Senal_2.png" group-title="→ GEO CHILE (REGIONAL) ←",Interactiva TV Señal 2 ✪ | CL
-https://tv.arkeo.cl:1936/interactivatv/interactivatv/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="El 3 de Conce | CL" tvg-logo="https://cdn.m3u.cl/logo/65_El_3_de_Conce.png" group-title="→ GEO CHILE (REGIONAL) ←",El 3 de Conce | CL
-https://5ff3d9babae13.streamlock.net:443/xedkektnqj/xedkektnqj/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="Unetev | CL" tvg-logo="https://cdn.m3u.cl/logo/1314_Unetev.png" group-title="→ GEO CHILE (REGIONAL) ←",Unetev | CL
-https://tv.arkeo.cl:1936/unetev/unetev/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="TV UCT | CL" tvg-logo="https://cdn.m3u.cl/logo/802_TV_UCT.png" group-title="→ GEO CHILE (REGIONAL) ←",TV UCT | CL
+#EXTINF:-1 tvg-id="" tvg-name="TV UCT | CL" tvg-logo="https://cdn.m3u.cl/logo/802_TV_UCT.png" group-title="CHILE",TV UCT | CL
 https://unlimited2-cl-isp.dps.live/uct/uct.smil/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="" tvg-name="Unetev | CL" tvg-logo="https://cdn.m3u.cl/logo/1314_Unetev.png" group-title="CHILE",Unetev | CL
+https://tv.arkeo.cl:1936/unetev/unetev/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="SimavisionCanal18.do@SD",Simavision Canal 18 (1080p)
+https://stream1.28tv.online/Simavision/index.m3u8
+#EXTINF:-1 tvg-id="Canal70.do@HD",Canal 70 (1080p)
+https://183.giatvcdn.com/giatv/giatv-cnal70tv/cnal70tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Space HD" tvg-logo="http://127.0.0.1/" group-title="⭐️ CINE PREMIUM",Space HD
-http://superxlatino.com:8880/ZvnEucP8PBMC/Yz2jqkzspubV/567894
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: D4ZN 2 FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/200px-DAZN_Logo_Master.svg.png" group-title="PORTUGAL+",PT: D4ZN 2 FHD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/590131.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: D4ZN 3 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/200px-DAZN_Logo_Master.svg.png" group-title="PORTUGAL+",PT: D4ZN 3 HD
@@ -501,20 +503,12 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/590135.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/590138.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BR | PREMIERE 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Premiere_%282017%29_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="BRASIL",BR | PREMIERE 1
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/236524.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="DEP | CLARO SPORTS 1 HD" tvg-logo="https://static.epg.best/co/ClaroSports.co.png" group-title="DEPORTES",DEP | CLARO SPORTS 1 HD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/469052.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="DEP | DIRECTV SPORTS SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/ca/DirecTV_Sports_Latin_America_%282018%29.png" group-title="DEPORTES",DEP | DIRECTV SPORTS SD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/635301.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="DEP | DIRECTV SPORTS  2 HD COL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/DirecTV_Sports_2_Latin_America_%282018%29.png/1200px-DirecTV_Sports_2_Latin_America_%282018%29.png" group-title="DEPORTES",DEP | DIRECTV SPORTS  2 HD COL
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/257326.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="fox.sports.2.ar" tvg-name="DEP | FOX SPORTS 2 FHD" tvg-logo="http://i.ibb.co/D7Dbqf8/Fox-Sports-2-Logo.png" group-title="DEPORTES",DEP | FOX SPORTS 2 FHD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/186606.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="MEX | ESPN 2" tvg-logo="https://i.postimg.cc/LXsTfXrz/2.png" group-title="ESPN PACK",MEX | ESPN 2
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/588134.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="futv.cr" tvg-name="CR | FUTV" tvg-logo="https://ticourbano.com/wp-content/uploads/2020/01/FUTV-Costa-Rica-2020.jpg" group-title="COSTA RICA",CR | FUTV
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/11034.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CR | COTO BRUS TV" tvg-logo="https://cotobrustv.com/App/assets/logo.png" group-title="COSTA RICA",CR | COTO BRUS TV
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/610868.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | ENT COMEDY" tvg-logo="https://www.40mediagroup.com/channels/sm/ent-comedy.webp" group-title="CINE PREMIUM",CINE | ENT COMEDY
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/680811.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | ENT EXTREME" tvg-logo="https://www.40mediagroup.com/channels/sm/ent-extreme.webp" group-title="CINE PREMIUM",CINE | ENT EXTREME
@@ -523,16 +517,6 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/680814.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/469057.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="24.horas.es" tvg-name="CINE | UNIVERSAL REALITY FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/34/Universal_Reality.png/revision/latest/scale-to-width-down/250?cb=20211201172008" group-title="CINE PREMIUM",CINE | UNIVERSAL REALITY FHD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/198741.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="foxactionhd.mx" tvg-name="CINE | UNIVERSAL CRIME FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/03/Universal_Crime_2021.png/revision/latest/scale-to-width-down/250?cb=20220102014712&path-prefix=es" group-title="CINE PREMIUM",CINE | UNIVERSAL CRIME FHD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/185163.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="SPORTS | NBCSN  CHICAGO" tvg-logo="https://images.seeklogo.com/logo-png/58/3/nbc-sports-logo-png_seeklogo-582047.png" group-title="USA SPORTS ⭐️",SPORTS | NBCSN  CHICAGO
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/218759.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="winsportsplus.co" tvg-name="CO | WIN SPORTS+ HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Win%2B_F%C3%BAtbol_logo.svg/800px-Win%2B_F%C3%BAtbol_logo.svg.png" group-title="COLOMBIA",CO | WIN SPORTS+ HD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/395946.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="hbo.mundi.ar" tvg-name="CINE | HBO MUNDI SUR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/HBO_Mundi.svg/1200px-HBO_Mundi.svg.png" group-title="CINE PREMIUM",CINE | HBO MUNDI SUR
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/158467.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="cinecanal.mx" tvg-name="CINE | CINECANAL HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ea/Cinecanal_1995.png/revision/latest?cb=20191214040757&path-prefix=es" group-title="CINE PREMIUM",CINE | CINECANAL HD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/9494.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | EUROPA EUROPA" tvg-logo="https://ewsat.com/img/EUROPA_EUROPA.png" group-title="CINE PREMIUM",CINE | EUROPA EUROPA
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/473708.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | ENT MOVIES" tvg-logo="https://www.40mediagroup.com/channels/ent-movies.webp" group-title="CINE PREMIUM",CINE | ENT MOVIES
@@ -547,828 +531,84 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/680804.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/680806.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | ENT FAMILY" tvg-logo="https://static.elektamedia.com/ch/entf.png" group-title="CINE PREMIUM",CINE | ENT FAMILY
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/680807.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="a.e.mx" tvg-name="CINE | A&E NORTE" tvg-logo="https://brandslogos.com/wp-content/uploads/images/large/ae-logo.png" group-title="CINE PREMIUM",CINE | A&E NORTE
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/241996.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="cinecanal.mx" tvg-name="CINE | CINECANAL HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ea/Cinecanal_1995.png/revision/latest?cb=20191214040757&path-prefix=es" group-title="CINE PREMIUM",CINE | CINECANAL HD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/9494.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="SPORTS | NBCSN  CHICAGO" tvg-logo="https://images.seeklogo.com/logo-png/58/3/nbc-sports-logo-png_seeklogo-582047.png" group-title="USA SPORTS ⭐️",SPORTS | NBCSN  CHICAGO
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/218759.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="winsportsplus.co" tvg-name="CO | WIN SPORTS+ HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Win%2B_F%C3%BAtbol_logo.svg/800px-Win%2B_F%C3%BAtbol_logo.svg.png" group-title="COLOMBIA",CO | WIN SPORTS+ HD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/395946.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="EN | SONY COMEDIAS" tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/e9c044f2-3aa1-4fee-94ae-5445d49a988a/delgzci-8a48149c-b3d2-4384-92aa-e37c8f329316.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcL2U5YzA0NGYyLTNhYTEtNGZlZS05NGFlLTU0NDVkNDlhOTg4YVwvZGVsZ3pjaS04YTQ4MTQ5Yy1iM2QyLTQzODQtOTJhYS1lMzdjOGYzMjkzMTYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.Vj5XzqytHKAhgY9rs5faxh_pS49-xEy_Rlp3pbpmE60" group-title="ENTRETENIMIENTO",EN | SONY COMEDIAS
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/276162.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="MX | FOX SPORTS PREMIUM" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f2/Fox_Sports_Premium_%28Argentina%29_-_2018_logo.png" group-title="FOX SPORTS PACK",MX | FOX SPORTS PREMIUM
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/588170.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="EN | SONY ÉXITOS" tvg-logo="https://play-lh.googleusercontent.com/7DRaDczy1zOuBcLdixMRf_NAxAFq6BuNJ1OQdlmN-nuSWfGYj_phTEpa_PiFqHxMRF_-=w240-h480-rw" group-title="ENTRETENIMIENTO",EN | SONY ÉXITOS
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/619024.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="nickelodeon.mx" tvg-name="INF | NICKELODEON SD" tvg-logo="http://upload.wikimedia.org/wikipedia/commons/8/85/Nick_%28Logo%29.png" group-title="INFANTILES",INF | NICKELODEON SD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/9576.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="nick.jr.mx" tvg-name="INF | NICK JR HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/05/Nick_Jr.logo.png" group-title="INFANTILES",INF | NICK JR HD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/242022.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="INF | BOING HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/87/Boing_TV.png" group-title="INFANTILES",INF | BOING HD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/186608.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El amanecer del planeta de los simios" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mP5Wr0YkO3EDqc6vkvtdifi7KKI.jpg" group-title="FICCIÓN DUAL AUDIO",El amanecer del planeta de los simios
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/93615.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Halloween: La maldición de Michael Myers" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gZTdirlRJUAJz36ex46VF1kUrpJ.jpg" group-title="PELÍCULAS RETRO",Halloween: La maldición de Michael Myers
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/234368.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="X-Men: Fénix oscura" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdByKDkfyVuVSrkllzxKYXiZmTd.jpg" group-title="FICCIÓN DUAL AUDIO",X-Men: Fénix oscura
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/245438.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="TRON: Legacy" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/scGdKNZYwAxqibLSe89PTev6pet.jpg" group-title="FICCIÓN",TRON: Legacy
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/132128.mp4
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S05E02" tvg-logo="https://image.tmdb.org/t/p/w1280/ck6j5jj1C6SH2is9l10p0Ni12JE.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S05E02
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21880.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S05E03" tvg-logo="https://image.tmdb.org/t/p/w1280/5AEiNx7UPry5gbPi5zQ1PWX5B7M.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S05E03
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21881.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S05E04" tvg-logo="https://image.tmdb.org/t/p/w1280/w1FqL8iGCfSbJzrGlYn0xLssQkW.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S05E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21882.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S05E05" tvg-logo="https://image.tmdb.org/t/p/w1280/aTygSKD0IkETonRQ14IEvl250C4.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S05E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21883.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S05E06" tvg-logo="https://image.tmdb.org/t/p/w1280/2lk9fcC6TeWZY8rvMRjNduJtCXB.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S05E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21884.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S05E07" tvg-logo="https://image.tmdb.org/t/p/w1280/xubuyzhtX4myRiWQo7L23HObEq0.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S05E07
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21885.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S05E08" tvg-logo="https://image.tmdb.org/t/p/w1280/wC9W1TmWUZ6Ovo0TZJBg8EBNfPd.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S05E08
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21886.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S05E09" tvg-logo="https://image.tmdb.org/t/p/w1280/cioAUESvVLcIWwndbCeZKbPxirA.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S05E09
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21887.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S05E10" tvg-logo="https://image.tmdb.org/t/p/w1280/a6PT1YU8NRjsszYl6Zgo7tkZBx2.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S05E10
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21888.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S05E11" tvg-logo="https://image.tmdb.org/t/p/w1280/siOkSTI24kb32GGbf1y5vSAjMGC.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S05E11
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21889.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S05E12" tvg-logo="https://image.tmdb.org/t/p/w1280/iO7XQdrOw5zPL5UELCtxpMVQXhi.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S05E12
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21890.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S05E13" tvg-logo="https://image.tmdb.org/t/p/w1280/ai9kXmJonEpPHopdGXAAA44lqpD.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S05E13
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21891.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S05E14" tvg-logo="https://image.tmdb.org/t/p/w1280/nL0nBxllWTYicvbv6brgcOFYMkT.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S05E14
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21892.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S05E15" tvg-logo="https://image.tmdb.org/t/p/w1280/qHSFnkrBOKk4MO0h8Iyk1qorrG1.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S05E15
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21893.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S05E16" tvg-logo="https://image.tmdb.org/t/p/w1280/dKoRC5MvQja9AESNXorEKbhTftI.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S05E16
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21894.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S05E17" tvg-logo="https://image.tmdb.org/t/p/w1280/9FOoE8Gnd17e44nWuNUs5EclQ3v.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S05E17
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21895.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S05E18" tvg-logo="https://image.tmdb.org/t/p/w1280/GmExOnLAkvLBPjX7QzkuzhJxaY.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S05E18
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21896.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S05E19" tvg-logo="https://image.tmdb.org/t/p/w1280/nEkUod26K6PWb8XCWpxiS7YAUWn.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S05E19
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21897.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S05E20" tvg-logo="https://image.tmdb.org/t/p/w1280/a1XMqzJmxyqrvcgntfzIF6PBPee.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S05E20
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21898.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S05E21" tvg-logo="https://image.tmdb.org/t/p/w1280/4yTICAokMKSbwSUAOePbo4sI2Go.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S05E21
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21899.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S05E22" tvg-logo="https://image.tmdb.org/t/p/w1280/iGmakkW8rZsjYicxkwhdXdXoBHw.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S05E22
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21900.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S06E01" tvg-logo="https://image.tmdb.org/t/p/w1280/8Oi4EnmkjvKvRcr6Gl55AZPZafS.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S06E01
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21901.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S06E02" tvg-logo="https://image.tmdb.org/t/p/w1280/6hGD1KKJ5WsrEDr09AQXjFunx7B.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S06E02
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21902.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S06E03" tvg-logo="https://image.tmdb.org/t/p/w1280/cs8UQk3j0pthMFcEvj06h6mPQEF.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S06E03
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21903.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S06E04" tvg-logo="https://image.tmdb.org/t/p/w1280/r6G5BoHmrA15MsMwwDPJY6x38f1.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S06E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21904.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S06E05" tvg-logo="https://image.tmdb.org/t/p/w1280/soFPb57Fmcx3zOjxflS5L6QWjpg.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S06E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21905.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S06E06" tvg-logo="https://image.tmdb.org/t/p/w1280/3KvpgeeQEJ1Fu1cH4YPvd4RCoRR.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S06E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21906.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S06E07" tvg-logo="https://image.tmdb.org/t/p/w1280/aCKSrJYMGZPXSW0PRuMBCJta5z2.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S06E07
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21907.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S06E08" tvg-logo="https://image.tmdb.org/t/p/w1280/pBvPVdJvKzDj7I8vWGZfl7oHWpJ.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S06E08
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21908.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S06E09" tvg-logo="https://image.tmdb.org/t/p/w1280/pzzfipYotpyi3ETxKMxBvbDXHFl.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S06E09
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21909.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S06E10" tvg-logo="https://image.tmdb.org/t/p/w1280/nJCHJRs6CtluaXxNDwWLeNO1iqd.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S06E10
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21910.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S06E11" tvg-logo="https://image.tmdb.org/t/p/w1280/pyCuhWEU2q7PkQVfpMUxKXqfetx.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S06E11
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21911.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S06E12" tvg-logo="https://image.tmdb.org/t/p/w1280/giYsOCMPfRjf1xjdGuzXnH24Ejg.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S06E12
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21912.mkv
-#EXTINF:-1 tvg-name="Marvel Agentes de S.H.I.E.L.D. S06E13" tvg-logo="https://image.tmdb.org/t/p/w1280/jRrgeEvci7Bk54zyhNI4nfjqYP4.jpg" group-title="SERIES ¦ CBS",Marvel Agentes de S.H.I.E.L.D. S06E13
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/21913.mkv
-#EXTINF:-1 tvg-name="¿Qué pasaría si...? S01E03" tvg-logo="https://image.tmdb.org/t/p/w1280/hHwOLqCgilW3rcNvdvIHBRoXR40.jpg" group-title="SERIES ¦ DISNEY",¿Qué pasaría si...? S01E03
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/30134.mkv
-#EXTINF:-1 tvg-name="¿Qué pasaría si...? S01E04" tvg-logo="https://image.tmdb.org/t/p/w1280/oNoesVA8NqPaMcyAneQg8MMgcAQ.jpg" group-title="SERIES ¦ DISNEY",¿Qué pasaría si...? S01E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/30135.mkv
-#EXTINF:-1 tvg-name="¿Qué pasaría si...? S01E05" tvg-logo="https://image.tmdb.org/t/p/w1280/6bGTn0hYYQeCFwAB8CKjRmk2MvV.jpg" group-title="SERIES ¦ DISNEY",¿Qué pasaría si...? S01E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/30136.mkv
-#EXTINF:-1 tvg-name="¿Qué pasaría si...? S01E06" tvg-logo="https://image.tmdb.org/t/p/w1280/9xdfxaiukrGDc1xXWf0unQuGmrg.jpg" group-title="SERIES ¦ DISNEY",¿Qué pasaría si...? S01E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/30137.mkv
-#EXTINF:-1 tvg-name="¿Qué pasaría si...? S01E07" tvg-logo="https://image.tmdb.org/t/p/w1280/vZcOTpr6AOwmYvPR6qP4E0AxjW1.jpg" group-title="SERIES ¦ DISNEY",¿Qué pasaría si...? S01E07
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/30138.mkv
-#EXTINF:-1 tvg-name="¿Qué pasaría si...? S01E08" tvg-logo="https://image.tmdb.org/t/p/w1280/cAeBSoSch3qUtKgtO1b5ZWzhgqC.jpg" group-title="SERIES ¦ DISNEY",¿Qué pasaría si...? S01E08
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/30139.mkv
-#EXTINF:-1 tvg-name="¿Qué pasaría si...? S01E09" tvg-logo="https://image.tmdb.org/t/p/w1280/qsgIiCfnQCi3CF7tQ6M7Nw4lB9O.jpg" group-title="SERIES ¦ DISNEY",¿Qué pasaría si...? S01E09
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/30140.mkv
-#EXTINF:-1 tvg-name="Falcon y el Soldado de Invierno S01E01" tvg-logo="https://image.tmdb.org/t/p/w1280/9c9EUdeFfkyfCsHK65gtXRACRcZ.jpg" group-title="SERIES ¦ DISNEY",Falcon y el Soldado de Invierno S01E01
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/29136.mkv
-#EXTINF:-1 tvg-name="Falcon y el Soldado de Invierno S01E02" tvg-logo="https://image.tmdb.org/t/p/w1280/2e7oMGT1I6GXLfWLhdfRtAbrwBr.jpg" group-title="SERIES ¦ DISNEY",Falcon y el Soldado de Invierno S01E02
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/29137.mkv
-#EXTINF:-1 tvg-name="Falcon y el Soldado de Invierno S01E03" tvg-logo="https://image.tmdb.org/t/p/w1280/hPUqRJmslgeuaTVKogf9eVtgNs9.jpg" group-title="SERIES ¦ DISNEY",Falcon y el Soldado de Invierno S01E03
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/29139.mkv
-#EXTINF:-1 tvg-name="Falcon y el Soldado de Invierno S01E04" tvg-logo="https://image.tmdb.org/t/p/w1280/4TEsU66PQT7G2cexbliJcpvTPbH.jpg" group-title="SERIES ¦ DISNEY",Falcon y el Soldado de Invierno S01E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/29138.mkv
-#EXTINF:-1 tvg-name="Falcon y el Soldado de Invierno S01E05" tvg-logo="https://image.tmdb.org/t/p/w1280/yEhyuWXJ17CNqv7KkxSWw3mmsB8.jpg" group-title="SERIES ¦ DISNEY",Falcon y el Soldado de Invierno S01E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/29140.mkv
-#EXTINF:-1 tvg-name="Falcon y el Soldado de Invierno S01E06" tvg-logo="https://image.tmdb.org/t/p/w1280/qXxCqMP7aj3rGndhVfGUyyU6hyq.jpg" group-title="SERIES ¦ DISNEY",Falcon y el Soldado de Invierno S01E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/29141.mkv
-#EXTINF:-1 tvg-name="Ojo de Halcón S01E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AwCNTaG7VPVwaBRSZkvQUMEfyuZ.jpg" group-title="SERIES ¦ DISNEY",Ojo de Halcón S01E01
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/29241.mkv
-#EXTINF:-1 tvg-name="Ojo de Halcón S01E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/v6DjX5jATXUpkILMFMEOR61PWr5.jpg" group-title="SERIES ¦ DISNEY",Ojo de Halcón S01E02
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/29242.mkv
-#EXTINF:-1 tvg-name="Ojo de Halcón S01E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4JIxm0YFv0d8nMEwmMBrOOs2H0k.jpg" group-title="SERIES ¦ DISNEY",Ojo de Halcón S01E03
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/29243.mkv
-#EXTINF:-1 tvg-name="Ojo de Halcón S01E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3K3CPASP9NhbxPwkSvCskRpmzTL.jpg" group-title="SERIES ¦ DISNEY",Ojo de Halcón S01E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/29244.mkv
-#EXTINF:-1 tvg-name="Ojo de Halcón S01E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oaDRxEaBGVFqYyc4ycbyLRstZ1F.jpg" group-title="SERIES ¦ DISNEY",Ojo de Halcón S01E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/29245.mkv
-#EXTINF:-1 tvg-name="Ojo de Halcón S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nXuI42V8HgmyMlewU2tiOEEjKsC.jpg" group-title="SERIES ¦ DISNEY",Ojo de Halcón S01E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/29246.mkv
-#EXTINF:-1 tvg-name="Doctor Strange in the Multiverse of Madness" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k51sXmhS86p9he46RjYdTLCdQMn.jpg" group-title="CINE | RETRO & CLÁSICO",Doctor Strange in the Multiverse of Madness
-http://ltv.ddns.net:8080/movie/DEMO6444/DEMO64443/81086.mkv
-#EXTINF:-1 tvg-name="El Pacificador S01E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dUAS7fZqjdPcfYnLnxCm40U0LUa.jpg" group-title="SERIES ¦ MAX",El Pacificador S01E02
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/82791.mkv
-#EXTINF:-1 tvg-name="El Pacificador S01E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wyZXot4qqZEOCOOB3Vrv5F4KXRR.jpg" group-title="SERIES ¦ MAX",El Pacificador S01E03
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/82792.mkv
-#EXTINF:-1 tvg-name="El Pacificador S01E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/b0jdRtuGm7blKJZamhU30Z1XlP5.jpg" group-title="SERIES ¦ MAX",El Pacificador S01E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/82795.mp4
-#EXTINF:-1 tvg-name="El Pacificador S01E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hUAnjCnWPn7SulqtNTe7xJhv38A.jpg" group-title="SERIES ¦ MAX",El Pacificador S01E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/82796.mp4
-#EXTINF:-1 tvg-name="El Pacificador S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4IIMkGmzSsC02fjfqiFRQp7ySAM.jpg" group-title="SERIES ¦ MAX",El Pacificador S01E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/82797.mp4
-#EXTINF:-1 tvg-name="El Pacificador S01E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bzdhWTRUb9CFF3tDT4SyBn0QGd.jpg" group-title="SERIES ¦ MAX",El Pacificador S01E07
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/82793.mkv
-#EXTINF:-1 tvg-name="El Pacificador S01E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bzdhWTRUb9CFF3tDT4SyBn0QGd.jpg" group-title="SERIES ¦ MAX",El Pacificador S01E07
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/208140.mkv
-#EXTINF:-1 tvg-name="El Pacificador S01E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9oi9FPSEYlDmMvHSQaCmhsDO6PU.jpg" group-title="SERIES ¦ MAX",El Pacificador S01E08
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/82794.mkv
-#EXTINF:-1 tvg-name="El Pacificador S02E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hoL20ZxHYTyNqzYZw5AAgwhHZPP.jpg" group-title="SERIES ¦ MAX",El Pacificador S02E01
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/196630.mkv
-#EXTINF:-1 tvg-name="El Pacificador S02E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sAqQYYUMaS9FqHNACCQL9LRwsYn.jpg" group-title="SERIES ¦ MAX",El Pacificador S02E02
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/196631.mkv
-#EXTINF:-1 tvg-name="El Pacificador S02E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a8TIhxg98a8BLVOMP8p24c3lFaC.jpg" group-title="SERIES ¦ MAX",El Pacificador S02E03
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/196632.mkv
-#EXTINF:-1 tvg-name="El Pacificador S02E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6bdIgolsJzPHyJE7RLGeca1YKLn.jpg" group-title="SERIES ¦ MAX",El Pacificador S02E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/196633.mkv
-#EXTINF:-1 tvg-name="El Pacificador S02E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/c8LmcPtTvxqE708zBo1bD8RYqGw.jpg" group-title="SERIES ¦ MAX",El Pacificador S02E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/196634.mkv
-#EXTINF:-1 tvg-name="El Pacificador S02E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l55bH1tdPjWjCVaOe0yaXHVC2wn.jpg" group-title="SERIES ¦ MAX",El Pacificador S02E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/196635.mkv
-#EXTINF:-1 tvg-name="El Pacificador S02E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xxcurGIZRflwVqNVvJ7kG5CTaVs.jpg" group-title="SERIES ¦ MAX",El Pacificador S02E08
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/208500.mkv
-#EXTINF:-1 tvg-name="Halloween: El Origen (2007)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cGy8wdbkz0RJsoJChz1DLGcJcdc.jpg" group-title="⚰️ CINE HALLOWEEN ⚰️",Halloween: El Origen (2007)
-http://ltv.ddns.net:8080/movie/DEMO6444/DEMO64443/142414.mkv
-#EXTINF:-1 tvg-name="Expediente Warren: The Conjuring en 60FPS (2013)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sKuHxkCogdk6YWzTyXYPoo9qd9n.jpg" group-title="PELÍCULAS EN 60FPS",Expediente Warren: The Conjuring en 60FPS (2013)
-http://ltv.ddns.net:8080/movie/DEMO6444/DEMO64443/20927.mkv
-#EXTINF:-1 tvg-name="The Office S09E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dMcPzhH0rScvMSejNluYtFYxISg.jpg" group-title="SERIES ¦ NBC",The Office S09E10
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/72861.mkv
-#EXTINF:-1 tvg-name="The Office S09E11" tvg-logo="https://image.tmdb.org/t/p/w1280/gUtF2A9EfkdthCrlxTnqd0sXRpO.jpg" group-title="SERIES ¦ NBC",The Office S09E11
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/72862.mkv
-#EXTINF:-1 tvg-name="The Office S09E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pfOP5WZIkDNifAfXwQ7H84ZrqTv.jpg" group-title="SERIES ¦ NBC",The Office S09E12
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/72863.mkv
-#EXTINF:-1 tvg-name="The Office S09E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y1RkiIw0eNhhH1wLzUyYYimlBVg.jpg" group-title="SERIES ¦ NBC",The Office S09E13
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/72864.mkv
-#EXTINF:-1 tvg-name="The Office S09E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zy4NJR9kqEelJ5teHPlAINBNnpE.jpg" group-title="SERIES ¦ NBC",The Office S09E14
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/72865.mkv
-#EXTINF:-1 tvg-name="The Office S09E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8KtuuZvOqAyHyIB7l0gxf2XfgYN.jpg" group-title="SERIES ¦ NBC",The Office S09E15
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/72866.mkv
-#EXTINF:-1 tvg-name="The Office S09E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gJoRCwptCOpTZVkYysHDBFdO4OR.jpg" group-title="SERIES ¦ NBC",The Office S09E16
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/72867.mkv
-#EXTINF:-1 tvg-name="The Office S09E17" tvg-logo="https://image.tmdb.org/t/p/w1280/rtTNNuGbkeLJxQ0XJegQ7J3TNma.jpg" group-title="SERIES ¦ NBC",The Office S09E17
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/72868.mkv
-#EXTINF:-1 tvg-name="The Office S09E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aDdapd9idn06AAQsLVvaSDSrWlm.jpg" group-title="SERIES ¦ NBC",The Office S09E18
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/72869.mkv
-#EXTINF:-1 tvg-name="The Office S09E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oAue77ie9C2MGFpwCbMIvoPvbNQ.jpg" group-title="SERIES ¦ NBC",The Office S09E19
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/72870.mkv
-#EXTINF:-1 tvg-name="The Office S09E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ztEK1MtwwbG7D0jb95A59qxaS3G.jpg" group-title="SERIES ¦ NBC",The Office S09E20
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/72871.mkv
-#EXTINF:-1 tvg-name="The Office S09E21" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/viBmFStZIZMOXq71YDrBgqZEhDD.jpg" group-title="SERIES ¦ NBC",The Office S09E21
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/72872.mkv
-#EXTINF:-1 tvg-name="The Office S09E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/m3Wcby9maE08RaH3mS7aAHw5hkM.jpg" group-title="SERIES ¦ NBC",The Office S09E22
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/72873.mkv
-#EXTINF:-1 tvg-name="The Office S09E23" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1pJtFmAS3TJuWoCaUrY904pqNFE.jpg" group-title="SERIES ¦ NBC",The Office S09E23
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/72874.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S02E01" tvg-logo="https://image.tmdb.org/t/p/w1280/liU5q4tBz4NUkPWfxAFt4PeLjfq.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S02E01
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36501.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S02E02" tvg-logo="https://image.tmdb.org/t/p/w1280/z8j05Z6Akt0JBS9kRMRUHnd3r9d.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S02E02
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36502.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S02E03" tvg-logo="https://image.tmdb.org/t/p/w1280/1NZz5UvM1BN7ZbTfqsvsqQX8aHm.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S02E03
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36503.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S02E04" tvg-logo="https://image.tmdb.org/t/p/w1280/uV11dsEbhkDQlJpTR0I7fZvc9JI.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S02E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36504.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S02E05" tvg-logo="https://image.tmdb.org/t/p/w1280/AklcMDbMBOYohS6TbAHBm25kUr7.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S02E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36505.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S02E06" tvg-logo="https://image.tmdb.org/t/p/w1280/w2z9Z5xmrvdVZCvvgEYyL28XgqR.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S02E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36506.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S02E07" tvg-logo="https://image.tmdb.org/t/p/w1280/alo5IDBjum8fRwvg4XO1VvPWuKM.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S02E07
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36507.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S02E08" tvg-logo="https://image.tmdb.org/t/p/w1280/5sW9xJ59fonWTW6yVtLXU44NUta.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S02E08
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36508.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S02E09" tvg-logo="https://image.tmdb.org/t/p/w1280/uIcJUFTupNMvrHakcLmD67ggLEN.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S02E09
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36509.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S02E10" tvg-logo="https://image.tmdb.org/t/p/w1280/uFZELf7TqRGJPHVkuFwFv150L0o.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S02E10
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36510.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S02E11" tvg-logo="https://image.tmdb.org/t/p/w1280/q3jfp9bo1IwetXDDfnvNyas4E5t.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S02E11
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36511.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S02E12" tvg-logo="https://image.tmdb.org/t/p/w1280/wKEw435mmzphrrzK8Tv3aD8o1ay.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S02E12
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36512.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S03E01" tvg-logo="https://image.tmdb.org/t/p/w1280/pM7ZGy6ru4DoWMHoUQOOYgaJOud.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S03E01
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36513.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S03E02" tvg-logo="https://image.tmdb.org/t/p/w1280/tW8I0Lxs23lbnwjo0QwfEe5yTUx.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S03E02
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36514.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S03E03" tvg-logo="https://image.tmdb.org/t/p/w1280/uRnHMkNx7IelKRufOHMrPS3A653.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S03E03
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36515.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S03E04" tvg-logo="https://image.tmdb.org/t/p/w1280/gNqYeQHUdhFRhVE8jgRJzc0nyzx.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S03E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36516.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S03E05" tvg-logo="https://image.tmdb.org/t/p/w1280/l5QOPIpd6qX3DNCgClSeNECdasE.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S03E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36517.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S03E06" tvg-logo="https://image.tmdb.org/t/p/w1280/8QQ7AdptYvUJXaVlvnte3xdMt7L.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S03E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36518.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S03E07" tvg-logo="https://image.tmdb.org/t/p/w1280/hD67uLdfHQ90CpSJUGL8DvBzL4U.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S03E07
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36519.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S03E08" tvg-logo="https://image.tmdb.org/t/p/w1280/s08h94sBoXUK3TbW63C6LKzTA2m.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S03E08
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36520.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S03E09" tvg-logo="https://image.tmdb.org/t/p/w1280/5RwEybJIB0tKJDSJryYesRVospq.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S03E09
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36521.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S03E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sv9pSVf6gu1Q7LK1PHlXRtm1vIh.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S03E10
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36522.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S03E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/i2TihTmXdNmqDttJn87KAytG57c.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S03E11
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36523.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S03E12" tvg-logo="https://image.tmdb.org/t/p/w1280/hQXko10Hjmd3MtpZQX7h9Af2dNn.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S03E12
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36524.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S04E01" tvg-logo="https://image.tmdb.org/t/p/w1280/wm2lFUmFaMgdCh4NpIPX0cvCDdB.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S04E01
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36585.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S04E02" tvg-logo="https://image.tmdb.org/t/p/w1280/qKnHaYuQMiN2lyX695bNmCL02kE.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S04E02
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36586.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S04E03" tvg-logo="https://image.tmdb.org/t/p/w1280/3xqUPoxgInb7hHiGmJNW93zZRbJ.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S04E03
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36587.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S04E04" tvg-logo="https://image.tmdb.org/t/p/w1280/gWacpPzK3pDCTbKDh4vlMI1rjSH.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S04E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36588.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S04E05" tvg-logo="https://image.tmdb.org/t/p/w1280/g2ImRLAQH3zMroOxITNDxdrN9gx.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S04E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36589.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S04E06" tvg-logo="https://image.tmdb.org/t/p/w1280/dkjOP6eVwdQamkwtvPLSZmRN2bs.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S04E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36590.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S04E07" tvg-logo="https://image.tmdb.org/t/p/w1280/oCcuxsmwaiAQrAZnHa4FavdiK5S.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S04E07
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36591.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S04E08" tvg-logo="https://image.tmdb.org/t/p/w1280/k0221HNlDMoT8EptJbKUAEyU4D2.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S04E08
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36592.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S04E09" tvg-logo="https://image.tmdb.org/t/p/w1280/sGqihoLqhCt8ENYOKPUuQQtWI91.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S04E09
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36593.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S04E10" tvg-logo="https://image.tmdb.org/t/p/w1280/p5MgfLfMUgnFuzkvQAQY9AAwXX3.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S04E10
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36594.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S04E11" tvg-logo="https://image.tmdb.org/t/p/w1280/oc628MUICrZ0MuH9QOvcOP7DqAp.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S04E11
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36595.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S04E12" tvg-logo="https://image.tmdb.org/t/p/w1280/eVItdpvOMhCtcsYytSTFFb9bhJt.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S04E12
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36596.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S05E01" tvg-logo="https://image.tmdb.org/t/p/w1280/944Ti81ivvzNBKQFjq8jk0dhYLD.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S05E01
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36597.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S05E01" tvg-logo="https://image.tmdb.org/t/p/w1280/944Ti81ivvzNBKQFjq8jk0dhYLD.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S05E01
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36636.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S05E02" tvg-logo="https://image.tmdb.org/t/p/w1280/vwjzAMrZUXoLZfRbS1zRvW2t4bJ.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S05E02
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36598.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S05E02" tvg-logo="https://image.tmdb.org/t/p/w1280/vwjzAMrZUXoLZfRbS1zRvW2t4bJ.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S05E02
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36637.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S05E03" tvg-logo="https://image.tmdb.org/t/p/w1280/qCAC5aWlKqWei8qRmbi08HO0fxP.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S05E03
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36599.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S05E03" tvg-logo="https://image.tmdb.org/t/p/w1280/qCAC5aWlKqWei8qRmbi08HO0fxP.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S05E03
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36638.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S05E04" tvg-logo="https://image.tmdb.org/t/p/w1280/meJ7GRW6tIqfYh2nCjiF9XrmKnY.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S05E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36600.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S05E04" tvg-logo="https://image.tmdb.org/t/p/w1280/meJ7GRW6tIqfYh2nCjiF9XrmKnY.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S05E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36639.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S05E05" tvg-logo="https://image.tmdb.org/t/p/w1280/35rW3GMZaMFehvQgYEc8NMZMBdW.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S05E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36601.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S05E05" tvg-logo="https://image.tmdb.org/t/p/w1280/35rW3GMZaMFehvQgYEc8NMZMBdW.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S05E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36640.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S05E06" tvg-logo="https://image.tmdb.org/t/p/w1280/ekeMfuIBcjc5uxIUvM2ljQT6ywm.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S05E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36602.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S05E06" tvg-logo="https://image.tmdb.org/t/p/w1280/ekeMfuIBcjc5uxIUvM2ljQT6ywm.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S05E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36641.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S05E07" tvg-logo="https://image.tmdb.org/t/p/w1280/6Dh9RFEU1lCqCs2I4emzAqCASTC.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S05E07
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36603.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S05E07" tvg-logo="https://image.tmdb.org/t/p/w1280/6Dh9RFEU1lCqCs2I4emzAqCASTC.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S05E07
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36642.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S05E08" tvg-logo="https://image.tmdb.org/t/p/w1280/dXEFp3YmAtfWNiVUiMjvO5kNz15.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S05E08
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36604.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S05E08" tvg-logo="https://image.tmdb.org/t/p/w1280/dXEFp3YmAtfWNiVUiMjvO5kNz15.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S05E08
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36643.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S05E09" tvg-logo="https://image.tmdb.org/t/p/w1280/oQ7qBoowKzCLDoH8B6J2umdtdak.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S05E09
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36605.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S05E09" tvg-logo="https://image.tmdb.org/t/p/w1280/oQ7qBoowKzCLDoH8B6J2umdtdak.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S05E09
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36644.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S05E10" tvg-logo="https://image.tmdb.org/t/p/w1280/dSScriluCH4ZcbolyqoRzumRsgM.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S05E10
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36606.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S05E10" tvg-logo="https://image.tmdb.org/t/p/w1280/dSScriluCH4ZcbolyqoRzumRsgM.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S05E10
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36645.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S05E11" tvg-logo="https://image.tmdb.org/t/p/w1280/wLFdG5xWaL8Hv6j0smlYw19wpiB.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S05E11
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36607.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S05E11" tvg-logo="https://image.tmdb.org/t/p/w1280/wLFdG5xWaL8Hv6j0smlYw19wpiB.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S05E11
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36646.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S05E12" tvg-logo="https://image.tmdb.org/t/p/w1280/d05KBXr73Fx7BhVgg2wSyz8NzUN.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S05E12
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36608.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S05E12" tvg-logo="https://image.tmdb.org/t/p/w1280/d05KBXr73Fx7BhVgg2wSyz8NzUN.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S05E12
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36647.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S06E01" tvg-logo="https://image.tmdb.org/t/p/w1280/7iD7LpcG3RhbM1BBIFeTotrjbBI.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S06E01
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36793.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S06E02" tvg-logo="https://image.tmdb.org/t/p/w1280/sAOjYZc78NvANR3Q6Oklk3V0rkf.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S06E02
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36794.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S06E03" tvg-logo="https://image.tmdb.org/t/p/w1280/n4FEacmwU6JCPcMcYKsh45mbOrS.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S06E03
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36795.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S06E04" tvg-logo="https://image.tmdb.org/t/p/w1280/mfBmmB11kvPIrxITvuN4ejpi03A.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S06E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36796.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S06E05" tvg-logo="https://image.tmdb.org/t/p/w1280/7nMD1peg3XhXrNCdLave6N7lxgl.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S06E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36797.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S06E06" tvg-logo="https://image.tmdb.org/t/p/w1280/zmpwq5cOfMB6ESQ5TqdKtNQv1v.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S06E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36798.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S06E07" tvg-logo="https://image.tmdb.org/t/p/w1280/oYmOp1u9rqW321wIELCWlwCo7gi.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S06E07
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36799.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S06E08" tvg-logo="https://image.tmdb.org/t/p/w1280/b3OYAsGGhCPKWEA3xB3GzsYZFmC.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S06E08
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36800.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S06E09" tvg-logo="https://image.tmdb.org/t/p/w1280/AccDhfGfDCQrNQ79gQrzMcc8x5a.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S06E09
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36801.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S06E10" tvg-logo="https://image.tmdb.org/t/p/w1280/uZLjtKJWfLb4Zn2qHMQ4Xv7Zgmw.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S06E10
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36802.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S06E11" tvg-logo="https://image.tmdb.org/t/p/w1280/dFFrbHh2YjwwoYTQ8BjGOzSTdDN.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S06E11
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36803.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S06E12" tvg-logo="https://image.tmdb.org/t/p/w1280/giPAxWp5kr7DpCJ1bUdziJS1QbY.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S06E12
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36804.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S06E13" tvg-logo="https://image.tmdb.org/t/p/w1280/ebSiqV1V2A4NWHmHoGN2YdMsUaf.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S06E13
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36805.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S06E14" tvg-logo="https://image.tmdb.org/t/p/w1280/kdaeYzxaVnIZWQjYm4UsSdpfMZo.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S06E14
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36806.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S06E15" tvg-logo="https://image.tmdb.org/t/p/w1280/afIR7HFvpdONS8jGwqSajWDHNKN.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S06E15
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36807.mkv
-#EXTINF:-1 tvg-name="BoJack Horseman S06E16" tvg-logo="https://image.tmdb.org/t/p/w1280/18P31kEav1M8ykJsWbgsjUEK7QO.jpg" group-title="SERIES ¦ NETFLIX",BoJack Horseman S06E16
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/36808.mkv
-#EXTINF:-1 tvg-name="Mr. Robot S03E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n2lU9BoMU44ggA6GlayiPKdBrbU.jpg" group-title="SERIES ¦ GENERAL",Mr. Robot S03E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/160992.mkv
-#EXTINF:-1 tvg-name="Mr. Robot S03E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/e6ZSWEtw37SiULhw96BBNq7iwTb.jpg" group-title="SERIES ¦ GENERAL",Mr. Robot S03E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/160993.mkv
-#EXTINF:-1 tvg-name="Mr. Robot S03E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jrQbrrQBARKHClODO8bH8gDxBwW.jpg" group-title="SERIES ¦ GENERAL",Mr. Robot S03E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/160994.mkv
-#EXTINF:-1 tvg-name="Mr. Robot S03E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/82uEJqvH6FbiqipG9IYztePMRbO.jpg" group-title="SERIES ¦ GENERAL",Mr. Robot S03E07
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/160995.mkv
-#EXTINF:-1 tvg-name="Mr. Robot S03E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wlpJLbBqQKhVepnAuFxaK9h8cJd.jpg" group-title="SERIES ¦ GENERAL",Mr. Robot S03E08
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/160996.mkv
-#EXTINF:-1 tvg-name="Mr. Robot S03E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lE50225dvp4QkSCMs7OasuPCqep.jpg" group-title="SERIES ¦ GENERAL",Mr. Robot S03E09
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/160997.mkv
-#EXTINF:-1 tvg-name="Mr. Robot S03E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s8khPwW6y7737YAJwfdzcFhpAUy.jpg" group-title="SERIES ¦ GENERAL",Mr. Robot S03E10
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/160998.mkv
-#EXTINF:-1 tvg-name="Mr. Robot S04E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n97iv8wyYGIPIlopX9Ac2XeLkHm.jpg" group-title="SERIES ¦ GENERAL",Mr. Robot S04E01
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/160999.mkv
-#EXTINF:-1 tvg-name="Mr. Robot S04E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cS3HczysMAZ2FY2sR75eu5UIrQA.jpg" group-title="SERIES ¦ GENERAL",Mr. Robot S04E02
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/161000.mkv
-#EXTINF:-1 tvg-name="Mr. Robot S04E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rqY41dxEhrP8eAadjXJP7yHRV20.jpg" group-title="SERIES ¦ GENERAL",Mr. Robot S04E03
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/161001.mkv
-#EXTINF:-1 tvg-name="Mr. Robot S04E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wb8zbWEBtTlSpd0zvJhZ0qDWTXe.jpg" group-title="SERIES ¦ GENERAL",Mr. Robot S04E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/161002.mkv
-#EXTINF:-1 tvg-name="Mr. Robot S04E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/npveuBuAJ59XxBa63VJVwD3h8nC.jpg" group-title="SERIES ¦ GENERAL",Mr. Robot S04E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/161003.mkv
-#EXTINF:-1 tvg-name="Mr. Robot S04E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/g3E7JUyz5TmCKFZ6vsyatzZMEkD.jpg" group-title="SERIES ¦ GENERAL",Mr. Robot S04E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/161004.mkv
-#EXTINF:-1 tvg-name="Mr. Robot S04E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yurkCtdbSPlI6qoeyYlgqG0R5cN.jpg" group-title="SERIES ¦ GENERAL",Mr. Robot S04E07
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/161005.mkv
-#EXTINF:-1 tvg-name="Mr. Robot S04E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/m7mGpRE4Ngzm44syAz4j8IjlGlk.jpg" group-title="SERIES ¦ GENERAL",Mr. Robot S04E08
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/161006.mkv
-#EXTINF:-1 tvg-name="Mr. Robot S04E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nYznCs8h44uERN0NDUed1WESYb.jpg" group-title="SERIES ¦ GENERAL",Mr. Robot S04E09
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/161007.mkv
-#EXTINF:-1 tvg-name="Mr. Robot S04E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2lYw308ojuXACaSZ2l4KOIo2FFB.jpg" group-title="SERIES ¦ GENERAL",Mr. Robot S04E10
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/161008.mkv
-#EXTINF:-1 tvg-name="Mr. Robot S04E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tfaDACXAgCQ3hJ9anRZldWzS4H8.jpg" group-title="SERIES ¦ GENERAL",Mr. Robot S04E11
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/161009.mkv
-#EXTINF:-1 tvg-name="Mr. Robot S04E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dASAGrbEmsiGyzbtwgkq02NanlM.jpg" group-title="SERIES ¦ GENERAL",Mr. Robot S04E12
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/161010.mkv
-#EXTINF:-1 tvg-name="Mr. Robot S04E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eY4obHBK9lk1JBTD30GKn590LJZ.jpg" group-title="SERIES ¦ GENERAL",Mr. Robot S04E13
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/161011.mkv
-#EXTINF:-1 tvg-name="Doom Patrol S03E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ihB8cVlPSisXaS2UdKcDk3W4L19.jpg" group-title="SERIES ¦ MAX",Doom Patrol S03E01
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/51232.mkv
-#EXTINF:-1 tvg-name="Doom Patrol S03E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8uDaGC1ac2UtqSSMNh29jiXk6Du.jpg" group-title="SERIES ¦ MAX",Doom Patrol S03E02
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/51233.mkv
-#EXTINF:-1 tvg-name="Doom Patrol S03E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rSYEMIK5IeG7HtbQieomwqoK4nf.jpg" group-title="SERIES ¦ MAX",Doom Patrol S03E03
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/51234.mkv
-#EXTINF:-1 tvg-name="Doom Patrol S03E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/90QngYHTeSwTuVtHdnPVCCsuvVM.jpg" group-title="SERIES ¦ MAX",Doom Patrol S03E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/51235.mkv
-#EXTINF:-1 tvg-name="Doom Patrol S03E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xB3BgZxCgZwW6RyDihTP6bBXyO7.jpg" group-title="SERIES ¦ MAX",Doom Patrol S03E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/51236.mkv
-#EXTINF:-1 tvg-name="Doom Patrol S03E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eDNHcsiIxEW0OuUkftFaDKyE1h8.jpg" group-title="SERIES ¦ MAX",Doom Patrol S03E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/51237.mkv
-#EXTINF:-1 tvg-name="Doom Patrol S03E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9LndjNWOx1MD4p4Et0YxQEZ7myG.jpg" group-title="SERIES ¦ MAX",Doom Patrol S03E08
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/51238.mkv
-#EXTINF:-1 tvg-name="Doom Patrol S03E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wBED9KwEeZRvJAwevB3wFzLG5Es.jpg" group-title="SERIES ¦ MAX",Doom Patrol S03E09
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/51239.mkv
-#EXTINF:-1 tvg-name="Doom Patrol S03E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6rdORYPiiGoF1L6QvqryT9wvLsq.jpg" group-title="SERIES ¦ MAX",Doom Patrol S03E10
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/51240.mkv
-#EXTINF:-1 tvg-name="American Horror Story S03E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y7JwJn2j1cwm61uVoKkmktiM8Ss.jpg" group-title="SERIES ¦ FX",American Horror Story S03E01
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45223.mkv
-#EXTINF:-1 tvg-name="American Horror Story S03E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wtpfsxhFqQAbk17pvLaUpT1Hxqs.jpg" group-title="SERIES ¦ FX",American Horror Story S03E02
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45224.mkv
-#EXTINF:-1 tvg-name="American Horror Story S03E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wKw0kdTel5qwuBKf464Iaxr4J7V.jpg" group-title="SERIES ¦ FX",American Horror Story S03E03
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45225.mkv
-#EXTINF:-1 tvg-name="American Horror Story S03E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rs3VgNjPrYtmAklYWnsFBmVPR4v.jpg" group-title="SERIES ¦ FX",American Horror Story S03E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45226.mkv
-#EXTINF:-1 tvg-name="American Horror Story S03E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pC5E5whPyU5N4UGTdliutSCdEFX.jpg" group-title="SERIES ¦ FX",American Horror Story S03E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45227.mkv
-#EXTINF:-1 tvg-name="American Horror Story S03E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9s2ihbFkazJ8IICagmEDIMfBTnV.jpg" group-title="SERIES ¦ FX",American Horror Story S03E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45228.mkv
-#EXTINF:-1 tvg-name="American Horror Story S03E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3k4ZSPPChsEyExEpnlMNnQDzn01.jpg" group-title="SERIES ¦ FX",American Horror Story S03E07
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45229.mkv
-#EXTINF:-1 tvg-name="American Horror Story S03E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6JzYxiQjVEhsb2hzZub1jzPBZnh.jpg" group-title="SERIES ¦ FX",American Horror Story S03E08
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45230.mkv
-#EXTINF:-1 tvg-name="American Horror Story S03E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6QPoHRATOHCRmnkbI4Y1Mg145MH.jpg" group-title="SERIES ¦ FX",American Horror Story S03E09
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45231.mkv
-#EXTINF:-1 tvg-name="American Horror Story S03E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/323bxodJTRE3AfvMaRyecRwuyHr.jpg" group-title="SERIES ¦ FX",American Horror Story S03E10
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45232.mkv
-#EXTINF:-1 tvg-name="American Horror Story S03E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hNgAAaTwEEE9e9N13Gfu6F1Mv9r.jpg" group-title="SERIES ¦ FX",American Horror Story S03E11
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45233.mkv
-#EXTINF:-1 tvg-name="American Horror Story S03E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/78uSyvutlDQe2I3uIktJCQprjVO.jpg" group-title="SERIES ¦ FX",American Horror Story S03E12
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45234.mkv
-#EXTINF:-1 tvg-name="American Horror Story S03E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3TDHOFauAvIv1IDGO9njRqarMS0.jpg" group-title="SERIES ¦ FX",American Horror Story S03E13
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45235.mkv
-#EXTINF:-1 tvg-name="American Horror Story S04E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2tL5G4e6IDeJLqdNXbnhnu1pDT7.jpg" group-title="SERIES ¦ FX",American Horror Story S04E01
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45236.mkv
-#EXTINF:-1 tvg-name="American Horror Story S04E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5tHkRWsLBWhCdRMU5Wme17oyyC4.jpg" group-title="SERIES ¦ FX",American Horror Story S04E02
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45237.mkv
-#EXTINF:-1 tvg-name="American Horror Story S04E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fIciCZARRhb91aWZtIPGhTSCjX8.jpg" group-title="SERIES ¦ FX",American Horror Story S04E03
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45238.mkv
-#EXTINF:-1 tvg-name="American Horror Story S04E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lZpprblfjXNOAHkdkHYXOr07jgf.jpg" group-title="SERIES ¦ FX",American Horror Story S04E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45239.mkv
-#EXTINF:-1 tvg-name="American Horror Story S04E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xu1BpUcKV7cWeRy5abA3gmqgo38.jpg" group-title="SERIES ¦ FX",American Horror Story S04E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45240.mkv
-#EXTINF:-1 tvg-name="American Horror Story S04E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/u4aro94og1c3r1Ids67veIS8s31.jpg" group-title="SERIES ¦ FX",American Horror Story S04E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45241.mkv
-#EXTINF:-1 tvg-name="American Horror Story S04E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zS95p8e7ZmifgDaBcR1CCQrCbpK.jpg" group-title="SERIES ¦ FX",American Horror Story S04E07
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45242.mkv
-#EXTINF:-1 tvg-name="American Horror Story S04E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y2wSsXT9krEaBGRuGDBRxwuf5BR.jpg" group-title="SERIES ¦ FX",American Horror Story S04E08
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45243.mkv
-#EXTINF:-1 tvg-name="American Horror Story S04E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/15WkSNFV7T0IywdleODVloeJ6rQ.jpg" group-title="SERIES ¦ FX",American Horror Story S04E09
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45244.mkv
-#EXTINF:-1 tvg-name="American Horror Story S04E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/liYpJfIdeZiAdDduEH6gddOKhh2.jpg" group-title="SERIES ¦ FX",American Horror Story S04E10
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45245.mkv
-#EXTINF:-1 tvg-name="American Horror Story S04E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iC8Va2UVW4RX0Uzs4dEanzUMNGc.jpg" group-title="SERIES ¦ FX",American Horror Story S04E11
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45246.mkv
-#EXTINF:-1 tvg-name="American Horror Story S04E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mxbYAKo5Y129hsXluiOulpmY58I.jpg" group-title="SERIES ¦ FX",American Horror Story S04E12
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45247.mkv
-#EXTINF:-1 tvg-name="American Horror Story S04E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/j7rKqKSP3jyEP6NAwyGrhes82gA.jpg" group-title="SERIES ¦ FX",American Horror Story S04E13
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45248.mkv
-#EXTINF:-1 tvg-name="American Horror Story S05E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/89eu71hZLaEae2Zj19j63rBAym8.jpg" group-title="SERIES ¦ FX",American Horror Story S05E01
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45249.mkv
-#EXTINF:-1 tvg-name="American Horror Story S05E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4YRXAeL9CBYOw0wdqSDayQbLApk.jpg" group-title="SERIES ¦ FX",American Horror Story S05E02
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45250.mkv
-#EXTINF:-1 tvg-name="American Horror Story S05E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yjvwYPPTe1uGcmtDBTdjjgB4ZVk.jpg" group-title="SERIES ¦ FX",American Horror Story S05E03
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45251.mkv
-#EXTINF:-1 tvg-name="American Horror Story S05E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mvf6mqjM5iFZ9l0N34IzW8vyvU6.jpg" group-title="SERIES ¦ FX",American Horror Story S05E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45252.mkv
-#EXTINF:-1 tvg-name="American Horror Story S05E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7a1g2fs8vOR5THMHHL9Pg1QsX1W.jpg" group-title="SERIES ¦ FX",American Horror Story S05E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45253.mkv
-#EXTINF:-1 tvg-name="American Horror Story S05E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dd4BGh0wvkwghybBdWErwSvMl1x.jpg" group-title="SERIES ¦ FX",American Horror Story S05E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45254.mkv
-#EXTINF:-1 tvg-name="American Horror Story S05E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jvTvsErxd6pVaEVq4inbY6cHTDZ.jpg" group-title="SERIES ¦ FX",American Horror Story S05E07
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45255.mkv
-#EXTINF:-1 tvg-name="American Horror Story S05E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/j75cyPWx1pmYsid11FiUAsOserM.jpg" group-title="SERIES ¦ FX",American Horror Story S05E08
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45256.mkv
-#EXTINF:-1 tvg-name="American Horror Story S05E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ppih0fbnhUesTL6ycMBkcHYE99H.jpg" group-title="SERIES ¦ FX",American Horror Story S05E09
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45257.mkv
-#EXTINF:-1 tvg-name="American Horror Story S05E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lsUFCJAFIW2nprghNpqoNoeLIyA.jpg" group-title="SERIES ¦ FX",American Horror Story S05E10
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45258.mkv
-#EXTINF:-1 tvg-name="American Horror Story S05E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uacbm3cpIdeTV6FWdBHQiXcv6Gl.jpg" group-title="SERIES ¦ FX",American Horror Story S05E11
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45259.mkv
-#EXTINF:-1 tvg-name="American Horror Story S05E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5DImPlCtApJbKGfnp96Tn9skQ9F.jpg" group-title="SERIES ¦ FX",American Horror Story S05E12
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45260.mkv
-#EXTINF:-1 tvg-name="American Horror Story S06E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/coYQadKVYgRoAK0MhOq2iyr1BTF.jpg" group-title="SERIES ¦ FX",American Horror Story S06E01
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45261.mkv
-#EXTINF:-1 tvg-name="American Horror Story S06E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rFB5pp6oMTxtAVYpy8MGSJtatHH.jpg" group-title="SERIES ¦ FX",American Horror Story S06E02
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45262.mkv
-#EXTINF:-1 tvg-name="American Horror Story S06E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zIW9dxKQbnv9QNsFlCvQzZUXz5l.jpg" group-title="SERIES ¦ FX",American Horror Story S06E03
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45263.mkv
-#EXTINF:-1 tvg-name="American Horror Story S06E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jjHmi7hlMT4qEc8AwleBIsBK24i.jpg" group-title="SERIES ¦ FX",American Horror Story S06E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45264.mkv
-#EXTINF:-1 tvg-name="American Horror Story S06E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rl3jfR1VV6uSyKZ0pxMUT6B7yE7.jpg" group-title="SERIES ¦ FX",American Horror Story S06E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45265.mkv
-#EXTINF:-1 tvg-name="American Horror Story S06E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2Z5qQaJzGoO5ws7ib0TzzyRWTDs.jpg" group-title="SERIES ¦ FX",American Horror Story S06E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45266.mkv
-#EXTINF:-1 tvg-name="American Horror Story S06E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qVO1V0ZEFYMwWgzaM8C8hvEAe5j.jpg" group-title="SERIES ¦ FX",American Horror Story S06E07
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45267.mkv
-#EXTINF:-1 tvg-name="American Horror Story S06E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9JN15dfe6VDHYaSDnwmJ4J3eNCo.jpg" group-title="SERIES ¦ FX",American Horror Story S06E08
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45268.mkv
-#EXTINF:-1 tvg-name="American Horror Story S06E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mI1HUrCERaj6pkNVrKwSwuLwHRn.jpg" group-title="SERIES ¦ FX",American Horror Story S06E09
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45269.mkv
-#EXTINF:-1 tvg-name="American Horror Story S06E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yt20DnQEQdLvSL8x46KxQ5JN9Id.jpg" group-title="SERIES ¦ FX",American Horror Story S06E10
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45270.mkv
-#EXTINF:-1 tvg-name="American Horror Story S07E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/60MOcspNqCGXeqrt7VINftwYtDm.jpg" group-title="SERIES ¦ FX",American Horror Story S07E01
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45271.mkv
-#EXTINF:-1 tvg-name="American Horror Story S07E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8eNfm1AyjFpFClFLRclDmnjv24T.jpg" group-title="SERIES ¦ FX",American Horror Story S07E02
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45272.mkv
-#EXTINF:-1 tvg-name="American Horror Story S07E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6AgjhdihfefZjQQeRe0CPpcO4qP.jpg" group-title="SERIES ¦ FX",American Horror Story S07E03
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45273.mkv
-#EXTINF:-1 tvg-name="American Horror Story S07E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oAHH3GUm2jeRwTZ7CrQ8b30WyEN.jpg" group-title="SERIES ¦ FX",American Horror Story S07E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45274.mkv
-#EXTINF:-1 tvg-name="American Horror Story S07E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rZ6LXBO1rsebmuKxOWAO0pcwkuE.jpg" group-title="SERIES ¦ FX",American Horror Story S07E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45275.mkv
-#EXTINF:-1 tvg-name="American Horror Story S07E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gzwBDcKIr3f1dizxnRxVXUPdUMb.jpg" group-title="SERIES ¦ FX",American Horror Story S07E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45276.mkv
-#EXTINF:-1 tvg-name="American Horror Story S07E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5KQq2XUaG2jzmaxMVKmqBBtoOPQ.jpg" group-title="SERIES ¦ FX",American Horror Story S07E07
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45277.mkv
-#EXTINF:-1 tvg-name="American Horror Story S07E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qTEwBNs5Y6bwt8Dxfiv8Q2vMF3o.jpg" group-title="SERIES ¦ FX",American Horror Story S07E08
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45278.mkv
-#EXTINF:-1 tvg-name="American Horror Story S07E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oUwMMTCNZCUI5OwlbD4cxODv2d0.jpg" group-title="SERIES ¦ FX",American Horror Story S07E09
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45279.mkv
-#EXTINF:-1 tvg-name="American Horror Story S07E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/la4PoRvC3JYdZQvk3IQBhUaJNm8.jpg" group-title="SERIES ¦ FX",American Horror Story S07E10
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45280.mkv
-#EXTINF:-1 tvg-name="American Horror Story S07E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dKg3dmQO90O9Iyxi9u3cKKKm9FP.jpg" group-title="SERIES ¦ FX",American Horror Story S07E11
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45281.mkv
-#EXTINF:-1 tvg-name="American Horror Story S08E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9iF5k6AvKfnK4JAcz5Tjxy6labY.jpg" group-title="SERIES ¦ FX",American Horror Story S08E01
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45282.mkv
-#EXTINF:-1 tvg-name="American Horror Story S08E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tSV0e7BsGhl6135AGm5nMBNwg5T.jpg" group-title="SERIES ¦ FX",American Horror Story S08E02
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45283.mkv
-#EXTINF:-1 tvg-name="American Horror Story S08E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wLrslhcq4IU5aqvAy5vT2446REl.jpg" group-title="SERIES ¦ FX",American Horror Story S08E03
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45284.mkv
-#EXTINF:-1 tvg-name="American Horror Story S08E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/x2bx8juovnJXHXo9jxvSX9Asos2.jpg" group-title="SERIES ¦ FX",American Horror Story S08E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45285.mkv
-#EXTINF:-1 tvg-name="American Horror Story S08E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sRir6D8wA06KDISwUtbQBsBzTr.jpg" group-title="SERIES ¦ FX",American Horror Story S08E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45286.mkv
-#EXTINF:-1 tvg-name="American Horror Story S08E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h2Ad8h19LiVIYV5nKCA2xqdQJ1P.jpg" group-title="SERIES ¦ FX",American Horror Story S08E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45287.mkv
-#EXTINF:-1 tvg-name="American Horror Story S08E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ztVTeGBzSEo3RV7PcVzM2MNXruv.jpg" group-title="SERIES ¦ FX",American Horror Story S08E07
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45288.mkv
-#EXTINF:-1 tvg-name="American Horror Story S08E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sY3xpt5BchzMSZxjn4wd81fGu3M.jpg" group-title="SERIES ¦ FX",American Horror Story S08E08
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45289.mkv
-#EXTINF:-1 tvg-name="American Horror Story S08E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1skaO2HK8udpN3APeejbtFfF9cq.jpg" group-title="SERIES ¦ FX",American Horror Story S08E09
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45290.mkv
-#EXTINF:-1 tvg-name="American Horror Story S08E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xgONEijaqT93zIXTVtQyjDEBO7f.jpg" group-title="SERIES ¦ FX",American Horror Story S08E10
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45291.mkv
-#EXTINF:-1 tvg-name="American Horror Story S09E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/meKrXnTD7b9ouldVJXbHSDNWB8I.jpg" group-title="SERIES ¦ FX",American Horror Story S09E01
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45292.mkv
-#EXTINF:-1 tvg-name="American Horror Story S09E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vajma2lphiNjlpdLGAyfK1Mn9XA.jpg" group-title="SERIES ¦ FX",American Horror Story S09E02
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45293.mkv
-#EXTINF:-1 tvg-name="American Horror Story S09E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xhqlhwwfLot6c1nS3E8iFs9tOB2.jpg" group-title="SERIES ¦ FX",American Horror Story S09E03
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45294.mkv
-#EXTINF:-1 tvg-name="American Horror Story S09E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1RiickdmJxbKLbU3lIztJyp7OBy.jpg" group-title="SERIES ¦ FX",American Horror Story S09E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45295.mkv
-#EXTINF:-1 tvg-name="American Horror Story S09E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8de8KiylutKVeu5aQ6wjzUjuKFJ.jpg" group-title="SERIES ¦ FX",American Horror Story S09E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45296.mkv
-#EXTINF:-1 tvg-name="American Horror Story S09E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aO425RdlTaczZQ2fV7ivp3UfCih.jpg" group-title="SERIES ¦ FX",American Horror Story S09E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45297.mkv
-#EXTINF:-1 tvg-name="American Horror Story S09E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aJ45dYUJWrD9SqUivOyAMMlBkHW.jpg" group-title="SERIES ¦ FX",American Horror Story S09E07
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45298.mkv
-#EXTINF:-1 tvg-name="American Horror Story S09E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qJ9E1kks0fICU4yRaTOXNAC0CCT.jpg" group-title="SERIES ¦ FX",American Horror Story S09E08
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45299.mkv
-#EXTINF:-1 tvg-name="American Horror Story S09E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pgWDl0aC3RlUew6mlYic56boKuU.jpg" group-title="SERIES ¦ FX",American Horror Story S09E09
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45300.mkv
-#EXTINF:-1 tvg-name="American Horror Story S10E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/enyxlSJ5nsX3W34AbClq3O8r78F.jpg" group-title="SERIES ¦ FX",American Horror Story S10E01
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45301.mkv
-#EXTINF:-1 tvg-name="American Horror Story S10E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cfIb9yu50Pf26WhLla6Bh4zDc5n.jpg" group-title="SERIES ¦ FX",American Horror Story S10E02
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45302.mkv
-#EXTINF:-1 tvg-name="American Horror Story S10E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/brdgWjBivu3MUFxEWwt3CtMMyin.jpg" group-title="SERIES ¦ FX",American Horror Story S10E03
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45303.mkv
-#EXTINF:-1 tvg-name="American Horror Story S10E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8lu6J09eLHxr4JvRAKEjARpcULf.jpg" group-title="SERIES ¦ FX",American Horror Story S10E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45304.mkv
-#EXTINF:-1 tvg-name="American Horror Story S10E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6UOLWCbJhN34NKRlGTlC01nHi0h.jpg" group-title="SERIES ¦ FX",American Horror Story S10E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45305.mkv
-#EXTINF:-1 tvg-name="American Horror Story S10E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/89FuxqOrHJp57tw68zxoH2zrZGj.jpg" group-title="SERIES ¦ FX",American Horror Story S10E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45306.mkv
-#EXTINF:-1 tvg-name="American Horror Story S10E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2PQ2k2SWgouGT4BGl9XM1GK2OOA.jpg" group-title="SERIES ¦ FX",American Horror Story S10E07
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45307.mkv
-#EXTINF:-1 tvg-name="American Horror Story S10E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yWNTqjHYkLN3iZMj3vrt45PphiO.jpg" group-title="SERIES ¦ FX",American Horror Story S10E08
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45308.mkv
-#EXTINF:-1 tvg-name="American Horror Story S10E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zelNOdgoyuYJg1qkX187G3WT5ac.jpg" group-title="SERIES ¦ FX",American Horror Story S10E09
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45309.mkv
-#EXTINF:-1 tvg-name="American Horror Story S10E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3bKABYmfbzbWbNeZv311FEnLoVK.jpg" group-title="SERIES ¦ FX",American Horror Story S10E10
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45310.mkv
-#EXTINF:-1 tvg-name="American Horror Story S11E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yvLAbzPhFDaNzYXjv0rNKD8IxRc.jpg" group-title="SERIES ¦ FX",American Horror Story S11E01
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45311.mkv
-#EXTINF:-1 tvg-name="American Horror Story S11E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cEIirwqNDZWQUsa97CHxwhUHIQW.jpg" group-title="SERIES ¦ FX",American Horror Story S11E02
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45312.mkv
-#EXTINF:-1 tvg-name="American Horror Story S11E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1DQqu20g95UIwSvd7UGmyDelG55.jpg" group-title="SERIES ¦ FX",American Horror Story S11E03
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45313.mkv
-#EXTINF:-1 tvg-name="American Horror Story S11E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wV8ZxhUyekZWtO0LUy627ivUmLm.jpg" group-title="SERIES ¦ FX",American Horror Story S11E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45314.mkv
-#EXTINF:-1 tvg-name="American Horror Story S11E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7Ngum5JUct9jQDPn3ghUx0xPeSj.jpg" group-title="SERIES ¦ FX",American Horror Story S11E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45315.mkv
-#EXTINF:-1 tvg-name="American Horror Story S11E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7pfEIhkFqWNVA9Brj1G9zZNCfn.jpg" group-title="SERIES ¦ FX",American Horror Story S11E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45316.mkv
-#EXTINF:-1 tvg-name="American Horror Story S11E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wTRfn12tv7kkgWXi1fcSbe33YSy.jpg" group-title="SERIES ¦ FX",American Horror Story S11E07
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45317.mkv
-#EXTINF:-1 tvg-name="American Horror Story S11E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/b0ecM7PK0d0IdoVkStBevFOM2Oi.jpg" group-title="SERIES ¦ FX",American Horror Story S11E08
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45318.mkv
-#EXTINF:-1 tvg-name="American Horror Story S11E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1UuRxEdyZekLc2z1bhpUsxl6Dzx.jpg" group-title="SERIES ¦ FX",American Horror Story S11E09
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45319.mkv
-#EXTINF:-1 tvg-name="American Horror Story S11E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hoheloUjc92pbau2rNjVJxMt0Ty.jpg" group-title="SERIES ¦ FX",American Horror Story S11E10
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/45320.mkv
-#EXTINF:-1 tvg-name="Alien: Planeta Tierra S01E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/d4cydmliyqDZyBWkxkliiED4B0G.jpg" group-title="SERIES ¦ HULU",Alien: Planeta Tierra S01E01
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/193587.mkv
-#EXTINF:-1 tvg-name="Alien: Planeta Tierra S01E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/172sywyTCJTj0cPd0lJ1U5i1wOe.jpg" group-title="SERIES ¦ HULU",Alien: Planeta Tierra S01E02
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/193588.mkv
-#EXTINF:-1 tvg-name="Alien: Planeta Tierra S01E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4pLJcZUh73j8wSQfB5vAX3jtORj.jpg" group-title="SERIES ¦ HULU",Alien: Planeta Tierra S01E03
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/194548.mkv
-#EXTINF:-1 tvg-name="Alien: Planeta Tierra S01E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a4OKNiA0lsdP3PnfFAk9JSBaEsR.jpg" group-title="SERIES ¦ HULU",Alien: Planeta Tierra S01E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/195104.mkv
-#EXTINF:-1 tvg-name="Alien: Planeta Tierra S01E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aMF5pmco3ABNI9s663gKF0jE8wg.jpg" group-title="SERIES ¦ HULU",Alien: Planeta Tierra S01E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/195105.mkv
-#EXTINF:-1 tvg-name="Alien: Planeta Tierra S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kSIjlv1LlBNaLzDWmlEWRggSw8J.jpg" group-title="SERIES ¦ HULU",Alien: Planeta Tierra S01E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/195660.mkv
-#EXTINF:-1 tvg-name="Alien: Planeta Tierra S01E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7DLRyfODm9aii0aLgYiuA6r2zwI.jpg" group-title="SERIES ¦ HULU",Alien: Planeta Tierra S01E07
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/195661.mkv
-#EXTINF:-1 tvg-name="Alien: Planeta Tierra S01E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tssL6QBaKUkdXtmPUidrsREIEX5.jpg" group-title="SERIES ¦ HULU",Alien: Planeta Tierra S01E08
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/208419.mkv
-#EXTINF:-1 tvg-name="The Acolyte S01E01" tvg-logo="https://image.tmdb.org/t/p/w1280/9BU5OxTFSPGEUMF7qEbU0BBrgOM.jpg" group-title="SERIES ¦ DISNEY",The Acolyte S01E01
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/133265.mkv
-#EXTINF:-1 tvg-name="The Acolyte S01E02" tvg-logo="https://image.tmdb.org/t/p/w1280/hYIEFKrnYWhD2NOpwBRmUTDIXPd.jpg" group-title="SERIES ¦ DISNEY",The Acolyte S01E02
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/133266.mkv
-#EXTINF:-1 tvg-name="The Acolyte S01E03" tvg-logo="https://image.tmdb.org/t/p/w1280/nXNMktM90svjlXGeIG8Uq0qWZQz.jpg" group-title="SERIES ¦ DISNEY",The Acolyte S01E03
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/133267.mkv
-#EXTINF:-1 tvg-name="The Acolyte S01E04" tvg-logo="https://image.tmdb.org/t/p/w1280/ombxA88DsT1iP2xPwBYCTQsE7zR.jpg" group-title="SERIES ¦ DISNEY",The Acolyte S01E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/133268.mp4
-#EXTINF:-1 tvg-name="The Acolyte S01E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3ZPtAcaLnzJ6dAPw97hB9bKc19o.jpg" group-title="SERIES ¦ DISNEY",The Acolyte S01E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/141711.mkv
-#EXTINF:-1 tvg-name="The Acolyte S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5UaIeS3LZJDupoMO44k03Tps3JC.jpg" group-title="SERIES ¦ DISNEY",The Acolyte S01E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/141712.mkv
-#EXTINF:-1 tvg-name="The Acolyte S01E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3XnHvzVACAtJnbsDgn9NbvLqxH6.jpg" group-title="SERIES ¦ DISNEY",The Acolyte S01E07
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/141709.mkv
-#EXTINF:-1 tvg-name="The Acolyte S01E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ofLhs7Ko9MYKQ9Gdlr9lRHC4wPz.jpg" group-title="SERIES ¦ DISNEY",The Acolyte S01E08
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/141710.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S01E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kSt9qWkOsLGfTlAHUlSrAc6a3cM.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S01E01
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79724.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S01E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kSt9qWkOsLGfTlAHUlSrAc6a3cM.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S01E02
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79725.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S01E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7z8mZ53bUgDJRZHlTXB5A8aLbfG.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S01E03
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79726.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S01E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6ZmzB11hahFiihVs9fuVj0SI86b.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S01E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79727.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S01E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mHoZ2EndKQWLW5FkBTDMibrgoSk.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S01E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79728.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lQQqfcNvWfjkRKc01oEcNGQ9KYR.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S01E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79729.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S01E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bSt5rbYVIy5VpdZXiXNTiKmcmU.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S01E07
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79730.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S01E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dzaXurkuouyPjykmmrN3xZs3de0.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S01E08
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79731.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S01E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ueF8G6OOzkV5dQxJllgCpfqcR1F.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S01E09
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79732.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S01E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pvbchZuvGUurZuuhPNxOFWBKpmw.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S01E10
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79733.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S01E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dmHucOog1LiWb3Tp6govyictYIl.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S01E11
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79734.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S01E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gAwGlbId6yt7YxKwLfx4WvPxW8f.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S01E12
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79735.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S01E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uZMUn0LsIkNHTc57Im9YYBQUgJX.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S01E13
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79736.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S01E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qick3RGQX5weixVaaA2UUuUdcUE.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S01E14
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79737.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S01E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uo1KtkWb1D13L54MurbAguDv58n.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S01E15
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79738.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S01E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hwfkIqtywXObvg4anIDMZFxXf57.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S01E16
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79739.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S01E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/t9iTgkJeRrOT5DLOykdwpcbadZx.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S01E17
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79740.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S01E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cihc4tni6IInLpbUCfZJgn53blO.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S01E18
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79741.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S01E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4JrImkT0XJizuG5oKO7JpWSlI5v.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S01E19
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79742.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S01E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/m3WOV48SxaviDEj8tIYaoPlA1DI.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S01E20
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79743.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S01E21" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zVgO6MuFsxVcZFqWUUz3TTrPHbj.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S01E21
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79744.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S01E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wEKGloDAIp18hpeglOFuxnIgLrN.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S01E22
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79745.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S01E23" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7rbum6UkJh6G6DNSYQZLmGkL2SJ.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S01E23
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79746.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S01E24" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6hByIMBLkW3v7uG3HKcKpsNhC7r.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S01E24
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79747.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S01E25" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/brECUMLHblfAdIuYJ4LmOx49cXh.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S01E25
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79748.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S02E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w1GhsWpmapx9EjNfkycOyuzL0OU.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S02E01
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79749.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S02E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xi51ULn1HdRTxpA7B0b1TKEAxoR.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S02E02
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79750.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S02E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zzicvT4XWOxj7Rs1WU4vQwR6YY8.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S02E03
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79751.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S02E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/drJy5npGSygzomw0IR08rRGRJgR.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S02E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79752.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S02E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/g5Up6WAfvqwWiIKPypnnxIrhwaV.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S02E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79753.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S02E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/395SCFCINSTk1PkIyLV487NuzUv.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S02E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79754.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S02E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6hDRuDDNUJ9EtM1rM0dOLuGeVq1.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S02E07
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79755.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S02E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3vsY4DjmiOR3DCab4PUZ6jaulZk.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S02E08
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79756.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S02E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fhvxqu3ABBeMmRQrhIvW7LipzQI.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S02E09
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79757.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S02E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qtnlXZVWyvkMjWD6BaYqtRT3v9M.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S02E10
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79758.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S02E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8ems6fAE0hhBQqneYACAmjOc2vQ.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S02E11
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79759.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S02E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/NQuE0n9OlemZ1fBAufg72on45z.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S02E12
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79760.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S02E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1yUhTb1s6tZfPWDNpSnAAYxrB26.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S02E13
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79761.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S02E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vrN4l9iXrRlEUeWGTBsTO5tKhdR.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S02E14
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79762.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S02E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/amngmkcUFvKz7iUp1Md42eXCVYK.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S02E15
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79763.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S02E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/84KLEJVjWnJODnSoz1PYtuyyjRn.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S02E16
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79764.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S02E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4qlmoAZrGAuoGx8ZP8PZrHxN96G.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S02E17
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79765.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S02E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xjY9o8ddMqXnFu2b1aw4K7v9fYx.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S02E18
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79766.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S02E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uUxKhQBp1k2zBIAMgnR0XoL1xqu.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S02E19
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79767.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S02E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pP5xy0PmsyiElRXgZbu2ZEM2DBC.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S02E20
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79768.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S02E21" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xKj33QMpjTDdWUzqxpe4qCTHZIn.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S02E21
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79769.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S02E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5Kl7snmPukxM4YHgVXJdgZsbNyl.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S02E22
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79770.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S02E23" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9I78L9QazIWqYoD7PBJrbLZwvht.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S02E23
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79771.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S02E24" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wCWnO08j7vEFEBByd52ne6Oi8ps.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S02E24
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79772.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S02E25" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kEKzrDjj79bxbjq04Zg4VuP2lDe.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S02E25
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79773.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S02E26" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gqzHpV5j2feUj8Z3Wlume3iMvYs.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S02E26
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79774.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S03E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4SMC3iSAFhSUtsHbSMqBnbNtMn0.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S03E01
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79775.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S03E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jQVOUJfejOwPCJ899pTQNfdgrQ9.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S03E02
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79776.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S03E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uxJebkOvCdOAD7217y3TPGTA3vy.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S03E03
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79777.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S03E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vHt6PmutODfASlHr1qlnmChhMz2.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S03E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79778.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S03E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bNrj7YEfhxQi8abhvFWkE7VdBAq.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S03E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79779.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S03E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ahnyDrKgsZeIzmt9Q86DX30SuAi.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S03E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79780.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S03E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/u2r72yZNzVA3strcSCBRMoRSfnQ.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S03E07
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79781.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S03E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/waq0aN2528cyrXMLwtMqAilgp5A.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S03E08
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79782.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S03E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jhyLKUnDVmr5X0B8Y5Xjj0WWbnp.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S03E09
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79783.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S03E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4Q54bDCwtgiqBAZKHtecnvUNT2x.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S03E10
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79784.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S03E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/u68vQ35sXH2G8S0B86VEOJkOmor.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S03E11
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79785.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S03E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/73ZYTLvplRtfcP7iVoXXhKkmCFN.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S03E12
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79786.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S03E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1pF4grfhgxaequ93Awe6XhFF7RK.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S03E13
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79787.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S03E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fIBEtoypqVCUyUkQUOc7gePdvFV.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S03E14
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79788.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S03E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nQE9Hvp4Pbs8hQTCC0fpLdEyq4r.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S03E15
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79789.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S03E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/m70rYWBY7ZhcTjK79qZ9069kGlP.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S03E16
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79790.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S03E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iaE8dgpJrSbBKWcJW3iBehcWKzy.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S03E17
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79791.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S03E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/86rduHGk3LV5PAWXvaGkWgdA1V9.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S03E18
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79792.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S03E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qcmwWAkdDoY7L1Jvr2xmrOJEiYI.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S03E19
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79793.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S03E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7vdMSKIxfIPYps5lhuuPhapoQ4Q.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S03E20
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79794.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S03E21" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uKqXCFucIjPaPpv6hDSiCLxC7tm.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S03E21
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79795.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S03E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zhHeIspudtQfBO0VpCrb1VvJyEG.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S03E22
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79796.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S03E23" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1xuf7glHcm2UqknW77peHTTlZEW.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S03E23
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79797.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S03E24" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8R6mmKvXcH773QvZGK1bHhqZj0j.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S03E24
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79798.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S04E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jg2uE3OkURrjKywB0Bys5h9r5Nu.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S04E01
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79799.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S04E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/77AzoFIR8xW7ie5Rf7qsCT3QVsW.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S04E02
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79800.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S04E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sFpWwimrV9XAC26MGcIJnrV8C1V.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S04E03
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79801.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S04E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/e66oZWwpGwPoecTfTdp4oS0w9M2.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S04E04
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79802.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S04E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/baDg83U5qG8OyTCTI9H8qXAWx91.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S04E05
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79803.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S04E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ziTaFZZP4tp4t4XLsrGXaztj8X0.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S04E06
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79804.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S04E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/m95gZcT4uul06UEeeIVn2RELV1N.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S04E07
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79805.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S04E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/exmDutFOVUiiaah5e7M7mAqL0Z6.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S04E08
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79806.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S04E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6S9xhP664GriwjzV3gJYws0RgJD.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S04E09
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79807.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S04E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wCBKaKeEI0Rdd22vM9vLSkSGm89.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S04E10
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79808.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S04E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1wlvbseo5oZwgjAk8zdt6MOw5ee.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S04E11
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79809.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S04E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kWCMDMm2F7Iy6mshVoWcn1nclC0.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S04E12
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79810.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S04E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bQIZqCSnTR3UolWghOsXb8Whdee.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S04E13
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79811.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S04E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tjxxsY70ILRI9n8wKglTmHGLdxh.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S04E14
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79812.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S04E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7OlBKz2gQqbFKfDERYdZwBue8pH.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S04E15
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79813.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S04E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lTLHmxQbhOSrlVN08tpiHBc9ktA.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S04E16
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79814.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S04E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/18ABm7O0VNwqS5ucKNFx6WEgIMC.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S04E17
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79815.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S04E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xiNUlVsmnGSVOEUGgwD80TteQLa.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S04E18
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79816.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S04E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gQlZdrxlcFDMO1Si9JVC8bf9GH7.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S04E19
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79817.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S04E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/odP5MHwOlOKpbN1s3LrI8dP6LC5.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S04E20
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79818.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S04E21" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8C32BxRicdixX62AITitNcUuMkX.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S04E21
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79819.mkv
-#EXTINF:-1 tvg-name="Star Trek: Enterprise S04E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hF5fwKvh9YdAEW1lx1hU3FXFR6e.jpg" group-title="SERIES ¦ PARAMONT",Star Trek: Enterprise S04E22
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/79820.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="IZZI | AZTECA 1 -2HRS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7d/Azteca_Uno.png" group-title="ZONA IZZI",IZZI | AZTECA 1 -2HRS
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/576508.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="IZZI | FOOD NETWORK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Food_Network_logo.svg/1200px-Food_Network_logo.svg.png" group-title="ZONA IZZI",IZZI | FOOD NETWORK
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/576526.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="IZZI | HOLATV" tvg-logo="https://television.com.ar/wp-content/uploads/2024/05/holatvtw.jpg" group-title="ZONA IZZI",IZZI | HOLATV
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/576532.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="IZZI | IMAGEN TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1d/Logo_Imagen_Televisi%C3%B3n_2016.png" group-title="ZONA IZZI",IZZI | IMAGEN TV
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/576534.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="IZZI | ONCE TV" tvg-logo="https://seeklogo.com/images/O/Once_TV_Mexico-logo-A45A22DB23-seeklogo.com.png" group-title="ZONA IZZI",IZZI | ONCE TV
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/576542.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="UK S | PREMIER SPORTS 1 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8c/PS_Logo_STACKED_4.png" group-title="UK SPORTS",UK S | PREMIER SPORTS 1 HD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/47624.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="UK S | Sky SPORTS FOOTBALL" tvg-logo="https://pbs.twimg.com/profile_images/3085874404/2647cc712f0673100b0e3eca81c94be5_400x400.png" group-title="UK SPORTS",UK S | Sky SPORTS FOOTBALL
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/183600.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="24.horas.es" tvg-name="SPORTS | AT&T SPORTSNET PITT" tvg-logo="https://static.wikia.nocookie.net/logo-timeline/images/a/a4/AT%26T_SportsNet_%282017%29.png/revision/latest?cb=20221230185554" group-title="USA SPORTS ⭐️",SPORTS | AT&T SPORTSNET PITT
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/238704.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="fubosportsnetwork.us" tvg-name="SPORTS | FUBO SPORTS NETWORK" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/9f/Fubo_Sports_Network_%282023%29.png/revision/latest/scale-to-width-down/250?cb=20251002012344" group-title="USA SPORTS ⭐️",SPORTS | FUBO SPORTS NETWORK
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/238714.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="marqueesportsnetwork.us" tvg-name="SPORTS | MARQUEE SPORTS NETWORK" tvg-logo="https://www.bleachernation.com/wp-content/uploads/2020/02/marquee-sports-network-feature-tv.jpg" group-title="USA SPORTS ⭐️",SPORTS | MARQUEE SPORTS NETWORK
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/37963.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="SPORTS | CBS SPORTS NET" tvg-logo="http://147.135.16.159:72/cbs-sports-network-us.png" group-title="USA SPORTS ⭐️",SPORTS | CBS SPORTS NET
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/654956.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="SPORT KLUB 1" tvg-logo="http://www.vod-logo.net/photos/fbb9b2140865a9545fc8b0e62abc901d.png" group-title="ALL SPORTS",SPORT KLUB 1
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/62920.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT | Eleven Sports 6 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/ELEVEN_SPORTS.png/1200px-ELEVEN_SPORTS.png" group-title="ALL SPORTS",PT | Eleven Sports 6 HD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/47452.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="SPORT TV 3" tvg-name="PT | Sport TV 3" tvg-logo="https://1.bp.blogspot.com/-5VEMXsL8q9Y/WT2FMruoncI/AAAAAAAAGhk/1RBFbRfw4m4CdlwfXpX1jxSkdYCu3w9XQCLcB/s1600/sport_tv_pt.png" group-title="ALL SPORTS",PT | Sport TV 3
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/40681.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="A. SPORTS | SKY SPORT 2 HD" tvg-logo="https://w7.pngwing.com/pngs/919/940/png-transparent-sky-sports-f1-sports-commentator-boxing-cricket-text-sport-logo.png" group-title="ALEMANIA SPORTS",A. SPORTS | SKY SPORT 2 HD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/209623.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="AU S | Fox Sports 502" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6BdfIxQX74fQhAnWvnUhGOBAttYa2iauSbw&usqp=CAU" group-title="AUSTRALIAN SPORTS",AU S | Fox Sports 502
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/181215.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="24/7 | TOY STORY ⭐️" tvg-logo="http://panel.tured.live:8080/images/1069f1aba07d6c26f72572038b9f3ade.png" group-title="24/7",24/7 | TOY STORY ⭐️
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/177367.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="24/7 | LAS CHICAS SUPERPODEROSAS" tvg-logo="http://assets.stickpng.com/thumbs/59cfc96ed3b1936210a5ddde.png" group-title="24/7",24/7 | LAS CHICAS SUPERPODEROSAS
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/108055.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="24/7 | BOB ESPONJA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/92/Bob_esponja_logotipo.png" group-title="24/7",24/7 | BOB ESPONJA
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/169798.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="24/7 | DIGIMON" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/aa/247tv_bolivia.png" group-title="24/7",24/7 | DIGIMON
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/177328.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="USA | USA NETWORK" tvg-logo="http://apkip.tv/logos/USA/USANetwork.us.png" group-title="USA  ⭐️PREMIUM⭐️",USA | USA NETWORK
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/481992.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="telefe.ar" tvg-name="AR | TELEFÉ HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ac/Telefe.png" group-title="ARGENTINA",AR | TELEFÉ HD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/12933.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BO | TIGO SPORTS 2 HD" tvg-logo="https://play-lh.googleusercontent.com/ATDzhvgLEh3EvWctHOUoyuvkNU-NgisI8mTTCmzJEvnfsuOVtFGOqLH0MrK2B2DyhZvT" group-title="BOLIVIA",BO | TIGO SPORTS 2 HD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/485254.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="claro.sports.co" tvg-name="DEP | CLARO SPORTS HD" tvg-logo="https://static.epg.best/co/ClaroSports.co.png" group-title="DEPORTES",DEP | CLARO SPORTS HD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/164262.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="D4ZN 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/49/DAZN_1.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="DAZN - EVENTOS",D4ZN 1
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/675049.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="aztecamundo.mx" tvg-name="MX | AZ MUNDO" tvg-logo="https://cdn.storage.foromedios.com/gallery/category_2/large.gallery_1163_2_32434.png.09476cd90d78c2f0ab3a71f63cac5cf6.png" group-title="MÉXICO",MX | AZ MUNDO
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/186631.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="azteca7.mx" tvg-name="MX | AZTECA 7 SD" tvg-logo="http://i.ibb.co/CJhfsQN/Azteca-7-2019-2.png" group-title="MÉXICO",MX | AZTECA 7 SD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/52965.ts
+#EXTINF:-1 tvg-name="Doctor Strange en el multiverso de la locura (2022)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1w3MlLZPqr2Pm5loQ9h2gJwenMr.jpg" group-title="MARVEL STUDIOS",Doctor Strange en el multiverso de la locura (2022)
+http://ltv.ddns.net:8080/movie/DEMO6444/DEMO64443/266763.mkv
+#EXTINF:-1 tvg-name="Thor Amor Y Trueno" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bnZUa8bCq2uz56Jv6Clpcjtvw0V.jpg" group-title="MARVEL STUDIOS",Thor Amor Y Trueno
+http://ltv.ddns.net:8080/movie/DEMO6444/DEMO64443/264444.mkv
+#EXTINF:-1 tvg-name="ALIEN ROMULUS24" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lP0cconRQqe6O4c6L2mVADDvFyt.jpg" group-title="PELÍCULAS EN 4K",ALIEN ROMULUS24
+http://ltv.ddns.net:8080/movie/DEMO6444/DEMO64443/285405.mkv
+#EXTINF:-1 tvg-name="Halloween: La maldición de Michael Myers (Halloween 6) (1995)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gZTdirlRJUAJz36ex46VF1kUrpJ.jpg" group-title="⚰️ CINE HALLOWEEN ⚰️",Halloween: La maldición de Michael Myers (Halloween 6) (1995)
+http://ltv.ddns.net:8080/movie/DEMO6444/DEMO64443/81246.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Mis Aventuras con Superman S01 E01" tvg-logo="http://redworld.pro:8880/images/65afc02be48f0ddc0ad0e1ae1ae07e77.jpg" group-title="⭐️ Series HBO ",Mis Aventuras con Superman S01 E01
 http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/500750.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Mis Aventuras con Superman S01 E02" tvg-logo="http://redworld.pro:8880/images/706a2ff6b7e5bd838c72f44da89fb86d.jpg" group-title="⭐️ Series HBO ",Mis Aventuras con Superman S01 E02
@@ -1381,6 +621,32 @@ http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/500753.mp4
 http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/500754.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Mis Aventuras con Superman S01 E06" tvg-logo="http://redworld.pro:8880/images/9c65e2968e1e39d94fb78b86dee3426f.jpg" group-title="⭐️ Series HBO ",Mis Aventuras con Superman S01 E06
 http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/500755.mp4
+#EXTINF:-1 tvg-name="My Hero Academia: Vigilantes S01E01" tvg-logo="https://image.tmdb.org/t/p/w1280/by6mOFlmTK6jKYKgk2YFaMvjlSx.jpg" group-title="SERIES RETRO ¦ ANIMACIÓN",My Hero Academia: Vigilantes S01E01
+http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/191416.mkv
+#EXTINF:-1 tvg-name="My Hero Academia: Vigilantes S01E02" tvg-logo="https://image.tmdb.org/t/p/w1280/kveOWw2d13KkPsjMOiYJrgOTrQi.jpg" group-title="SERIES RETRO ¦ ANIMACIÓN",My Hero Academia: Vigilantes S01E02
+http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/191417.mkv
+#EXTINF:-1 tvg-name="My Hero Academia: Vigilantes S01E03" tvg-logo="https://image.tmdb.org/t/p/w1280/cxXa80ExiSAvcClJRWYyxRlVwCt.jpg" group-title="SERIES RETRO ¦ ANIMACIÓN",My Hero Academia: Vigilantes S01E03
+http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/191418.mkv
+#EXTINF:-1 tvg-name="My Hero Academia: Vigilantes S01E04" tvg-logo="https://image.tmdb.org/t/p/w1280/13pP2kr6NZ4wSjybind8xQV3ecr.jpg" group-title="SERIES RETRO ¦ ANIMACIÓN",My Hero Academia: Vigilantes S01E04
+http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/191419.mkv
+#EXTINF:-1 tvg-name="My Hero Academia: Vigilantes S01E05" tvg-logo="https://image.tmdb.org/t/p/w1280/cUQgsTLEeUsnF8qRuUfdoBcnR8p.jpg" group-title="SERIES RETRO ¦ ANIMACIÓN",My Hero Academia: Vigilantes S01E05
+http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/191420.mkv
+#EXTINF:-1 tvg-name="My Hero Academia: Vigilantes S01E06" tvg-logo="https://image.tmdb.org/t/p/w1280/479OWCA1cywP8VVOxLmUoWfOeBi.jpg" group-title="SERIES RETRO ¦ ANIMACIÓN",My Hero Academia: Vigilantes S01E06
+http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/191421.mkv
+#EXTINF:-1 tvg-name="My Hero Academia: Vigilantes S01E07" tvg-logo="https://image.tmdb.org/t/p/w1280/8ORpzIvSQ6Rhbc8SXXj40uDpK2b.jpg" group-title="SERIES RETRO ¦ ANIMACIÓN",My Hero Academia: Vigilantes S01E07
+http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/191422.mkv
+#EXTINF:-1 tvg-name="My Hero Academia: Vigilantes S01E08" tvg-logo="https://image.tmdb.org/t/p/w1280/uc5Ge2jDVI6Ztk3OCqLWVRXExnF.jpg" group-title="SERIES RETRO ¦ ANIMACIÓN",My Hero Academia: Vigilantes S01E08
+http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/191423.mkv
+#EXTINF:-1 tvg-name="My Hero Academia: Vigilantes S01E09" tvg-logo="https://image.tmdb.org/t/p/w1280/rFTbLJivonUMs7p4QVF3vr4epw.jpg" group-title="SERIES RETRO ¦ ANIMACIÓN",My Hero Academia: Vigilantes S01E09
+http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/191424.mkv
+#EXTINF:-1 tvg-name="My Hero Academia: Vigilantes S01E10" tvg-logo="https://image.tmdb.org/t/p/w1280/u8X1atvFUs5wgkgVgvhp5RbLsTq.jpg" group-title="SERIES RETRO ¦ ANIMACIÓN",My Hero Academia: Vigilantes S01E10
+http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/191425.mkv
+#EXTINF:-1 tvg-name="My Hero Academia: Vigilantes S01E11" tvg-logo="https://image.tmdb.org/t/p/w1280/dqYJ1Nuap3Z73JvdebWhIJM38rz.jpg" group-title="SERIES RETRO ¦ ANIMACIÓN",My Hero Academia: Vigilantes S01E11
+http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/191426.mkv
+#EXTINF:-1 tvg-name="My Hero Academia: Vigilantes S01E12" tvg-logo="https://image.tmdb.org/t/p/w1280/qRBJuraXeqnuBAUpRWnxT1bTliw.jpg" group-title="SERIES RETRO ¦ ANIMACIÓN",My Hero Academia: Vigilantes S01E12
+http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/191427.mkv
+#EXTINF:-1 tvg-name="My Hero Academia: Vigilantes S01E13" tvg-logo="https://image.tmdb.org/t/p/w1280/cr24iejjmWRjcunpV3AYKceLOaS.jpg" group-title="SERIES RETRO ¦ ANIMACIÓN",My Hero Academia: Vigilantes S01E13
+http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/191428.mkv
 #EXTINF:-1 tvg-id="" tvg-name="The Last of Us S01 E01" tvg-logo="http://redworld.pro:8880/images/81d35fe3a602700660d8212c290a0b9a.jpg" group-title="⭐️ Series HBO ",The Last of Us S01 E01
 http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/500006.mp4
 #EXTINF:-1 tvg-id="" tvg-name="The Last of Us S01 E02" tvg-logo="http://redworld.pro:8880/images/5a1e692337b79f2d1bc28061495f5f9c.jpg" group-title="⭐️ Series HBO ",The Last of Us S01 E02
@@ -1729,3 +995,17 @@ http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/547997.mp4
 http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/547998.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Batman: El enmascarado S02 E10" tvg-logo="http://redworld.pro:8880/images/84dcd3bf2e5f6a44cea9b2ef27e00172.jpg" group-title="⭐️ Series Amazon ",Batman: El enmascarado S02 E10
 http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/547999.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BR | GLOBO EPTV SAO CARLOS SD" tvg-logo="http://www.vod-logo.net/photos/9b0b64972353986bb290b84f4525f1f7.png" group-title="BRASIL",BR | GLOBO EPTV SAO CARLOS SD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/236486.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BR | GLOBO INTER " tvg-logo="http://www.vod-logo.net/photos/9b0b64972353986bb290b84f4525f1f7.png" group-title="BRASIL",BR | GLOBO INTER 
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/236527.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BR | SPORTV 3 HD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/SporTV_3_logo_2011.png/1280px-SporTV_3_logo_2011.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="BRASIL",BR | SPORTV 3 HD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/236459.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="MOVISTAR SERIESMANIA HD" tvg-logo="https://www.andorratelecom.ad/documents/33347/2970868/21-m-seriesmania.png" group-title="MOVISTAR",MOVISTAR SERIESMANIA HD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/59536.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CA: Sportsnet New York HD" tvg-logo="https://img-cdn.curl.pk/channels_icon/97320602831.png" group-title="CANADÁ",CA: Sportsnet New York HD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/479287.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CA: Tsn 4 FHD" tvg-logo="https://img-cdn.curl.pk/channels_icon/38565592181.png" group-title="CANADÁ",CA: Tsn 4 FHD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/479318.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CA | SPORTS NET ONE HD" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/sportsnetone.png" group-title="CANADÁ",CA | SPORTS NET ONE HD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/479360.ts
