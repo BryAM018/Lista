@@ -176,9 +176,6 @@ http://15.204.246.24:8080/HBOHD/index.m3u8
 https://cdnbarinas.tvzamora.com/hbo2/index.m3u8
 #EXTINF:-1 tvg-id="HBO2LatinAmerica.us@HD" tvg-name="HBO 2 HD" tvg-logo="https://i.ibb.co/KV2tjc7/hbo2.png" group-title="LATINO",HBO 2 Latin America HD (720p)
 http://15.204.246.24:8080/HBO2HD/index.m3u8
-#EXTINF:-1 tvg-id="HBOFamilyLatinAmerica.us@HD" tvg-name="USA | HBO FAMILY" tvg-logo="http://apkip.tv/logos/USA/HBOFamily.us.png" group-title="USA",HBO Family Latin America HD (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://cdnbarinas.tvzamora.com/hbofamily/index.m3u8
 #EXTINF:-1 tvg-id="HBOFamilyLatinAmerica.us@SD" tvg-name="HBO FAMILY " tvg-logo="https://i.ibb.co/LRWCv9G/hbofam1.png" group-title="LATINO",HBO Family Latin America (720p) 
 http://15.204.246.24:8080/HBOFamilyHD/index.m3u8
 #EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us@SD" tvg-name="USA | HBO PLUS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/HBO_Plus.png" group-title="LATINO",HBO+ Latin America (1080p)
@@ -280,10 +277,8 @@ http://15.204.246.24:8080/SonyHD/index.m3u8
 http://190.93.224.42/SONY-CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us@SD" tvg-name="USA: SONY MOVIES" tvg-logo="https://s34792.pcdn.co//wp-content/uploads/2023/11/logo_sony-movies_white_v3.png" group-title="USA",Sony Movies Latin America (720p)
 http://15.204.246.24:8080/SonyMoviesHD/index.m3u8
-#EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@Panregional" tvg-name="STAR CHANNEL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="LATINO",Star Channel Latin America (1080p)
+#EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@Panregional" tvg-name="STAR CHANNEL" tvg-logo="https://seeklogo.com/images/S/star-channel-logo-21915A5369-seeklogo.com.png" group-title="LATINO",Star Channel Latin America (1080p)
 http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
-#EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@Panregional" tvg-name="STAR CHANNEL" tvg-logo="https://seeklogo.com/images/S/star-channel-logo-21915A5369-seeklogo.com.png" group-title="USA",Star Channel Latin America (1080p)
-https://cdnbarinas.tvzamora.com/starchannel/index.m3u8
 #EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Panregional" tvg-name="STUDIO UNIVERSAL HD" tvg-logo="https://cdn.mitvstatic.com/channels/fd8cde27-1fa8-46f4-a2ff-96436bbe6912_m.jpg" group-title="LATINO",Studio Universal Latin 
 http://15.204.246.24:8080/StudioUniversalHD/index.m3u8
 #EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Panregional" tvg-name="STUDIO UNIVERSAL" tvg-logo="https://i.ibb.co/jL5S1mw/STUDIO.png" group-title="USA",Studio Universal Latin America (1080p)
@@ -531,8 +526,6 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/680806.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/680807.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="a.e.mx" tvg-name="CINE | A&E NORTE" tvg-logo="https://brandslogos.com/wp-content/uploads/images/large/ae-logo.png" group-title="CINE PREMIUM",CINE | A&E NORTE
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/241996.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="cinecanal.mx" tvg-name="CINE | CINECANAL HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ea/Cinecanal_1995.png/revision/latest?cb=20191214040757&path-prefix=es" group-title="CINE PREMIUM",CINE | CINECANAL HD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/9494.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="SPORTS | NBCSN  CHICAGO" tvg-logo="https://images.seeklogo.com/logo-png/58/3/nbc-sports-logo-png_seeklogo-582047.png" group-title="USA SPORTS ⭐️",SPORTS | NBCSN  CHICAGO
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/218759.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="winsportsplus.co" tvg-name="CO | WIN SPORTS+ HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Win%2B_F%C3%BAtbol_logo.svg/800px-Win%2B_F%C3%BAtbol_logo.svg.png" group-title="COLOMBIA",CO | WIN SPORTS+ HD
@@ -543,8 +536,6 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/276162.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/619024.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="nick.jr.mx" tvg-name="INF | NICK JR HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/05/Nick_Jr.logo.png" group-title="INFANTILES",INF | NICK JR HD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/242022.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="INF | BOING HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/87/Boing_TV.png" group-title="INFANTILES",INF | BOING HD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/186608.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="IZZI | AZTECA 1 -2HRS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7d/Azteca_Uno.png" group-title="ZONA IZZI",IZZI | AZTECA 1 -2HRS
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/576508.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="IZZI | FOOD NETWORK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Food_Network_logo.svg/1200px-Food_Network_logo.svg.png" group-title="ZONA IZZI",IZZI | FOOD NETWORK
@@ -563,10 +554,6 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/238704.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/238714.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="SPORTS | CBS SPORTS NET" tvg-logo="http://147.135.16.159:72/cbs-sports-network-us.png" group-title="USA SPORTS ⭐️",SPORTS | CBS SPORTS NET
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/654956.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="SPORT KLUB 1" tvg-logo="http://www.vod-logo.net/photos/fbb9b2140865a9545fc8b0e62abc901d.png" group-title="ALL SPORTS",SPORT KLUB 1
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/62920.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT | Eleven Sports 6 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/ELEVEN_SPORTS.png/1200px-ELEVEN_SPORTS.png" group-title="ALL SPORTS",PT | Eleven Sports 6 HD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/47452.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: Sport TV HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon_api/a19c3293f80d9e4e49058c3c345d23be.png" group-title="PORTUGAL+",PT: Sport TV HD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/590088.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="SPORT TV 3" tvg-name="PT | Sport TV 3" tvg-logo="https://1.bp.blogspot.com/-5VEMXsL8q9Y/WT2FMruoncI/AAAAAAAAGhk/1RBFbRfw4m4CdlwfXpX1jxSkdYCu3w9XQCLcB/s1600/sport_tv_pt.png" group-title="ALL SPORTS",PT | Sport TV 3
@@ -585,8 +572,6 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/181215.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/177367.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="24/7 | LAS CHICAS SUPERPODEROSAS" tvg-logo="http://assets.stickpng.com/thumbs/59cfc96ed3b1936210a5ddde.png" group-title="24/7",24/7 | LAS CHICAS SUPERPODEROSAS
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/108055.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="24/7 | BOB ESPONJA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/92/Bob_esponja_logotipo.png" group-title="24/7",24/7 | BOB ESPONJA
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/169798.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="24/7 | DIGIMON" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/aa/247tv_bolivia.png" group-title="24/7",24/7 | DIGIMON
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/177328.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="USA | USA NETWORK" tvg-logo="http://apkip.tv/logos/USA/USANetwork.us.png" group-title="USA  ⭐️PREMIUM⭐️",USA | USA NETWORK
@@ -601,16 +586,6 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/164262.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/186631.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="azteca7.mx" tvg-name="MX | AZTECA 7 SD" tvg-logo="http://i.ibb.co/CJhfsQN/Azteca-7-2019-2.png" group-title="MÉXICO",MX | AZTECA 7 SD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/52965.ts
-#EXTINF:-1 tvg-name="Doctor Strange en el multiverso de la locura (2022)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1w3MlLZPqr2Pm5loQ9h2gJwenMr.jpg" group-title="MARVEL STUDIOS",Doctor Strange en el multiverso de la locura (2022)
-http://ltv.ddns.net:8080/movie/DEMO6444/DEMO64443/266763.mkv
-#EXTINF:-1 tvg-name="Thor Amor Y Trueno" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bnZUa8bCq2uz56Jv6Clpcjtvw0V.jpg" group-title="MARVEL STUDIOS",Thor Amor Y Trueno
-http://ltv.ddns.net:8080/movie/DEMO6444/DEMO64443/264444.mkv
-#EXTINF:-1 tvg-name="ALIEN ROMULUS24" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lP0cconRQqe6O4c6L2mVADDvFyt.jpg" group-title="PELÍCULAS EN 4K",ALIEN ROMULUS24
-http://ltv.ddns.net:8080/movie/DEMO6444/DEMO64443/285405.mkv
-#EXTINF:-1 tvg-name="Halloween: La maldición de Michael Myers (Halloween 6) (1995)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gZTdirlRJUAJz36ex46VF1kUrpJ.jpg" group-title="⚰️ CINE HALLOWEEN ⚰️",Halloween: La maldición de Michael Myers (Halloween 6) (1995)
-http://ltv.ddns.net:8080/movie/DEMO6444/DEMO64443/81246.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Mis Aventuras con Superman S01 E02" tvg-logo="http://redworld.pro:8880/images/706a2ff6b7e5bd838c72f44da89fb86d.jpg" group-title="⭐️ Series HBO ",Mis Aventuras con Superman S01 E02
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/500751.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Mis Aventuras con Superman S01 E03" tvg-logo="http://redworld.pro:8880/images/5cf667fd477e4d35f03ada43e8cb9654.jpg" group-title="⭐️ Series HBO ",Mis Aventuras con Superman S01 E03
 http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/500752.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Mis Aventuras con Superman S01 E04" tvg-logo="http://redworld.pro:8880/images/3ffe0df95b679c6c941f87e973686aa2.jpg" group-title="⭐️ Series HBO ",Mis Aventuras con Superman S01 E04
@@ -627,8 +602,6 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/236459.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/59536.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CA: Sportsnet New York HD" tvg-logo="https://img-cdn.curl.pk/channels_icon/97320602831.png" group-title="CANADÁ",CA: Sportsnet New York HD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/479287.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CA: Tsn 4 FHD" tvg-logo="https://img-cdn.curl.pk/channels_icon/38565592181.png" group-title="CANADÁ",CA: Tsn 4 FHD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/479318.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="IT: Sport Italia HD" tvg-logo="http://tvstar.live:8880/chimg/1202375449.png" group-title="ITALIA",IT: Sport Italia HD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/215444.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="IT | RAI SPORT 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Rai_Sport_2_Logo_2010.svg/langfr-300px-Rai_Sport_2_Logo_2010.svg.png" group-title="ITALIA",IT | RAI SPORT 1
@@ -637,14 +610,22 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/215441.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/590076.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: Eleven Sports 1 FHD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/90929690281.png" group-title="PORTUGAL+",PT: Eleven Sports 1 FHD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/590113.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: Eleven Sports 4 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/55246952831.png" group-title="PORTUGAL+",PT: Eleven Sports 4 HD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/590120.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: Eleven Sports 5 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/80858478501.png" group-title="PORTUGAL+",PT: Eleven Sports 5 HD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/590123.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: W Sport FHD" tvg-logo="https://www.w-sport.com/wp-content/uploads/2022/09/logo2nd.svg" group-title="PORTUGAL+",PT: W Sport FHD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/590145.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CA | SPORTS NET 360" tvg-logo="https://i.imgur.com/JV8OHgO.png" group-title="CANADÁ",CA | SPORTS NET 360
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/479359.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="DEP | PREMIERE 1" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/thumb/a/a2/Logo_Premiere_FC_2018.png/1200px-Logo_Premiere_FC_2018.png" group-title="DEPORTES",DEP | PREMIERE 1
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/56720.ts
+#EXTINF:-1 tvg-id="" tvg-name="12 | STAR + (STAR+ 01)" tvg-logo="http://ltv.ddns.net:8080/images/b74efa8e-5cf9-4dd3-9b5a-c45ff6861150.jpg" group-title="⚽ EVENTOS DISNEY+",12 | STAR + (STAR+ 01)
+http://ltv.ddns.net:8080/DEMO6444/DEMO64443/116319
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Kung Fu Panda: Las vacaciones" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/t026TzCUZfnWSmlMAs013TlmOw6.jpg" group-title="ANIMACIÓN DUAL AUDIO",Kung Fu Panda: Las vacaciones
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/227063.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Kung Fu Panda 3" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/t11f8palNbICK9Ip5QLrUfhLJYq.jpg" group-title="ANIMACIÓN DUAL AUDIO",Kung Fu Panda 3
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/227062.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Amor de gata" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3QJ4yVmSxuLQX8vHW4elcqUa1T8.jpg" group-title="ANIME DUAL AUDIO",Amor de gata
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/224425.mp4
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sonic 3: La película" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3aDWCRXLYOCuxjrjiPfLd79tcI6.jpg" group-title="ESTRENOS 2025",Sonic 3: La película
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/578068.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Nosferatu" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jivUhECegXI3OYtPVflWoIDtENt.jpg" group-title="ESTRENOS 2025",Nosferatu
@@ -1039,5 +1020,3 @@ http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/547997.mp4
 http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/547998.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Batman: El enmascarado S02 E10" tvg-logo="http://redworld.pro:8880/images/84dcd3bf2e5f6a44cea9b2ef27e00172.jpg" group-title="⭐️ Series Amazon ",Batman: El enmascarado S02 E10
 http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/547999.mp4
-#EXTINF:-1 tvg-id="" tvg-name="12 | STAR + (STAR+ 01)" tvg-logo="http://ltv.ddns.net:8080/images/b74efa8e-5cf9-4dd3-9b5a-c45ff6861150.jpg" group-title="⚽ EVENTOS DISNEY+",12 | STAR + (STAR+ 01)
-http://ltv.ddns.net:8080/DEMO6444/DEMO64443/116319
