@@ -1,16 +1,13 @@
 #EXTM3U 
 #EXT-X-SESSION-DATA:DATA-ID="com.xui.1_8_1r10"
-#EXTINF:-1 tvg-id="CinemaxLatinAmerica.us@HD" tvg-name="US | CINEMAX " tvg-logo="https://static.epg.best/us/Cinemax.us.png" group-title="LATINO",Cinemax Latin America HD (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://cdnbarinas.tvzamora.com/cinemax/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="13 Cultura | CL" tvg-logo="https://cdn.m3u.cl/logo/1193_13_Cultura.png" group-title="→ GEO CHILE",13 Cultura 
+#EXTINF:-1 tvg-id="13T.cl@SD" tvg-name="CL | 13 TELESERIES" tvg-logo="https://i.imgur.com/csBNi2L.png" group-title="CHILE",13 Teleseries (720p)
+https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="13 Cultura | CL" tvg-logo="https://cdn.m3u.cl/logo/1193_13_Cultura.png" group-title="CHILE",13 Cultura 
 https://redirector.dps.live/hls/13cultura/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="CL• 13 FESTIVAL (HD)" tvg-logo="https://i.postimg.cc/YCnWrsrF/13P.png" group-title="CHILE",13 FESTIVAL (HD)
 https://redirector.dps.live/hls/13festival/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="CL• 13 TELESERIES (HD)" tvg-logo="https://i.postimg.cc/GhnPVVth/13t.png" group-title="CHILE",13 TELESERIES (HD)
 https://redirector.dps.live/hls/13t/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="13T.cl@SD" tvg-name="CL | 13 TELESERIES" tvg-logo="https://i.imgur.com/csBNi2L.png" group-title="CHILE",13 Teleseries (720p)
-https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="13 Pop | CL" tvg-logo="https://cdn.m3u.cl/logo/1033_13_Pop.png" group-title="CHILE",13 Pop 
 https://redirector.dps.live/hls/13pop/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="13 Viajes | CL" tvg-logo="https://cdn.m3u.cl/logo/1684_13_Viajes.png" group-title="CHILE",13 Viajes 
@@ -23,13 +20,11 @@ https://amc-amcespanol-1-us.plex.wurl.tv/playlist.m3u8
 https://live.gideo.video/americateve2/master.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us@HD" tvg-name="Animal Planet" tvg-logo="https://i.ibb.co/JqYBgn5/lgit878888.png" group-title="LATINO",Animal Planet Latin America HD (720p)
 http://15.204.246.24:8080/AnimalPlanetHD/index.m3u8
-#EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us@HD" tvg-name="CUL | ANIMAL PLANET " tvg-logo="https://static.epg.best/us/AnimalPlanet.us.png" group-title="LATINO",Animal Planet Latin America HD (1080p)
-https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8
 #EXTINF:-1 tvg-id="Antena3Internacional.es@SD" tvg-name="EN | ANTENA 3 INTERNACIONAL" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a8/Antena_3_Internacional_2025.svg/revision/latest/scale-to-width-down/200?cb=20250128143714" group-title="ENTRETENIMIENTO",Antena 3 Internacional (1080p)
 http://138.59.177.78:9999/play/a08q/index.m3u8
 #EXTINF:-1 tvg-id="AntofagastaTV.cl@SD" tvg-name="ANTOFAGASTA TV" tvg-logo="https://i.imgur.com/XIQr0fs.png" group-title="CHILE",Antofagasta TV (ATV)
 https://unlimited6-cl.dps.live/atv/atv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Antofagasta TV | CL" tvg-logo="https://cdn.m3u.cl/logo/71_Antofagasta_TV.png" group-title="→ GEO CHILE",Antofagasta TV 
+#EXTINF:-1 tvg-id="" tvg-name="Antofagasta TV | CL" tvg-logo="https://cdn.m3u.cl/logo/71_Antofagasta_TV.png" group-title="CHILE",Antofagasta TV 
 https://unlimited1-cl-isp.dps.live/atv/atv.smil/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="AXNLatinAmerica.us@Andes" tvg-name="LA: AXN" tvg-logo="https://docdog.top/logo/countries/latino/axn.png" group-title="LATINO",AxN Latin America Andes 
 http://15.204.246.24:8080/AXNHD/index.m3u8
@@ -43,6 +38,26 @@ http://45.167.1.138:8000/play/a04s
 https://streaming.onnethn.com/Bandamax/index.m3u8
 #EXTINF:-1 tvg-id="beINSPORTSXTRA.us@SD" tvg-name="beIN SPORTS XTRA 1" tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="USA",beIN SPORTS XTRA (1080p)
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra1.qa@SD",beIN Sports Xtra 1 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra2.qa@SD",beIN Sports Xtra 2 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports1.qa@France",beIN Sports 1 France (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsEnglish1.qa@SD",beIN Sports English 1 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports4.qa@MENA",beIN Sports 4 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports5.qa@MENA",beIN Sports 5 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports6.qa@MENA",beIN Sports 6 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports7.qa@MENA",beIN Sports 7 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports8.qa@MENA",beIN Sports 8 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports9.qa@MENA",beIN Sports 9 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8
 #EXTINF:-1 tvg-id="Canal10.sv@SD" tvg-name="SV | CANAL 10" tvg-logo="http://redworld.pro:8880/images/cd6a352a8383b27243e5422bc15abc7f.png" group-title="El Salvador",Canal 10 (1080p)
 http://186.33.57.100:8000/play/a1xa/index.m3u8
 #EXTINF:-1 tvg-id="Canal11.hn@SD" tvg-name="HN | CANAL 11" tvg-logo="https://www.lyngsat.com/logo/tv/cc/canal_11_hn.png" group-title="HONDURAS",Canal 11 (1080p) [Not 24/7]
@@ -57,17 +72,15 @@ https://k20.usastreams.com:8081/tvsur/index.m3u8
 https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="Canal26.mx@SD" tvg-name="Canal 26 Aguascalientes" tvg-logo="https://pbs.twimg.com/profile_images/1580594591933370368/QMSaUePL_400x400.jpg" group-title="MEXICO",Canal 26
 https://5fe2654d6127d.streamlock.net:443/telemetrika3/_definst_/videotelemetrika3/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalOnce.mx@HD" tvg-name="MX | CANAL ONCE FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/16/Antiguo_logo_de_Canal_Once_%28once_TV%29.png" group-title="MEXICO",Canal Once (1080p)
+#EXTINF:-1 tvg-id="CanalOnce.mx@HD" tvg-name="MX | CANAL ONCE " tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/16/Antiguo_logo_de_Canal_Once_%28once_TV%29.png" group-title="MEXICO",Canal Once (1080p)
 https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalCatorce.do@SD" tvg-name="Canal Catorce (720p)" tvg-logo="https://i.imgur.com/iKLGBbA.png" group-title="REP. DOMINICANA",Canal Catorce (1080p)
 https://stream.haislin.com/14tv/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-name="LA: CARACOL" tvg-logo="https://docdog.top/logo/countries/latino/caracol.png" group-title="LATINO",Caracol HD
-http://181.78.21.38:8000/play/a0b5/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD"  tvg-name="CO | CARACOL " tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/49/Caracol_2010.png/revision/latest?cb=20200209130634&path-prefix=es" group-title="COLOMBIA",CO | CARACOL HD
 http://181.78.17.228:8081/CARACOL-HD/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-name="CO | CARACOL" tvg-logo="http://redworld.pro:8880/images/9cf64731edc6d4c3323718c6eb8138cd.png" group-title="COLOMBIA",Caracol TV
 http://181.78.8.199:8000/play/a0jz/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-name="CO | CARACOL OP01" tvg-logo="http://ltv.ddns.net:8080/images/caracol.png" group-title="COLOMBIA",Caracol 
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-name="CO | CARACOL 01" tvg-logo="http://ltv.ddns.net:8080/images/caracol.png" group-title="COLOMBIA",Caracol 
 https://tinyurl.com/COLcanalcaracol
 #EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-name="CO | CARACOL HD" tvg-logo="https://i.postimg.cc/N0JB6HBv/CARACOL-HD.png" group-title="COLOMBIA",Caracol TV (1080p)
 http://181.205.130.194:4000/play/a0dz
@@ -85,7 +98,7 @@ https://stream1.bitred.cl/nuestra-tele/index.m3u8
 https://rcntv-rcnmas-1-us.plex.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RCNMas.co@SD"tvg-name="CO | RCN MÁS" tvg-logo="https://images.fubo.tv/station_logos/RCN-Mas_m.png" group-title="COLOMBIA",RCN Mas (1080p)
 http://45.226.205.96:48000/play/a0af/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="RCN Mas" tvg-logo="https://i.imgur.com/MJzuRAN.png" group-title="→ ARGENTINA ←",RCN Mas
+#EXTINF:-1 tvg-id="" tvg-name="RCN Mas" tvg-logo="https://i.imgur.com/MJzuRAN.png" group-title="ARGENTINA",RCN Mas
 https://rcntv-rcnmas-1-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RCNNovelas.co@SD" tvg-name="CO | RCN Novelas " tvg-logo="https://i.ibb.co/dW0RXN7/rcnnovelas.png" group-title="COLOMBIA",RCN Novelas (1080p)
 https://stream1.bitred.cl/rcn-novelas/index.m3u8
@@ -97,10 +110,8 @@ https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3
 https://amg00803-amg00803c3-rakuten-us-5347.playouts.now.amagi.tv/playlist/amg00803-cnnfastinternational-cnnesponal-rakutenus/playlist.m3u8?ads_amagi_channel=948&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=com.rakuten.tv&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_classification=0&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_env=prod&ads_gam_correlator=&ads_gdpr_consent=&ads_market=es&ads_os_language=&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_ppid=&ads_rtv_content_id=6425&ads_rtv_content_language=spa&ads_rtvid=271859&ads_streaming_id=202642fd-27a1-4aff-88ee-7186acd464d4&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_uxloc=&ads_user_type=visitor
 #EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us@Panregional" tvg-name="USA | COMEDY CENTRAL" tvg-logo="http://apkip.tv/logos/USA/ComedyCentral.us.png" group-title="USA",Comedy Central Latin America (1080p)
 http://15.204.246.24:8080/ComedyCentralHD/index.m3u8
-#EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us@Panregional" tvg-name=" COMEDY CENTRAL " tvg-logo="https://1.bp.blogspot.com/-EGNc3XiW2mg/Xaoka4Z2TQI/AAAAAAAAAWU/WzeyBpAFtHw2hkqTpQi6FZCazB0eVIlHACLcBGAsYHQ/s200/7.png" group-title="LATINO",Comedy Central Latin
+#EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us@Panregional" tvg-name="COMEDY CENTRAL " tvg-logo="http://ltv.ddns.net:8080/images/45383785-db59-475f-aa82-1735b7d5c9db.jpg" group-title="LATINO",Comedy Central Latin
 http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
-#EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us@Panregional" tvg-name="ET | Comedy Central" tvg-logo="https://static.epg.best/us/ComedyCentral.us.png" group-title="USA",Comedy Central Latin America
-https://cdnbarinas.tvzamora.com/comedy_central/index.m3u8
 #EXTINF:-1 tvg-id="CostaRicaChannel.cr@SD" tvg-name="CR | Costa Rica Channel" tvg-logo="https://i.imgur.com/N4pFVVF.png" group-title="COSTA RICA",Costa Rica Channel 
 https://video0.rogohosting.com:19360/8006/8006.m3u8
 #EXTINF:-1 tvg-id="DHE.us@SD" tvg-name="DHE " tvg-logo="https://iconape.com/wp-content/png_logo_vector/canal-dhe-logo.png" group-title="USA",DHE
@@ -115,8 +126,6 @@ http://15.204.246.24:8080/DisneyHD/index.m3u8
 http://45.171.108.253:8888/DISNEY_CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@South" tvg-name="DISNEY JR" tvg-logo="http://i.ibb.co/56XMCnL/640px-Disney-Junior-svg.png" group-title="LATINO",Disney Jr. Latin America South
 http://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
-#EXTINF:-1 tvg-id="DiscoveryChannelLatinAmerica.us@Panregional" tvg-name="CUL | DISCOVERY CHANNEL " tvg-logo="https://static.epg.best/us/DiscoveryChannel.us.png" group-title="LATINO",Discovery Channel Latin America (1080p)
-https://cdnbarinas.tvzamora.com/discoverychannel/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Brazil" tvg-name="DISCOVERY KIDS" tvg-logo="http://www.vod-logo.net/photos/c40c90b70cb4b37748d0405639401686.jpg" group-title="LATINO",Discovery Kids Latin America Brazil (720p)
 http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryWorld.us@LatinAmerica" tvg-name="Discovery World " tvg-logo="https://i.ibb.co/D9TxF6V/discworsd.png" group-title="LATINO",Discovery World Brazil (720p)
@@ -127,14 +136,12 @@ https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
 #EXTINF:-1 tvg-id="Ecuavisa.ec@Guayaquil" tvg-name="Ecuavisa [Gquil]"  tvg-logo="https://i.ibb.co/xDQ0sKg/ecuavisa.png" group-title="ECUADOR",Ecuavisa Guayaquil
 https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8
-#EXTINF:-1 tvg-id="Ecuavisa.ec@Quito" tvg-id="ecuavisa.ec" tvg-name="EC | ECUAVISA QUITO HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f2/Ecuavisa_Logo_2019.png" group-title="ECUADOR",Ecuavisa (1080p)
+#EXTINF:-1 tvg-id="Ecuavisa.ec@Quito" tvg-id="ecuavisa.ec" tvg-name="EC | ECUAVISA QUITO " tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f2/Ecuavisa_Logo_2019.png" group-title="ECUADOR",Ecuavisa (1080p)
 http://186.33.57.100:8000/play/a2cl/index.m3u8
 #EXTINF:-1 tvg-id="ElGourmet.ar@South" tvg-name="EN | EL GOURMET " tvg-logo="https://i.ibb.co/gVTnyDm/GOUE.png" group-title="ARGENTINA",El Gourmet South (1080p)
 https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
 #EXTINF:-1 tvg-id="ElNueve.ar@SD" tvg-name="ARG | El Nueve" tvg-logo="https://i.imgur.com/cJHP7bU.png" group-title="ARGENTINA",El Nueve 
 http://15.204.246.24:8080/elnueveHD/index.m3u8
-#EXTINF:-1 tvg-id="ElTreceInternacionalLatinAmerica.ar@SD" tvg-name="AR | EL TRECE" tvg-logo="https://static.epg.best/ar/El13.ar.png" group-title="ARGENTINA",El Trece Internacional Latin America (1080p)
-https://cdnbarinas.tvzamora.com/eltrece/index.m3u8
 #EXTINF:-1 tvg-id="EnerGeek.cl@HD" tvg-name="EnerGeek (720p)" tvg-logo="https://cdn.energeek.cl/logos/Marca-512.png" group-title="CHILE",EnerGeek (1080p)
 https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=IPTVgh26
 #EXTINF:-1 tvg-id="" tvg-name="EnerGeek FAN | CL" tvg-logo="https://cdn.m3u.cl/logo/1112_EnerGeek_FAN.png" group-title="CHILE",EnerGeek FAN 
@@ -167,39 +174,33 @@ http://186.33.57.100:8000/play/a2r5/index.m3u8
 http://186.33.57.100:8000/play/a1t9/index.m3u8
 #EXTINF:-1 tvg-id="FUTV.cr@SD" tvg-name="CR | FUTV" tvg-logo="https://ticourbano.com/wp-content/uploads/2020/01/FUTV-Costa-Rica-2020.jpg" group-title="COSTA RICA",FUTV (720p)
 http://186.33.57.100:8000/play/a179/index.m3u8
-#EXTINF:-1 tvg-id="FXLatinAmerica.us@Panregional" tvg-name="EN | FX "  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="USA",FX Latin America 
+#EXTINF:-1 tvg-id="FXLatinAmerica.us@Panregional" tvg-name="EN | FX " tvg-logo="https://www.seekpng.com/png/full/302-3027403_fx-logo-fx-logo-white-png.png" group-title="LATINO",FX Latin America 
 http://15.204.246.24:8080/FXHD/index.m3u8
-#EXTINF:-1 tvg-id="HBOLatinAmerica.us@SD" tvg-name="HBO " tvg-logo="https://assets.stickpng.com/images/6132214100feb70004beb7ca.png" group-title="USA",HBO Latin America (720p)
+#EXTINF:-1 tvg-id="HBOLatinAmerica.us@SD" tvg-name="HBO " tvg-logo="https://assets.stickpng.com/images/6132214100feb70004beb7ca.png" group-title="LATINO",HBO Latin America (720p)
 http://15.204.246.24:8080/HBOHD/index.m3u8
 #EXTINF:-1 tvg-id="HBO2LatinAmerica.us@HD" tvg-name="CINE US | HBO 2" tvg-logo="https://static.epg.best/br/HBO2.br.png" group-title="USA",HBO 2 Latin America HD (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 https://cdnbarinas.tvzamora.com/hbo2/index.m3u8
 #EXTINF:-1 tvg-id="HBO2LatinAmerica.us@HD" tvg-name="HBO 2 HD" tvg-logo="https://i.ibb.co/KV2tjc7/hbo2.png" group-title="LATINO",HBO 2 Latin America HD (720p)
 http://15.204.246.24:8080/HBO2HD/index.m3u8
 #EXTINF:-1 tvg-id="HBOFamilyLatinAmerica.us@SD" tvg-name="HBO FAMILY " tvg-logo="https://i.ibb.co/LRWCv9G/hbofam1.png" group-title="LATINO",HBO Family Latin America (720p) 
 http://15.204.246.24:8080/HBOFamilyHD/index.m3u8
 #EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us@SD" tvg-name="USA | HBO PLUS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/HBO_Plus.png" group-title="LATINO",HBO+ Latin America (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 https://cdnbarinas.tvzamora.com/hbomas/index.m3u8
 #EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us@SD" tvg-name="HBO PLUS" tvg-logo="https://i.ibb.co/HVFhb7C/hbo-3.png" group-title="USA",HBO+ Latin America (720p) 
 http://15.204.246.24:8080/HBOPlusHD/index.m3u8
 #EXTINF:-1 tvg-id="HBOPopLatinAmerica.us@SD" tvg-name="CINE | HBO POP" tvg-logo="https://i.ibb.co/nmPF9J3/hbopop2.png" group-title="LATINO",HBO Pop Latin America (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 https://cdnbarinas.tvzamora.com/hbopop/index.m3u8
 #EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="HBO XTREME (HD)" tvg-logo="http://puntoz.net/LOGOS/hboxtreamb.png" group-title="LATINO",HBO Xtreme Latin America (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8
 #EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="CINE | HBO XTREME " tvg-logo="https://i.postimg.cc/q7SD1rYX/HBO-XTREME-HD.png" group-title="LATINO",HBO Xtreme Latin America (1080p) [Geo-blocked]
 http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8
-#EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="CINE - HBO Xtreme (1080)" tvg-logo="https://1.bp.blogspot.com/-SZ8DsKx6WHk/XkN9AsoXzII/AAAAAAAABWQ/Yxqzc1Ds71kYuQgf7xYBuX7bp0Ajj2pKgCLcBGAsYHQ/s200/66.png" group-title="USA",HBO Xtreme Latin America
+#EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="CINE- HBO Xtreme (1080)" tvg-logo="http://ltv.ddns.net:8080/images/f2bdba7d-a11e-4305-b5b7-a8e4fd140697.jpg" group-title="USA",HBO Xtreme Latin America
 http://181.78.61.202:8000/play/a02a
-#EXTINF:-1 tvg-id="HGTVLatinAmerica.us@Panregional" tvg-name="USA | HGTV" tvg-logo="http://apkip.tv/logos/USA/HGTV.us.png" group-title="USA",HGTV Latin America (1080p)
-https://cdnbarinas.tvzamora.com/hgtv/index.m3u8
 #EXTINF:-1 tvg-id="HistoryLatinAmerica.us@Panregional" tvg-name="HISTORY " tvg-logo="http://apkip.tv/logos/USA/History.us.png" group-title="USA",History Latin America 
 http://15.204.246.24:8080/HistoryHD/index.m3u8
-#EXTINF:-1 tvg-id="HistoryLatinAmerica.us@Panregional" tvg-name="History Channel HD | MX" tvg-logo="https://i.ibb.co/wgfpK2W/3245325437656876ty.png" group-title="LATINO",History Latin America (1080p)
+#EXTINF:-1 tvg-id="HistoryLatinAmerica.us@Panregional" tvg-name="History Channel HD " tvg-logo="https://i.ibb.co/wgfpK2W/3245325437656876ty.png" group-title="LATINO",History Latin America (1080p)
 http://190.93.224.42/HISTORY/index.m3u8
-#EXTINF:-1 tvg-id="History2LatinAmerica.us@Panregional" tvg-name="CUL | HISTORY 2 HD" tvg-logo="http://redworld.pro:8880/images/f9038ee8520c9eef7f168d1877caac8b.png" group-title="LATINO",History 2 Latin America (1080p)
+#EXTINF:-1 tvg-id="History2LatinAmerica.us@Panregional" tvg-name="CUL | HISTORY 2 " tvg-logo="http://redworld.pro:8880/images/f9038ee8520c9eef7f168d1877caac8b.png" group-title="LATINO",History 2 Latin America (1080p)
 http://181.225.190.242:8000/play/a023
 #EXTINF:-1 tvg-id="IslitaTV.cl@SD" tvg-name="Islita TV (1080p)" tvg-logo="https://i.imgur.com/YGLbCeC.png" group-title="CHILE",Islita TV (1080p)
 https://tv.arkeo.cl:1936/unetev/unetev/playlist.m3u8
@@ -207,7 +208,7 @@ https://tv.arkeo.cl:1936/unetev/unetev/playlist.m3u8
 http://45.70.201.81:8000/play/a019/index.m3u8
 #EXTINF:-1 tvg-id="KTVSport.kw@SD" tvg-name="KSA Sports 1" tvg-logo="https://i.imgur.com/R1hGX1d.png" group-title="DEPORTES",KTV Sport (1080p)
 https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="L1.pe@SD" tvg-name="PE | L1 OP1 - (Ex Liga 1)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG1HgNv5Y27wtO0u-5c-rXNtH7dxAZ_8KGLw&usqp=CAU" group-title="PERU",L1 (1080p)
+#EXTINF:-1 tvg-id="L1.pe@SD" tvg-name="PE | L1 - (Ex Liga 1)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG1HgNv5Y27wtO0u-5c-rXNtH7dxAZ_8KGLw&usqp=CAU" group-title="PERU",L1 (1080p)
 http://186.33.57.100:8000/play/a2hh/index.m3u8
 #EXTINF:-1 tvg-id="L1Max.pe@SD" tvg-name="PE | L1MAX " tvg-logo="http://ltv.ddns.net:8080/images/L1MAX.png" group-title="PERU",L1 Max (1080p)
 http://186.33.57.100:8000/play/a2lc/index.m3u8
@@ -227,7 +228,7 @@ https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
 https://unlimited2-cl-isp.dps.live/mega/mega.smil/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="Mega.cl@SD" tvg-name="CL | MEGA" tvg-logo="https://i.imgur.com/2OL8sHD.png" group-title="CHILE",Mega (1080p)
 http://186.33.57.100:8000/play/a1h4/index.m3u8
-#EXTINF:-1 tvg-id="Mega2.cl@SD" tvg-name="CL| MEGA 2 HD" tvg-logo="http://redworld.pro:8880/images/e01d921297fdc4476e65a6ec8af447c8.png" group-title="CHILE",Mega 2 
+#EXTINF:-1 tvg-id="Mega2.cl@SD" tvg-name="CL| MEGA 2 " tvg-logo="http://redworld.pro:8880/images/e01d921297fdc4476e65a6ec8af447c8.png" group-title="CHILE",Mega 2 
 http://15.204.196.147:22880/MEGA2-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
 #EXTINF:-1 tvg-id="MegaFiccion.cl@SD",Mega Ficcion (1080p)
 http://15.204.196.147:22880/MEGAFICCION-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
@@ -265,21 +266,25 @@ http://15.204.246.24:8080/PasionesHD/index.m3u8
 https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
 #EXTINF:-1 tvg-id="RedPlus.co@SD" tvg-name="COL-Red+ " tvg-logo="https://i.imgur.com/kuqkTMC.png" group-title="COLOMBIA",Red+ (1080p)
 https://inforedvos.lcdn.claro.net.co/Content/HLS_HLS_DIR/Live/channel(REDMASHDWEB)/master.m3u8
-#EXTINF:-1 tvg-id="RedUno.bo@SantaCruz" tvg-name="BO | RED UNO" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a3/RedUNObolivia2022.png/revision/latest/scale-to-width-down/250?cb=20221211200709&path-prefix=es" group-title="BOLIVIA",Red Uno (1080p)
+#EXTINF:-1 tvg-id="RedUno.bo@SantaCruz" tvg-name="BO | RED UNO" tvg-logo="https://i.ibb.co/9WcrNSg/RED-UNO.png" group-title="BOLIVIA",Red Uno (1080p)
 http://186.33.57.100:8000/play/a2h3/index.m3u8
-#EXTINF:-1 tvg-id="RCGTV.mx@SD" tvg-name="COA: RCG TV (1080p)" tvg-logo="https://i.imgur.com/kYtAR26.png" group-title="MEXICO",RCG TV (1080p)
+#EXTINF:-1 tvg-id="RCGTV.mx@SD" tvg-name="RCG TV (1080p)" tvg-logo="https://i.imgur.com/kYtAR26.png" group-title="MEXICO",RCG TV (1080p)
 https://video1.getstreamhosting.com:1936/8172/8172/playlist.m3u8
 #EXTINF:-1 tvg-id="SBTNacional.br@SD" tvg-name="SBT " tvg-logo="https://logonoid.com/images/sbt-logo.png" group-title="BRASIL",SBT Nacional (720p)
 https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8
+#EXTINF:-1 tvg-id="SimavisionCanal18.do@SD" tvg-name="Sima Vision TV " tvg-logo="https://i.imgur.com/io9o30K.jpg" group-title="REP. DOMINICANA",Simavision Canal 18 (1080p)
+https://stream1.28tv.online/Simavision/index.m3u8
 #EXTINF:-1 tvg-id="SonyChannelAndes.us@SD" tvg-name="SONY " tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" group-title="USA",Sony Channel
 http://15.204.246.24:8080/SonyHD/index.m3u8
-#EXTINF:-1 tvg-id="SonyChannelAndes.us@SD" tvg-name="CINE | SONY" tvg-logo="https://1.bp.blogspot.com/-Ess4VrXYpAQ/XatGnkceQRI/AAAAAAAAAbc/OqfYrJcB2UcrnplBlalhQncSDVbKkP2fwCLcBGAsYHQ/s200/41.png" group-title="LATINO",Sony Channel Andes (1080p)
+#EXTINF:-1 tvg-id="SonyChannelAndes.us@SD" tvg-name="CINE | SONY" tvg-logo="http://ltv.ddns.net:8080/images/ba42f44f-5b81-4144-a901-dc5e478ee886.jpg" group-title="LATINO",Sony Channel Andes (1080p)
 http://190.93.224.42/SONY-CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us@SD" tvg-name="USA: SONY MOVIES" tvg-logo="https://s34792.pcdn.co//wp-content/uploads/2023/11/logo_sony-movies_white_v3.png" group-title="USA",Sony Movies Latin America (720p)
 http://15.204.246.24:8080/SonyMoviesHD/index.m3u8
+#EXTINF:-1 tvg-id="SportitaliaSolocalcio.it@SD" tvg-name="|IT| SPORTITALIA CALCIO" tvg-logo="https://raw.githubusercontent.com/maginetweb-arch/TVITALIA/refs/heads/main/TVL/sportitalia.png" group-title="ITALIA",Sportitalia Solocalcio (1080p)
+https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@Panregional" tvg-name="STAR CHANNEL" tvg-logo="https://seeklogo.com/images/S/star-channel-logo-21915A5369-seeklogo.com.png" group-title="LATINO",Star Channel Latin America (1080p)
 http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
-#EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Panregional" tvg-name="STUDIO UNIVERSAL HD" tvg-logo="https://cdn.mitvstatic.com/channels/fd8cde27-1fa8-46f4-a2ff-96436bbe6912_m.jpg" group-title="LATINO",Studio Universal Latin 
+#EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Panregional" tvg-name="STUDIO UNIVERSAL " tvg-logo="https://cdn.mitvstatic.com/channels/fd8cde27-1fa8-46f4-a2ff-96436bbe6912_m.jpg" group-title="LATINO",Studio Universal Latin 
 http://15.204.246.24:8080/StudioUniversalHD/index.m3u8
 #EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Panregional" tvg-name="STUDIO UNIVERSAL" tvg-logo="https://i.ibb.co/jL5S1mw/STUDIO.png" group-title="USA",Studio Universal Latin America (1080p)
 http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8
@@ -289,7 +294,7 @@ https://streaming.onnethn.com/TCM_HD/playlist.m3u8
 https://tinyurl.com/COLtcm
 #EXTINF:-1 tvg-id="CanalTDC.ar@SD" tvg-name="TDC TV Santa Fe" tvg-logo="https://i.imgur.com/nPG38B2.png" group-title="Argentina",Canal TDC
 https://tdcserver.com:19360/tdconlione-2/tdconlione-2.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="TeleAntillas.do@SD" tvg-name="RD | TELE ANTILLAS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/95/Teleantillas2004vertical.svg/revision/latest/scale-to-width-down/1200?cb=20210516223621&path-prefix=es" group-title="REP. DOMINICANA",Tele Antillas (1080p)
+#EXTINF:-1 tvg-id="TeleAntillas.do@SD" tvg-name="RD | TELE ANTILLAS" tvg-logo="https://i.imgur.com/G1pJZkC.png" group-title="REP. DOMINICANA",Tele Antillas (1080p)
 http://45.171.108.253:8888/TELEANTILLAS/index.m3u8
 #EXTINF:-1 tvg-id="TeleFormula.mx@SD" tvg-name="MX Teleformula" tvg-logo="https://i.imgur.com/y0a0xwY.png" group-title="MEXICO",TeleFórmula (720p)
 https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
@@ -307,8 +312,6 @@ https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae04
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
 #EXTINF:-1 tvg-id="Telemundo.us@WKAQTV" tvg-name="PR | TELEMUNDO" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7a/WKAQ_Logo_Telemundo_%282018-presente%29.png/revision/latest/scale-to-width-down/200?cb=20200308213727&path-prefix=es" group-title="USA",Telemundo WKAQ-TV
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master_1080.m3u8
-#EXTINF:-1 tvg-id="TelemundoInternacional.us@South" tvg-name="LAT | TELEMUNDO INTERNACIONAL SD" tvg-logo="http://vignette.wikia.nocookie.net/logopedia/images/9/9a/TelemundoInt2018.png" group-title="USA",Telemundo Internacional (1080p)
-https://cdnbarinas.tvzamora.com/telemundo/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Noticias Telemundo Ahora" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3000005RS_20260421T142020SQUARE.png" group-title="USA",Telemundo Noticias Ahora (1080p)
 https://xumo-xumoent-ch827-uj0ch.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="Teletica7.cr@SD" tvg-name="CR | Teletica 7 " tvg-logo="http://redworld.pro:8880/images/aa7753b36872cd299835880f126002d8.png" group-title="COSTA RICA",Teletica 7 (720p)
@@ -319,33 +322,27 @@ http://190.61.101.11:7050/play/a07t/index.m3u8
 https://live.11-cdn.com/TeleOnce/3fc63fe00050c646635f16b071cd33e2.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Telepacifico.co@SD" tvg-name="CO | Telepacifico HD" tvg-logo="https://i.postimg.cc/yd7fWhVK/TELEFACIFICO-HD.png" group-title="COLOMBIA",Telepacifico (1080p)
 https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC021/040/playlist.m3u8
-#EXTINF:-1 tvg-id="ThemaTelevision.cl@SD" tvg-name="CL: Thema TV (La Serena)" tvg-logo="https://media.cms-mspress.com/tenant/64d40e70a65312e85f6da676/mediaLibrary/photo/ce0adbb3-7586-44a8-a49d-ca56b34f3575-extra-large-standard-q100.webp" group-title="CHILE",Thema Televisión (La Serena)
+#EXTINF:-1 tvg-id="ThemaTelevision.cl@SD" tvg-name="CL: Thema TV (La Serena)" tvg-logo="https://cdn.m3u.cl/logo/326_ThemaTV.png" group-title="CHILE",Thema Televisión (La Serena)
 https://unlimited1-us.dps.live/thema/thema.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TigoSports.bo@SD" tvg-name="BO | TIGO SPORTS 1" tvg-logo="https://play-lh.googleusercontent.com/ATDzhvgLEh3EvWctHOUoyuvkNU-NgisI8mTTCmzJEvnfsuOVtFGOqLH0MrK2B2DyhZvT" group-title="BOLIVIA",Tigo Sports (1080p)
+#EXTINF:-1 tvg-id="TigoSports.bo@SD" tvg-name="BO | TIGO SPORTS " tvg-logo="https://play-lh.googleusercontent.com/ATDzhvgLEh3EvWctHOUoyuvkNU-NgisI8mTTCmzJEvnfsuOVtFGOqLH0MrK2B2DyhZvT" group-title="BOLIVIA",Tigo Sports (1080p)
 http://186.33.57.100:8000/play/a1az/index.m3u8
-#EXTINF:-1 tvg-id="TLCLatinAmerica.us@Panregional" tvg-name="USA | TLC " tvg-logo="http://apkip.tv/logos/USA/TLC.us.png" group-title="USA",TLC Latin America (1080p)
-https://cdnbarinas.tvzamora.com/tlc/index.m3u8
 #EXTINF:-1 tvg-id="TNTLatinAmerica.us@Brazil" tvg-name="CINE | TNT " tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREx6xag_8jHvToBLGBqlHfK3Y6oMAi5cqnLw&usqp=CAU" group-title="BRASIL",TNT Latin America Brazil (720p)
 http://15.204.246.24:8080/TNTHD/index.m3u8
 #EXTINF:-1 tvg-id="TNTNovelas.us@ColombiaHD" tvg-name="EN | TNT NOVELAS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3a/Logo_TNT_Novelas.png" group-title="USA",TNT Novelas ColombiaHD (1080p)
 http://181.78.79.131:8000/play/a0na
-#EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us@Panregional" tvg-name="EN | TNT SERIES " tvg-logo="http://upload.wikimedia.org/wikipedia/commons/7/75/TNT_Series_Logo_2016.png" group-title="USA",TNT Series Latin America (1080p)
-https://cdnbarinas.tvzamora.com/tntseries/index.m3u8
 #EXTINF:-1 tvg-id="TNTSportsPremium.cl@HD" tvg-name="TNT SPORTS PREMIUM " tvg-logo="https://i.postimg.cc/wMmydQdY/descarga-2.png" group-title="CHILE",TNT Sports Premium HD (1080p)
 http://205.235.6.29:8000/play/a104/index.m3u8
 #EXTINF:-1 tvg-id="TVAgro.co@SD" tvg-name="CO | TV AGRO" tvg-logo="https://1.bp.blogspot.com/-QFD7HnsLCKs/X3Irz_DnKfI/AAAAAAAABjY/bqXo7qn-MmkSIx4pMnWUZr_pJ5bUV7aPgCLcBGAsYHQ/w200-h200/Tv%2Bagro.png" group-title="COLOMBIA",TVAgro (720p)
 http://181.78.211.244:8005/play/a06z/index.m3u8
 #EXTINF:-1 tvg-id="TVC.ec@SD" tvg-name="TVC " tvg-logo="http://redworld.pro:8880/images/65aa8c5cbbd669df1c69e46c155326f5.png" group-title="ECUADOR",TVC (720p)
 http://157.100.248.242:8080/TVCHD/index.m3u8
-#EXTINF:-1 tvg-id="TVChile.cl@SD" tvg-name="CL | TV CHILE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Logo_de_TV_Chile.png" group-title="CHILE",TV Chile (1080p)
-https://cdnbarinas.tvzamora.com/tvchile/index.m3u8
 #EXTINF:-1 tvg-id="tvmas.cl" tvg-name="CL• TV+ (HD)" tvg-logo="https://i.postimg.cc/RFM1qHr6/tv.png" group-title="CHILE",TV+ (HD)
 https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="TVMax.pa@SD" tvg-name="PA | TV MAX" tvg-logo="https://i.imgur.com/XcrkfGh.png" group-title="PANAMÁ",TVMax (1080p)
 http://186.33.57.100:8000/play/a27a/index.m3u8
-#EXTINF:-1 tvg-id="TVN.cl@SD" tvg-name="CL | TVN " tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1b/TVN2020.svg/revision/latest/scale-to-width-down/1000?cb=20210906211313" group-title="CHILE",TVN
+#EXTINF:-1 tvg-id="TVN.cl@SD" tvg-name="CL | TVN" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1b/TVN2020.svg/revision/latest/scale-to-width-down/1000?cb=20210906211313" group-title="CHILE",TVN
 https://iptv.bitred.cl/tvn/index.m3u8
-#EXTINF:-1 tvg-id="TVN.cl@SD" tvg-name="CL | TVN FHD" tvg-logo="https://simg.nicepng.com/png/small/187-1878289_panamanian-tv-channel-tvn-unveils-a-new-logo.png" group-title="CHILE",TVN (1080p)
+#EXTINF:-1 tvg-id="TVN.cl@SD" tvg-name="CL | TVN " tvg-logo="https://simg.nicepng.com/png/small/187-1878289_panamanian-tv-channel-tvn-unveils-a-new-logo.png" group-title="CHILE",TVN (1080p)
 http://186.33.57.100:8000/play/a10b/index.m3u8
 #EXTINF:-1 tvg-id="TVPeru.pe@SD" tvg-name="PE | TV PERÚ" tvg-logo="https://i.ibb.co/sfbmzW7/TVPERU.png" group-title="PERU",TV Peru
 http://190.93.224.42/VIVA-TV/index.m3u8
@@ -373,8 +370,6 @@ https://cdn.streamrd.cloud/watch/villa-altagracia-tv.m3u8
 http://181.78.197.59:8000/play/a07s/index.m3u8
 #EXTINF:-1 tvg-id="WillaxTV.pe@SD" tvg-name="PE | WILLAX " tvg-logo="https://i.ibb.co/sJyp1mYH/WILLAX.png" group-title="PERU",Willax TV
 http://190.93.224.42/WILLAX/index.m3u8
-#EXTINF:-1 tvg-id="SportitaliaSolocalcio.it@SD" tvg-name="|IT| SPORTITALIA CALCIO" tvg-logo="" group-title="INTERNACIONALES",Sportitalia Solocalcio (1080p)
-https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Chikitoonz.pe@SD" tvg-name="Chikitoonz (1080p)" tvg-logo="" group-title="PERU",Chikitoonz (1080p)
 http://45.70.201.81:8000/play/a00p/index.m3u8
 #EXTINF:-1 tvg-id="CanaldelSol.do@SD" tvg-logo="https://i.imgur.com/gK0M1jB.png" group-title="REP. DOMINICANA",Canal del Sol (1080p)
@@ -403,16 +398,20 @@ https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="BicolorPlusPremium3.pe@SD",Bicolor+ Premium 3 (720p)
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal70.do@HD",Canal 70 (1080p)
+https://183.giatvcdn.com/giatv/giatv-cnal70tv/cnal70tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalGuapa.py@SD",Canal Guapa (1080p)
 https://guapa-live.argosworkspace.com/guapa/index.m3u8
 #EXTINF:-1 tvg-id="CanalMultivision.do@SD",Canal Multivision (720p) [Not 24/7]
 https://183.giatvcdn.com/ssh101/ssh101/canalmulti24/playlist.m3u8
 #EXTINF:-1 tvg-id="CGTNSpanish.cn@SD" tvg-name="CGTN ESPAÑOL HD" tvg-logo="http://ltv.ddns.net:8080/images/ea2f7b38-f20b-44d8-aa52-1c1354246929.jpg" group-title="INTERNACIONALES",CGTN Spanish (1080p)
 https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CGTN" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/830975d8-58b0-443f-a276-f9eb93ef9364.jpeg" group-title="RAKUTEN ESP",CGTN
+#EXTINF:-1 tvg-id="" tvg-name="CGTN" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/830975d8-58b0-443f-a276-f9eb93ef9364.jpeg" group-title="ESPAÑA",CGTN
 https://amg01314-cgtn-amg01314c3-rakuten-uk-1318.playouts.now.amagi.tv/cgtn-es-rakuten/playlist.m3u8?ads_amagi_channel=878&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=com.rakuten.tv&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_classification=7&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_env=prod&ads_gam_correlator=&ads_gdpr_consent=&ads_market=es&ads_os_language=&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_ppid=&ads_rtv_content_id=5546&ads_rtv_content_language=spa&ads_rtvid=271859&ads_streaming_id=85d4d485-e2b6-46a6-b499-c9e9086710e3&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_uxloc=&ads_user_type=visitor
 #EXTINF:-1 tvg-id="ConstanzaTV.do@SD",ConstanzaTV (720p) [Not 24/7]
 https://183.giatvcdn.com/ssh101/ssh101/ctv8hd/playlist.m3u8
+#EXTINF:-1 tvg-id="DigiSport1.ro@HD",Digi Sport 1 HD (1080p)
+http://92.83.151.161:8808/play/a041/index.m3u8
 #EXTINF:-1 tvg-id="HogarTV.co@SD",Hogar TV (1080p)
 http://181.78.211.244:8005/play/a06w/index.m3u8
 #EXTINF:-1 tvg-id="M4Sport.hu@SD",M4 Sport (1080p)
@@ -445,7 +444,7 @@ https://unlimited1-cl-isp.dps.live/tvquellon/tvquellon.smil/playlist.m3u8?Playli
 https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="Canal 9 Bío Bí­o TV | CL" tvg-logo="https://cdn.m3u.cl/logo/353_Canal_9_Bio_Bi­o_TV.png" group-title="CHILE",Canal 9 Bío Bí­o TV | CL
 https://unlimited1-cl-isp.dps.live/c9/c9.smil/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="Central TV  | CL" tvg-logo="https://cdn.m3u.cl/logo/1706_Central_TV.png" group-title="CHILE",Central TV ✪ | CL
+#EXTINF:-1 tvg-id="" tvg-name="Central TV  | CL" tvg-logo="https://cdn.m3u.cl/logo/1706_Central_TV.png" group-title="CHILE",Central TV | CL
 https://freya.mivideo.pro/centraltv/video.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="Ciudad Magica TV | AR" tvg-logo="https://cdn.m3u.cl/logo/1132_Ciudad_Magica_TV.png" group-title="Argentina",CIUDAD MAGICA TV
 https://tuvideoonline.com.ar:3145/live/grupocitylive.m3u8?PlaylistM3UCL
@@ -455,38 +454,38 @@ https://stream.cygtv.cl/live/cygtv/playlist.m3u8?PlaylistM3UCL
 https://5ff3d9babae13.streamlock.net:443/xedkektnqj/xedkektnqj/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="Ideas en 5 Minutos" tvg-logo="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/b5fc34b2-b51a-4418-a52d-bd479fd3d6e1.jpeg" group-title="RAKUTEN ESP",Ideas en 5 minutos (1080p)
 https://soul-5mincraftspa-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Interactiva TV Señal 2  | CL" tvg-logo="https://cdn.m3u.cl/logo/1670_Interactiva_TV_Senal_2.png" group-title="CHILE",Interactiva TV Señal 2 ✪ | CL
+#EXTINF:-1 tvg-id="" tvg-name="Interactiva TV Señal 2  | CL" tvg-logo="https://cdn.m3u.cl/logo/1670_Interactiva_TV_Senal_2.png" group-title="CHILE",Interactiva TV Señal 2 | CL
 https://tv.arkeo.cl:1936/interactivatv/interactivatv/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="Kanal D Drama (1080p)" tvg-logo="https://i.imgur.com/WIeZMKT.png" group-title="ARGENTINA",Kanal D Drama (1080p)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-samsungspain/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",Latino Classic TV (1080p)
-https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4d419a88-a62c-496f-b8a1-984e746f8259/manifest.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",Mi Raza Canal (1080p)
-https://streams2.sofast.tv/umaxx/v1/01971c1e82751ebd47042b72b0c032/01971c2023791ea506492f5bf73b63/playlist.m3u8
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4d419a88-a62c-496f-b8a1-984e746f8259/manifest.m3u
 #EXTINF:-1 tvg-id="" tvg-name="Milodon TV | CL" tvg-logo="https://cdn.m3u.cl/logo/1407_Milodon_TV.png" group-title="CHILE",Milodon TV | CL
 https://video3.servidordevideo.net:3585/live/upbsfzhdlive.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",Mi Raza Canal (1080p)
+https://streams2.sofast.tv/umaxx/v1/01971c1e82751ebd47042b72b0c032/01971c2023791ea506492f5bf73b63/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",Mi Raza Canal Plus (1080p)
 https://streams2.sofast.tv/sofast3/v1/019835b55bef1ebd4704326f84ec86/019835ca63dd1ebd416a5a78cf461/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",Mundo Series (1080p)
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e3189902-0967-48a7-9d32-9401e34471c6/manifest.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Pirque TV  | CL" tvg-logo="https://cdn.m3u.cl/logo/1792_Pirque_TV.png" group-title="CHILE",Pirque TV ✪ | CL
+#EXTINF:-1 tvg-id="" tvg-name="Pirque TV  | CL" tvg-logo="https://cdn.m3u.cl/logo/1792_Pirque_TV.png" group-title="CHILE",Pirque TV | CL
 https://eu1.servers10.com:8081/laureltv/index.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="Radio Mágica TV Señal 2  | CL" tvg-logo="https://cdn.m3u.cl/logo/1802_Radio_Magica_TV_Senal_2.png" group-title="CHILE",Radio Mágica TV Señal 2 ✪ | CL
 https://stmv5.voxtvhd.com.br/radiomagicatv2/radiomagicatv2/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="Región Televisión Ñuble | CL" tvg-logo="https://cdn.m3u.cl/logo/903_Region_Television_Nuble.png" group-title="→ GEO CHILE",Región Televisión Ñuble | CL
+#EXTINF:-1 tvg-id="" tvg-name="Región Televisión Ñuble | CL" tvg-logo="https://cdn.m3u.cl/logo/903_Region_Television_Nuble.png" group-title="CHILE",Región Televisión Ñuble | CL
 https://tv.arkeo.cl:1936/canalrtv/canalrtv/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="Retro Plus TV Señal 3  | CL" tvg-logo="https://cdn.m3u.cl/logo/465_Retro_Plus_TV_Senal_3.png" group-title="CHILE",Retro Plus TV Señal 3 ✪ | CL
+#EXTINF:-1 tvg-id="" tvg-name="Retro Plus TV Señal 3 | CL" tvg-logo="https://cdn.m3u.cl/logo/465_Retro_Plus_TV_Senal_3.png" group-title="CHILE",Retro Plus TV Señal 3 ✪ | CL
 https://srt01.logicahost.com.br/senal3/index.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="San Nicolas TV  | CL" tvg-logo="https://cdn.m3u.cl/logo/1700_San_Nicolas_TV.png" group-title="CHILE",San Nicolas TV ✪ | CL
+#EXTINF:-1 tvg-id="" tvg-name="San Nicolas TV  | CL" tvg-logo="https://cdn.m3u.cl/logo/1700_San_Nicolas_TV.png" group-title="CHILE",San Nicolas TV | CL
 https://v4.tustreaming.cl/sannicolastv/index.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="TV UCT | CL" tvg-logo="https://cdn.m3u.cl/logo/802_TV_UCT.png" group-title="CHILE",TV UCT | CL
 https://unlimited2-cl-isp.dps.live/uct/uct.smil/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="Unetev | CL" tvg-logo="https://cdn.m3u.cl/logo/1314_Unetev.png" group-title="CHILE",Unetev | CL
 https://tv.arkeo.cl:1936/unetev/unetev/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="SimavisionCanal18.do@SD",Simavision Canal 18 (1080p)
-https://stream1.28tv.online/Simavision/index.m3u8
-#EXTINF:-1 tvg-id="Canal70.do@HD",Canal 70 (1080p)
-https://183.giatvcdn.com/giatv/giatv-cnal70tv/cnal70tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TlnovelasLatinAmerica.mx@SD",Tlnovelas Latin America (720p)
+https://streaming.onnethn.com/TELENOVELAS/index.m3u8
+#EXTINF:-1 tvg-id="TVGloboSaoPaulo.br@SD",TV Globo Sao Paulo (720p)
+https://streaming.sattvgo.com.br/GLOBO_HD/playlist.m3u8
 
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: D4ZN 2 FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/200px-DAZN_Logo_Master.svg.png" group-title="PORTUGAL+",PT: D4ZN 2 FHD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/590131.ts
@@ -552,10 +551,6 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/183600.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/238704.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="fubosportsnetwork.us" tvg-name="SPORTS | FUBO SPORTS NETWORK" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/9f/Fubo_Sports_Network_%282023%29.png/revision/latest/scale-to-width-down/250?cb=20251002012344" group-title="USA SPORTS ⭐️",SPORTS | FUBO SPORTS NETWORK
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/238714.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="SPORTS | CBS SPORTS NET" tvg-logo="http://147.135.16.159:72/cbs-sports-network-us.png" group-title="USA SPORTS ⭐️",SPORTS | CBS SPORTS NET
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/654956.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: Sport TV HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon_api/a19c3293f80d9e4e49058c3c345d23be.png" group-title="PORTUGAL+",PT: Sport TV HD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/590088.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="SPORT TV 3" tvg-name="PT | Sport TV 3" tvg-logo="https://1.bp.blogspot.com/-5VEMXsL8q9Y/WT2FMruoncI/AAAAAAAAGhk/1RBFbRfw4m4CdlwfXpX1jxSkdYCu3w9XQCLcB/s1600/sport_tv_pt.png" group-title="ALL SPORTS",PT | Sport TV 3
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/40681.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: Sport TV 4 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/93955074211.png" group-title="PORTUGAL+",PT: Sport TV 4 HD
@@ -564,10 +559,6 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/590099.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/590102.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: Sport TV 6 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/62783331421.png" group-title="PORTUGAL+",PT: Sport TV 6 HD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/590104.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: Sport TV 7" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon_api/f018dd0275253a2b90f2cecb014c94e8.png" group-title="PORTUGAL+",PT: Sport TV 7
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/590106.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="AU S | Fox Sports 502" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6BdfIxQX74fQhAnWvnUhGOBAttYa2iauSbw&usqp=CAU" group-title="AUSTRALIAN SPORTS",AU S | Fox Sports 502
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/181215.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="24/7 | TOY STORY ⭐️" tvg-logo="http://panel.tured.live:8080/images/1069f1aba07d6c26f72572038b9f3ade.png" group-title="24/7",24/7 | TOY STORY ⭐️
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/177367.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="24/7 | LAS CHICAS SUPERPODEROSAS" tvg-logo="http://assets.stickpng.com/thumbs/59cfc96ed3b1936210a5ddde.png" group-title="24/7",24/7 | LAS CHICAS SUPERPODEROSAS
@@ -586,52 +577,30 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/164262.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/186631.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="azteca7.mx" tvg-name="MX | AZTECA 7 SD" tvg-logo="http://i.ibb.co/CJhfsQN/Azteca-7-2019-2.png" group-title="MÉXICO",MX | AZTECA 7 SD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/52965.ts
-#EXTINF:-1 tvg-id="" tvg-name="Mis Aventuras con Superman S01 E03" tvg-logo="http://redworld.pro:8880/images/5cf667fd477e4d35f03ada43e8cb9654.jpg" group-title="⭐️ Series HBO ",Mis Aventuras con Superman S01 E03
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/500752.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Mis Aventuras con Superman S01 E04" tvg-logo="http://redworld.pro:8880/images/3ffe0df95b679c6c941f87e973686aa2.jpg" group-title="⭐️ Series HBO ",Mis Aventuras con Superman S01 E04
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/500753.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Mis Aventuras con Superman S01 E05" tvg-logo="http://redworld.pro:8880/images/f310435fab8dd4e2a3edfde251b52bb3.jpg" group-title="⭐️ Series HBO ",Mis Aventuras con Superman S01 E05
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/500754.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Mis Aventuras con Superman S01 E06" tvg-logo="http://redworld.pro:8880/images/9c65e2968e1e39d94fb78b86dee3426f.jpg" group-title="⭐️ Series HBO ",Mis Aventuras con Superman S01 E06
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/500755.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BR | GLOBO EPTV SAO CARLOS SD" tvg-logo="http://www.vod-logo.net/photos/9b0b64972353986bb290b84f4525f1f7.png" group-title="BRASIL",BR | GLOBO EPTV SAO CARLOS SD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/236486.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BR | SPORTV 3 HD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/SporTV_3_logo_2011.png/1280px-SporTV_3_logo_2011.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="BRASIL",BR | SPORTV 3 HD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/236459.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="MOVISTAR SERIESMANIA HD" tvg-logo="https://www.andorratelecom.ad/documents/33347/2970868/21-m-seriesmania.png" group-title="MOVISTAR",MOVISTAR SERIESMANIA HD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/59536.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CA: Sportsnet New York HD" tvg-logo="https://img-cdn.curl.pk/channels_icon/97320602831.png" group-title="CANADÁ",CA: Sportsnet New York HD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/479287.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="IT: Sport Italia HD" tvg-logo="http://tvstar.live:8880/chimg/1202375449.png" group-title="ITALIA",IT: Sport Italia HD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/215444.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="IT | RAI SPORT 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Rai_Sport_2_Logo_2010.svg/langfr-300px-Rai_Sport_2_Logo_2010.svg.png" group-title="ITALIA",IT | RAI SPORT 1
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/215441.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: Canal 11 FHD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/11509750541.png" group-title="PORTUGAL+",PT: Canal 11 FHD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/590076.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: Eleven Sports 1 FHD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/90929690281.png" group-title="PORTUGAL+",PT: Eleven Sports 1 FHD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/590113.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: Eleven Sports 4 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/55246952831.png" group-title="PORTUGAL+",PT: Eleven Sports 4 HD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/590120.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: Eleven Sports 5 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/80858478501.png" group-title="PORTUGAL+",PT: Eleven Sports 5 HD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/590123.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: W Sport FHD" tvg-logo="https://www.w-sport.com/wp-content/uploads/2022/09/logo2nd.svg" group-title="PORTUGAL+",PT: W Sport FHD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/590145.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: Eleven Sports 6 FHD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/56263321141.png" group-title="PORTUGAL+",PT: Eleven Sports 6 FHD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/590128.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="DEP | PREMIERE 1" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/thumb/a/a2/Logo_Premiere_FC_2018.png/1200px-Logo_Premiere_FC_2018.png" group-title="DEPORTES",DEP | PREMIERE 1
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/56720.ts
 #EXTINF:-1 tvg-id="" tvg-name="12 | STAR + (STAR+ 01)" tvg-logo="http://ltv.ddns.net:8080/images/b74efa8e-5cf9-4dd3-9b5a-c45ff6861150.jpg" group-title="⚽ EVENTOS DISNEY+",12 | STAR + (STAR+ 01)
 http://ltv.ddns.net:8080/DEMO6444/DEMO64443/116319
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Kung Fu Panda: Las vacaciones" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/t026TzCUZfnWSmlMAs013TlmOw6.jpg" group-title="ANIMACIÓN DUAL AUDIO",Kung Fu Panda: Las vacaciones
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/227063.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CA: Sportsnet Pacific FHD" tvg-logo="https://img-cdn.curl.pk/channels_icon/33804287671.png" group-title="CANADÁ",CA: Sportsnet Pacific FHD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/479290.ts
+#EXTINF:-1 tvg-name="La guerra del planeta de los simios (2017)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4s51V3REPzdABoEDLC4TPDPkY3b.jpg" group-title="VOD-CIENCIA FICCION",La guerra del planeta de los simios (2017)
+http://nn.nnyx4k.com:8444/movie/richard.castro.alvear/oe1HYAD8F5/7052.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Kung Fu Panda 3" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/t11f8palNbICK9Ip5QLrUfhLJYq.jpg" group-title="ANIMACIÓN DUAL AUDIO",Kung Fu Panda 3
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/227062.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Amor de gata" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3QJ4yVmSxuLQX8vHW4elcqUa1T8.jpg" group-title="ANIME DUAL AUDIO",Amor de gata
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/224425.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sonic 3: La película" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3aDWCRXLYOCuxjrjiPfLd79tcI6.jpg" group-title="ESTRENOS 2025",Sonic 3: La película
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/578068.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Nosferatu" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jivUhECegXI3OYtPVflWoIDtENt.jpg" group-title="ESTRENOS 2025",Nosferatu
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/578066.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Watchmen: Capitulo 1" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9xCQvNou4ghf3GKAEpiq2onXzlG.jpg" group-title="ESTRENOS 2024",Watchmen: Capitulo 1
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/589304.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Jurassic World: Dominion" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sXeWfpT1EhG7f4uBouqraOhmouH.jpg" group-title="ESTRENOS 2022",Jurassic World: Dominion
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/394890.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Cruella" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tNFBP5OTmKm7CTc5ptUwgmepd8G.jpg" group-title="COMEDIA DUAL AUDIO",Cruella
@@ -672,351 +641,452 @@ http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/191426.mkv
 http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/191427.mkv
 #EXTINF:-1 tvg-name="My Hero Academia: Vigilantes S01E13" tvg-logo="https://image.tmdb.org/t/p/w1280/cr24iejjmWRjcunpV3AYKceLOaS.jpg" group-title="SERIES RETRO ¦ ANIMACIÓN",My Hero Academia: Vigilantes S01E13
 http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/191428.mkv
-#EXTINF:-1 tvg-id="" tvg-name="The Last of Us S01 E01" tvg-logo="http://redworld.pro:8880/images/81d35fe3a602700660d8212c290a0b9a.jpg" group-title="⭐️ Series HBO ",The Last of Us S01 E01
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/500006.mp4
-#EXTINF:-1 tvg-id="" tvg-name="The Last of Us S01 E02" tvg-logo="http://redworld.pro:8880/images/5a1e692337b79f2d1bc28061495f5f9c.jpg" group-title="⭐️ Series HBO ",The Last of Us S01 E02
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/500007.mp4
-#EXTINF:-1 tvg-id="" tvg-name="The Last of Us S01 E03" tvg-logo="http://redworld.pro:8880/images/874d06379bc2d7792978d5a44dccf8d2.jpg" group-title="⭐️ Series HBO ",The Last of Us S01 E03
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/500008.mp4
-#EXTINF:-1 tvg-id="" tvg-name="The Last of Us S01 E04" tvg-logo="http://redworld.pro:8880/images/71b900720829c7d5a47cf0624a93ca59.jpg" group-title="⭐️ Series HBO ",The Last of Us S01 E04
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/500009.mp4
-#EXTINF:-1 tvg-id="" tvg-name="The Last of Us S01 E05" tvg-logo="http://redworld.pro:8880/images/06c4f473b5fe978fafcb097e0d0120e7.jpg" group-title="⭐️ Series HBO ",The Last of Us S01 E05
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/500010.mp4
-#EXTINF:-1 tvg-id="" tvg-name="The Last of Us S01 E06" tvg-logo="http://redworld.pro:8880/images/1c894bcadfef074a3cc3221ab874d86d.jpg" group-title="⭐️ Series HBO ",The Last of Us S01 E06
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/500011.mp4
-#EXTINF:-1 tvg-id="" tvg-name="The Last of Us S01 E07" tvg-logo="http://redworld.pro:8880/images/19ca0b837aaef9aa475097e86eebb3d3.jpg" group-title="⭐️ Series HBO ",The Last of Us S01 E07
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/500012.mp4
-#EXTINF:-1 tvg-id="" tvg-name="The Last of Us S01 E08" tvg-logo="http://redworld.pro:8880/images/ed8c752acb89deef0cf566534e857b12.jpg" group-title="⭐️ Series HBO ",The Last of Us S01 E08
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/500013.mp4
-#EXTINF:-1 tvg-id="" tvg-name="The Last of Us S01 E09" tvg-logo="http://redworld.pro:8880/images/3d5f2946c11c57c6d65dc28b2a1940ce.jpg" group-title="⭐️ Series HBO ",The Last of Us S01 E09
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/500014.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Chainsaw Man S01 E01" tvg-logo="http://redworld.pro:8880/images/bfa353c0169f598158fc2efc9963cf79.jpg" group-title="⭐️ Series Anime ",Chainsaw Man S01 E01
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/505885.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Chainsaw Man S01 E02" tvg-logo="http://redworld.pro:8880/images/472c694f622a317587dd582344b5959f.jpg" group-title="⭐️ Series Anime ",Chainsaw Man S01 E02
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/505886.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Chainsaw Man S01 E03" tvg-logo="http://redworld.pro:8880/images/a34f015cd918f677cab4d3cb01daaae3.jpg" group-title="⭐️ Series Anime ",Chainsaw Man S01 E03
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/505887.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Chainsaw Man S01 E04" tvg-logo="http://redworld.pro:8880/images/ce09c51c1b45b98e5d7eedaeed1549c7.jpg" group-title="⭐️ Series Anime ",Chainsaw Man S01 E04
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/505888.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Chainsaw Man S01 E05" tvg-logo="http://redworld.pro:8880/images/1c736bedc08af1c30d2780e29f2c89a3.jpg" group-title="⭐️ Series Anime ",Chainsaw Man S01 E05
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/505889.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Chainsaw Man S01 E06" tvg-logo="http://redworld.pro:8880/images/901b5da576fe141843194f0cb489bb21.jpg" group-title="⭐️ Series Anime ",Chainsaw Man S01 E06
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/505890.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Chainsaw Man S01 E07" tvg-logo="http://redworld.pro:8880/images/4b790eb70342fd3c404aa1646d09a592.jpg" group-title="⭐️ Series Anime ",Chainsaw Man S01 E07
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/505891.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Chainsaw Man S01 E08" tvg-logo="http://redworld.pro:8880/images/29bf25832511664c837793016f1bd91f.jpg" group-title="⭐️ Series Anime ",Chainsaw Man S01 E08
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/505892.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Chainsaw Man S01 E09" tvg-logo="http://redworld.pro:8880/images/5aafefb905ab09cad90a9276ffe115f1.jpg" group-title="⭐️ Series Anime ",Chainsaw Man S01 E09
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/505893.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Chainsaw Man S01 E10" tvg-logo="http://redworld.pro:8880/images/773d5fc6f2b030f3a2c331a13efb0204.jpg" group-title="⭐️ Series Anime ",Chainsaw Man S01 E10
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/505894.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Chainsaw Man S01 E11" tvg-logo="http://redworld.pro:8880/images/0463c9e81ced4a0fdbaee457cb6e0861.jpg" group-title="⭐️ Series Anime ",Chainsaw Man S01 E11
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/505895.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Chainsaw Man S01 E12" tvg-logo="http://redworld.pro:8880/images/c66879c1f3b366806982e16395ed3388.jpg" group-title="⭐️ Series Anime ",Chainsaw Man S01 E12
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/505896.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S01 E01" tvg-logo="http://redworld.pro:8880/images/da7a1bd711a8c766cdfcdb4f413abb64.jpg" group-title="⭐️ Series Amazon ",Dexter S01 E01
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513785.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S01 E02" tvg-logo="http://redworld.pro:8880/images/caa59e4b4f9fb43ebdfd68d2c280e482.jpg" group-title="⭐️ Series Amazon ",Dexter S01 E02
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513786.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S01 E03" tvg-logo="http://redworld.pro:8880/images/1da4d8560941bca56603ce8d49f20453.jpg" group-title="⭐️ Series Amazon ",Dexter S01 E03
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513787.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S01 E04" tvg-logo="http://redworld.pro:8880/images/db12f3608ce8ca8e7c7769e0af57a568.jpg" group-title="⭐️ Series Amazon ",Dexter S01 E04
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513788.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S01 E05" tvg-logo="http://redworld.pro:8880/images/02afa2cf9c327bb8444b17ada0c59b04.jpg" group-title="⭐️ Series Amazon ",Dexter S01 E05
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513789.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S01 E06" tvg-logo="http://redworld.pro:8880/images/a1d1ec39defcdbf5499d7f20bbde9187.jpg" group-title="⭐️ Series Amazon ",Dexter S01 E06
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513790.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S01 E07" tvg-logo="http://redworld.pro:8880/images/4f5b43126b4d81be1416d148c5e253b8.jpg" group-title="⭐️ Series Amazon ",Dexter S01 E07
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513791.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S01 E08" tvg-logo="http://redworld.pro:8880/images/89769476ab8331d4849d832a63c51388.jpg" group-title="⭐️ Series Amazon ",Dexter S01 E08
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513792.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S01 E09" tvg-logo="http://redworld.pro:8880/images/21be94cba7f043d4276b53fe271b02a6.jpg" group-title="⭐️ Series Amazon ",Dexter S01 E09
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513793.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S01 E10" tvg-logo="http://redworld.pro:8880/images/a321e2f381fe2bc72548eb56a4134940.jpg" group-title="⭐️ Series Amazon ",Dexter S01 E10
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513794.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S01 E11" tvg-logo="http://redworld.pro:8880/images/10389117951465120f0faa86de3d39a2.jpg" group-title="⭐️ Series Amazon ",Dexter S01 E11
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513795.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S01 E12" tvg-logo="http://redworld.pro:8880/images/fba61d5075c981d6d3dcb3a0822315d2.jpg" group-title="⭐️ Series Amazon ",Dexter S01 E12
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513796.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S02 E01" tvg-logo="http://redworld.pro:8880/images/77cd8aed784729d4a08a2b0f4f8ac9f8.jpg" group-title="⭐️ Series Amazon ",Dexter S02 E01
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513797.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S02 E02" tvg-logo="http://redworld.pro:8880/images/ac3259f7cc7421b13af0966ebdc40e0a.jpg" group-title="⭐️ Series Amazon ",Dexter S02 E02
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513798.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S02 E03" tvg-logo="http://redworld.pro:8880/images/5bb812ee57a5897a26ff52ad4695aed5.jpg" group-title="⭐️ Series Amazon ",Dexter S02 E03
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513799.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S02 E04" tvg-logo="http://redworld.pro:8880/images/61169ba5317f964c3a893a7f1a34a880.jpg" group-title="⭐️ Series Amazon ",Dexter S02 E04
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513800.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S02 E05" tvg-logo="http://redworld.pro:8880/images/5ebc67e51251fd610fff6ec40ae5a202.jpg" group-title="⭐️ Series Amazon ",Dexter S02 E05
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513801.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S02 E06" tvg-logo="http://redworld.pro:8880/images/d7b626b5339ac83f6f520853ad01b3d4.jpg" group-title="⭐️ Series Amazon ",Dexter S02 E06
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513802.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S02 E07" tvg-logo="http://redworld.pro:8880/images/20f86818d3c51d386f028232cbf1f824.jpg" group-title="⭐️ Series Amazon ",Dexter S02 E07
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513803.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S02 E08" tvg-logo="http://redworld.pro:8880/images/75666842697954b49e76cdd767b89935.jpg" group-title="⭐️ Series Amazon ",Dexter S02 E08
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513804.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S02 E09" tvg-logo="http://redworld.pro:8880/images/bbbb83639f463577cc645557a1c12ed9.jpg" group-title="⭐️ Series Amazon ",Dexter S02 E09
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513805.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S02 E10" tvg-logo="http://redworld.pro:8880/images/1569ba281c5f91c891b36dd5a0137a42.jpg" group-title="⭐️ Series Amazon ",Dexter S02 E10
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513806.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S02 E11" tvg-logo="http://redworld.pro:8880/images/b5fafc3f23a12305faab5b4985487e92.jpg" group-title="⭐️ Series Amazon ",Dexter S02 E11
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513807.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S02 E12" tvg-logo="http://redworld.pro:8880/images/e41d2e9ce047a9b29d1454dd794090f9.jpg" group-title="⭐️ Series Amazon ",Dexter S02 E12
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513808.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S03 E01" tvg-logo="http://redworld.pro:8880/images/d3ee12052f73d8098bd5facd8c26d0bd.jpg" group-title="⭐️ Series Amazon ",Dexter S03 E01
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513809.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S03 E02" tvg-logo="http://redworld.pro:8880/images/0de4ad323cef03332f765b27e1dc9632.jpg" group-title="⭐️ Series Amazon ",Dexter S03 E02
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513810.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S03 E03" tvg-logo="http://redworld.pro:8880/images/b66a3cf245993b7142eee9eb914165e1.jpg" group-title="⭐️ Series Amazon ",Dexter S03 E03
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513811.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S03 E04" tvg-logo="http://redworld.pro:8880/images/3c9a1498f2b35fc5d169c5983efe73c4.jpg" group-title="⭐️ Series Amazon ",Dexter S03 E04
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513812.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S03 E05" tvg-logo="http://redworld.pro:8880/images/46c369ef07425956673c7d3d9f143d78.jpg" group-title="⭐️ Series Amazon ",Dexter S03 E05
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513813.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S03 E06" tvg-logo="http://redworld.pro:8880/images/375af2c36e0ad9c15fc4320f296d2c7d.jpg" group-title="⭐️ Series Amazon ",Dexter S03 E06
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513814.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S03 E07" tvg-logo="http://redworld.pro:8880/images/a2644e30056c5e8b314fff6eba21da0e.jpg" group-title="⭐️ Series Amazon ",Dexter S03 E07
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513815.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S03 E08" tvg-logo="http://redworld.pro:8880/images/b66be2d7d8966d5dc0ed42ea4771369b.jpg" group-title="⭐️ Series Amazon ",Dexter S03 E08
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513816.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S03 E09" tvg-logo="http://redworld.pro:8880/images/82ee1898fb5e611d29f61a4c82f9b527.jpg" group-title="⭐️ Series Amazon ",Dexter S03 E09
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513817.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S03 E10" tvg-logo="http://redworld.pro:8880/images/e5e3b75d256a10ac0193a75db5430056.jpg" group-title="⭐️ Series Amazon ",Dexter S03 E10
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513818.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S03 E11" tvg-logo="http://redworld.pro:8880/images/cb7c05c68254fcb110daceb9a4330944.jpg" group-title="⭐️ Series Amazon ",Dexter S03 E11
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513819.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S03 E12" tvg-logo="http://redworld.pro:8880/images/98624dccbb3ae21b03106e0fa35d87e5.jpg" group-title="⭐️ Series Amazon ",Dexter S03 E12
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513820.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S04 E01" tvg-logo="http://redworld.pro:8880/images/dce19f47666e44dce995a0a522f3faba.jpg" group-title="⭐️ Series Amazon ",Dexter S04 E01
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513821.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S04 E02" tvg-logo="http://redworld.pro:8880/images/5e10fc5cd9ea70b4c92f9dc09c112345.jpg" group-title="⭐️ Series Amazon ",Dexter S04 E02
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513822.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S04 E03" tvg-logo="http://redworld.pro:8880/images/f474d1531a7daf5781cffab11545be19.jpg" group-title="⭐️ Series Amazon ",Dexter S04 E03
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513823.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S04 E04" tvg-logo="http://redworld.pro:8880/images/406f52f76bec059e6776c8a28b50885e.jpg" group-title="⭐️ Series Amazon ",Dexter S04 E04
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513824.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S04 E05" tvg-logo="http://redworld.pro:8880/images/90a3c67c59415c7eb5ed1d655fb8e800.jpg" group-title="⭐️ Series Amazon ",Dexter S04 E05
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513825.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S04 E06" tvg-logo="http://redworld.pro:8880/images/67812c3e653a858b4a2f676acb35c34c.jpg" group-title="⭐️ Series Amazon ",Dexter S04 E06
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513826.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S04 E07" tvg-logo="http://redworld.pro:8880/images/a51a994c71712e80250d9e3577d1960e.jpg" group-title="⭐️ Series Amazon ",Dexter S04 E07
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513827.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S04 E08" tvg-logo="http://redworld.pro:8880/images/2f69eff6940fdc75a9e439be0570fbfa.jpg" group-title="⭐️ Series Amazon ",Dexter S04 E08
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513828.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S04 E09" tvg-logo="http://redworld.pro:8880/images/da8937902591052910b8b27f8aa53fe6.jpg" group-title="⭐️ Series Amazon ",Dexter S04 E09
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513829.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S04 E10" tvg-logo="http://redworld.pro:8880/images/57815aa8bf093c0b7dafa094e05800d9.jpg" group-title="⭐️ Series Amazon ",Dexter S04 E10
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513830.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S04 E11" tvg-logo="http://redworld.pro:8880/images/cabe8ad674a0ca5764819ca95cdb37a5.jpg" group-title="⭐️ Series Amazon ",Dexter S04 E11
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513831.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S04 E12" tvg-logo="http://redworld.pro:8880/images/c5656240d2ce4f505420130e7704c10b.jpg" group-title="⭐️ Series Amazon ",Dexter S04 E12
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513832.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S05 E01" tvg-logo="http://redworld.pro:8880/images/7c92ee3d1e7562788d29bb3fe7db9995.jpg" group-title="⭐️ Series Amazon ",Dexter S05 E01
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513833.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S05 E02" tvg-logo="http://redworld.pro:8880/images/f3011fc280ca46f31b625bbb61c9595e.jpg" group-title="⭐️ Series Amazon ",Dexter S05 E02
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513834.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S05 E03" tvg-logo="http://redworld.pro:8880/images/4a5f58a65a61242b275fc673962f088a.jpg" group-title="⭐️ Series Amazon ",Dexter S05 E03
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513835.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S05 E04" tvg-logo="http://redworld.pro:8880/images/98faba506fec9c729e075cb11e0a5477.jpg" group-title="⭐️ Series Amazon ",Dexter S05 E04
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513836.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S05 E05" tvg-logo="http://redworld.pro:8880/images/57a65698d1aeb26579b0e0f59c5c2a4c.jpg" group-title="⭐️ Series Amazon ",Dexter S05 E05
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513837.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S05 E06" tvg-logo="http://redworld.pro:8880/images/9a1a114d18fa8650675612ce0fa88e41.jpg" group-title="⭐️ Series Amazon ",Dexter S05 E06
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513838.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S05 E07" tvg-logo="http://redworld.pro:8880/images/e976fad38a2251af0bb48cb4c57da3d2.jpg" group-title="⭐️ Series Amazon ",Dexter S05 E07
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513839.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S05 E08" tvg-logo="http://redworld.pro:8880/images/b9057d5e6a5466d63dec4512d7755dbd.jpg" group-title="⭐️ Series Amazon ",Dexter S05 E08
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513840.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S05 E09" tvg-logo="http://redworld.pro:8880/images/6fc22b3dd5c8955ff888ec573577b566.jpg" group-title="⭐️ Series Amazon ",Dexter S05 E09
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513841.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S05 E10" tvg-logo="http://redworld.pro:8880/images/3ed038b1e86f253340aec35836036866.jpg" group-title="⭐️ Series Amazon ",Dexter S05 E10
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513842.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S05 E11" tvg-logo="http://redworld.pro:8880/images/9b7ecd4860aad8526fbe7c49a38427ea.jpg" group-title="⭐️ Series Amazon ",Dexter S05 E11
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513843.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dexter S05 E12" tvg-logo="http://redworld.pro:8880/images/5bbba56fea0fff31d81d8fd984b93194.jpg" group-title="⭐️ Series Amazon ",Dexter S05 E12
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513844.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dioses Americanos S01 E01" tvg-logo="http://redworld.pro:8880/images/fd52ca10120ccaff763797c039a8fcdb.jpg" group-title="⭐️ Series Amazon ",Dioses Americanos S01 E01
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513891.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dioses Americanos S01 E02" tvg-logo="http://redworld.pro:8880/images/b857f2b347fa1415e6da2100c788d881.jpg" group-title="⭐️ Series Amazon ",Dioses Americanos S01 E02
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513892.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dioses Americanos S01 E03" tvg-logo="http://redworld.pro:8880/images/f9fe31d92367c83f6694c192a3b4232d.jpg" group-title="⭐️ Series Amazon ",Dioses Americanos S01 E03
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513893.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dioses Americanos S01 E04" tvg-logo="http://redworld.pro:8880/images/d086856c01a295ff9bfd4a5c2e310db6.jpg" group-title="⭐️ Series Amazon ",Dioses Americanos S01 E04
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513894.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dioses Americanos S01 E05" tvg-logo="http://redworld.pro:8880/images/71c2e8fa1184a98ed77ae8f8a87898e6.jpg" group-title="⭐️ Series Amazon ",Dioses Americanos S01 E05
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513895.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dioses Americanos S01 E06" tvg-logo="http://redworld.pro:8880/images/50bd9399520a334fa1d0a9523ae405fb.jpg" group-title="⭐️ Series Amazon ",Dioses Americanos S01 E06
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513896.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dioses Americanos S01 E07" tvg-logo="http://redworld.pro:8880/images/8d8c058f1df239e49cf998dc0b238900.jpg" group-title="⭐️ Series Amazon ",Dioses Americanos S01 E07
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513897.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dioses Americanos S01 E08" tvg-logo="http://redworld.pro:8880/images/44fab4f6332c93a48866ef29afadf6b2.jpg" group-title="⭐️ Series Amazon ",Dioses Americanos S01 E08
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513898.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dioses Americanos S02 E01" tvg-logo="http://redworld.pro:8880/images/7ae4d76a55c3681da3e5c8ab3e7a94f1.jpg" group-title="⭐️ Series Amazon ",Dioses Americanos S02 E01
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513899.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dioses Americanos S02 E02" tvg-logo="http://redworld.pro:8880/images/72d9e749cdc9f3a0f77343435a5b101b.jpg" group-title="⭐️ Series Amazon ",Dioses Americanos S02 E02
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513900.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dioses Americanos S02 E03" tvg-logo="http://redworld.pro:8880/images/49c35269db9448a7ef4974b04968d77c.jpg" group-title="⭐️ Series Amazon ",Dioses Americanos S02 E03
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513901.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dioses Americanos S02 E04" tvg-logo="http://redworld.pro:8880/images/b6410789b02fd3d3173d44f264df2d1a.jpg" group-title="⭐️ Series Amazon ",Dioses Americanos S02 E04
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513902.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dioses Americanos S02 E05" tvg-logo="http://redworld.pro:8880/images/1099bfbf6620bd02d3745527e8b561f7.jpg" group-title="⭐️ Series Amazon ",Dioses Americanos S02 E05
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513903.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dioses Americanos S02 E06" tvg-logo="http://redworld.pro:8880/images/ae1afbd25eb15d1d601f86cdcb44b051.jpg" group-title="⭐️ Series Amazon ",Dioses Americanos S02 E06
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513904.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dioses Americanos S02 E07" tvg-logo="http://redworld.pro:8880/images/75480362cc7a2280d78a5c136b4c6063.jpg" group-title="⭐️ Series Amazon ",Dioses Americanos S02 E07
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513905.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dioses Americanos S02 E08" tvg-logo="http://redworld.pro:8880/images/d83bae8aa68ec60f9c2992815730e2db.jpg" group-title="⭐️ Series Amazon ",Dioses Americanos S02 E08
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513906.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dioses Americanos S03 E01" tvg-logo="http://redworld.pro:8880/images/2555cae8cee24c3e44bc1a5df8a2ade9.jpg" group-title="⭐️ Series Amazon ",Dioses Americanos S03 E01
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513907.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dioses Americanos S03 E02" tvg-logo="http://redworld.pro:8880/images/e5df99e245b31f621a3be19c0e8291c0.jpg" group-title="⭐️ Series Amazon ",Dioses Americanos S03 E02
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513908.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dioses Americanos S03 E03" tvg-logo="http://redworld.pro:8880/images/61b24b90d7369992a97f66566bf0b72e.jpg" group-title="⭐️ Series Amazon ",Dioses Americanos S03 E03
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513909.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dioses Americanos S03 E04" tvg-logo="http://redworld.pro:8880/images/fe5169869a9856f1095b0e51e504ddb8.jpg" group-title="⭐️ Series Amazon ",Dioses Americanos S03 E04
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513910.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dioses Americanos S03 E05" tvg-logo="http://redworld.pro:8880/images/4c51be2ac538cf6f270dfb9d6e3ac1cd.jpg" group-title="⭐️ Series Amazon ",Dioses Americanos S03 E05
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513911.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dioses Americanos S03 E06" tvg-logo="http://redworld.pro:8880/images/d5acb9265006a3b166b7bea0796a0ad4.jpg" group-title="⭐️ Series Amazon ",Dioses Americanos S03 E06
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513912.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dioses Americanos S03 E07" tvg-logo="http://redworld.pro:8880/images/c2a548e61992919e865fc6adc25cd66d.jpg" group-title="⭐️ Series Amazon ",Dioses Americanos S03 E07
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513913.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dioses Americanos S03 E08" tvg-logo="http://redworld.pro:8880/images/bd7e43a9dfce46cd5d0c1f08dfaf74aa.jpg" group-title="⭐️ Series Amazon ",Dioses Americanos S03 E08
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513914.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Dioses Americanos S03 E09" tvg-logo="http://redworld.pro:8880/images/ec9067ecd28e313687c898819e87be87.jpg" group-title="⭐️ Series Amazon ",Dioses Americanos S03 E09
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/513915.mkv
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S01 E01" tvg-logo="http://redworld.pro:8880/images/b4203d7aca8c0bb252bbaf3b6617305a.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S01 E01
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532442.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S01 E02" tvg-logo="http://redworld.pro:8880/images/ce25418341d598e53cb2efcef3480d67.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S01 E02
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532443.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S01 E03" tvg-logo="http://redworld.pro:8880/images/57ea58fd1f7cb82dc2653aeedbb8d0ec.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S01 E03
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532444.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S01 E04" tvg-logo="http://redworld.pro:8880/images/7bdc759802eeb166e1caf4d291912a31.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S01 E04
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532445.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S01 E05" tvg-logo="http://redworld.pro:8880/images/1e73f20be44149c90413d2237c3df339.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S01 E05
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532446.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S01 E06" tvg-logo="http://redworld.pro:8880/images/8cdc3e8990baea2344b7fe38e8ea0615.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S01 E06
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532447.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S01 E07" tvg-logo="http://redworld.pro:8880/images/c141af7b28cc682fb70d22857457d767.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S01 E07
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532448.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S01 E08" tvg-logo="http://redworld.pro:8880/images/d303283c16db881677f3a099f5847e7d.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S01 E08
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532449.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S01 E09" tvg-logo="http://redworld.pro:8880/images/3d17ef7e27f9e5fca7412f9b669f58b9.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S01 E09
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532450.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S01 E10" tvg-logo="http://redworld.pro:8880/images/2fc835cc08e73a9f41178aecc4d786b0.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S01 E10
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532451.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S01 E11" tvg-logo="http://redworld.pro:8880/images/56416c5db4578564d45f89b253cdcf6a.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S01 E11
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532452.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S01 E12" tvg-logo="http://redworld.pro:8880/images/756093d14a5cde23fe850930be97b63e.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S01 E12
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532453.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S02 E01" tvg-logo="http://redworld.pro:8880/images/882e4d62ca62553c9e86259e68d93be8.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S02 E01
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532454.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S02 E02" tvg-logo="http://redworld.pro:8880/images/673245302fa3e38591b80d8fb2993742.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S02 E02
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532455.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S02 E03" tvg-logo="http://redworld.pro:8880/images/0a0f83463c242b219c4695c2d616b06e.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S02 E03
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532456.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S02 E04" tvg-logo="http://redworld.pro:8880/images/19920d76af5dbda4bbd780644da78bec.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S02 E04
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532457.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S02 E05" tvg-logo="http://redworld.pro:8880/images/a3dbfeadbed7396bcd1b63c50822179a.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S02 E05
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532458.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S02 E06" tvg-logo="http://redworld.pro:8880/images/41bf5861b8a75b42894aff52afdb09af.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S02 E06
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532459.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S02 E07" tvg-logo="http://redworld.pro:8880/images/8df8ef00de92d076a5948dba0afed728.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S02 E07
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532460.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S02 E08" tvg-logo="http://redworld.pro:8880/images/03a005c509e8fad40fddddf4672d61d4.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S02 E08
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532461.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S02 E09" tvg-logo="http://redworld.pro:8880/images/f1c01e544555b040abe175e34892aaaa.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S02 E09
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532462.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S02 E10" tvg-logo="http://redworld.pro:8880/images/5f2f5fa8ad8989bba06df20a35c52ce2.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S02 E10
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532463.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S02 E11" tvg-logo="http://redworld.pro:8880/images/408666cee40bc01fb9bdd63c6af524ba.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S02 E11
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532464.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S02 E12" tvg-logo="http://redworld.pro:8880/images/b971303485f2cd91329a290c2d6ce330.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S02 E12
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532465.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S03 E01" tvg-logo="http://redworld.pro:8880/images/e7d69c3ef81adfac91cb4e62a19fadce.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S03 E01
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532466.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S03 E02" tvg-logo="http://redworld.pro:8880/images/2db840aa536ceaa65fe686b4e42f9bf9.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S03 E02
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532467.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S03 E03" tvg-logo="http://redworld.pro:8880/images/017b899e0d7ffe096e4ae4b79060719b.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S03 E03
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532468.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S03 E04" tvg-logo="http://redworld.pro:8880/images/fdb1f877d5ce3eb94c681eba765b2447.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S03 E04
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532469.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S03 E05" tvg-logo="http://redworld.pro:8880/images/004ec200f942252fd924a25e3c29c54f.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S03 E05
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532470.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S03 E06" tvg-logo="http://redworld.pro:8880/images/7dc62bd11de9159ea0877245f981678a.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S03 E06
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532471.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S03 E07" tvg-logo="http://redworld.pro:8880/images/7652e8c65ead926cc35b2f393608ceec.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S03 E07
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532472.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S03 E08" tvg-logo="http://redworld.pro:8880/images/1e207b72c06d8a46e81e5a136c42ff52.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S03 E08
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532473.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S03 E09" tvg-logo="http://redworld.pro:8880/images/f3dd2639ce57c14985b2e6c9b48cfd5a.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S03 E09
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532474.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S03 E10" tvg-logo="http://redworld.pro:8880/images/b07fac1f4973e1c6c6ff558baf3268fe.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S03 E10
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532475.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S03 E11" tvg-logo="http://redworld.pro:8880/images/79b20c7367fab3a94d85f84feda83983.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S03 E11
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532476.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S03 E12" tvg-logo="http://redworld.pro:8880/images/0560cfff417b96df8f51672857e948a0.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S03 E12
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532477.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S04 E01" tvg-logo="http://redworld.pro:8880/images/d6bf6ce205a24f89eeb1ec8cf544c6e7.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S04 E01
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532478.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S04 E02" tvg-logo="http://redworld.pro:8880/images/43f82a7dd4996dc4a89043507919096d.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S04 E02
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532479.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S04 E03" tvg-logo="http://redworld.pro:8880/images/8ff58623af7a6e39cb6ad6e34a89e507.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S04 E03
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532480.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S04 E04" tvg-logo="http://redworld.pro:8880/images/352ac839881937feb9acffae40b0cc9a.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S04 E04
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532933.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S04 E05" tvg-logo="http://redworld.pro:8880/images/e60e1be1ea982257e9ae0e1910afe7a4.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S04 E05
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532934.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S04 E06" tvg-logo="http://redworld.pro:8880/images/bd8384efff12370dce282bd166cbe997.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S04 E06
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/532935.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S04 E07" tvg-logo="http://redworld.pro:8880/images/8cb1b55540ae2f57980e994400fb666a.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S04 E07
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/533170.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S04 E08" tvg-logo="http://redworld.pro:8880/images/a1178c25b3187b08de3f42902a16353d.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S04 E08
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/533171.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S04 E09" tvg-logo="http://redworld.pro:8880/images/4adf596e71e408060c2b0a6132581780.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S04 E09
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/533172.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S04 E10" tvg-logo="http://redworld.pro:8880/images/ac10cbcdfe9728d835c300bf3c87681d.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S04 E10
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/534748.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S04 E11" tvg-logo="http://redworld.pro:8880/images/4c70b712d9d6f0a5908bc6dfa8601f97.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S04 E11
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/534749.mp4
-#EXTINF:-1 tvg-id="" tvg-name="La leyenda de Vox Machina S04 E12" tvg-logo="http://redworld.pro:8880/images/4c70b712d9d6f0a5908bc6dfa8601f97.jpg" group-title="⭐️ Series Amazon ",La leyenda de Vox Machina S04 E12
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/534750.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Batman: El enmascarado S01 E01" tvg-logo="http://redworld.pro:8880/images/b981617f040dc377dd42bd5f23645f75.jpg" group-title="⭐️ Series Amazon ",Batman: El enmascarado S01 E01
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/547980.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Batman: El enmascarado S01 E02" tvg-logo="http://redworld.pro:8880/images/35bc9416d14e1af36d93d986c00f4514.jpg" group-title="⭐️ Series Amazon ",Batman: El enmascarado S01 E02
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/547981.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Batman: El enmascarado S01 E03" tvg-logo="http://redworld.pro:8880/images/d3d21cc4e4d69a7233b0dda71eb741aa.jpg" group-title="⭐️ Series Amazon ",Batman: El enmascarado S01 E03
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/547982.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Batman: El enmascarado S01 E04" tvg-logo="http://redworld.pro:8880/images/3295b7b393945f8ee91eb5e90b7b30f4.jpg" group-title="⭐️ Series Amazon ",Batman: El enmascarado S01 E04
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/547983.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Batman: El enmascarado S01 E05" tvg-logo="http://redworld.pro:8880/images/2280d31d2aea11325c466d290375a282.jpg" group-title="⭐️ Series Amazon ",Batman: El enmascarado S01 E05
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/547984.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Batman: El enmascarado S01 E06" tvg-logo="http://redworld.pro:8880/images/dcb33c8a5acbb2b06e09188261cade03.jpg" group-title="⭐️ Series Amazon ",Batman: El enmascarado S01 E06
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/547985.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Batman: El enmascarado S01 E07" tvg-logo="http://redworld.pro:8880/images/3f4f92c2c412614cfbdf233797e326e6.jpg" group-title="⭐️ Series Amazon ",Batman: El enmascarado S01 E07
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/547986.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Batman: El enmascarado S01 E08" tvg-logo="http://redworld.pro:8880/images/d9a4f7a40f8839d7ce7c6a097f4f7304.jpg" group-title="⭐️ Series Amazon ",Batman: El enmascarado S01 E08
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/547987.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Batman: El enmascarado S01 E09" tvg-logo="http://redworld.pro:8880/images/760b2a93e97f3b522db7a2de33c2b3d2.jpg" group-title="⭐️ Series Amazon ",Batman: El enmascarado S01 E09
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/547988.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Batman: El enmascarado S01 E10" tvg-logo="http://redworld.pro:8880/images/5bc3f1376206d1503f70da66c82ba04c.jpg" group-title="⭐️ Series Amazon ",Batman: El enmascarado S01 E10
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/547989.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Batman: El enmascarado S02 E01" tvg-logo="http://redworld.pro:8880/images/4f509de76c0254ae69c3df224e74ac7e.jpg" group-title="⭐️ Series Amazon ",Batman: El enmascarado S02 E01
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/547990.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Batman: El enmascarado S02 E02" tvg-logo="http://redworld.pro:8880/images/0dd083e7bdfde27917e41e3d9326249a.jpg" group-title="⭐️ Series Amazon ",Batman: El enmascarado S02 E02
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/547991.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Batman: El enmascarado S02 E03" tvg-logo="http://redworld.pro:8880/images/3879d855a5adb84440622dbeadff0170.jpg" group-title="⭐️ Series Amazon ",Batman: El enmascarado S02 E03
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/547992.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Batman: El enmascarado S02 E04" tvg-logo="http://redworld.pro:8880/images/18a88d453d7c5d9fb4a3a288716b417e.jpg" group-title="⭐️ Series Amazon ",Batman: El enmascarado S02 E04
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/547993.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Batman: El enmascarado S02 E05" tvg-logo="http://redworld.pro:8880/images/b106c25b9a0138418ee94fd891c03d87.jpg" group-title="⭐️ Series Amazon ",Batman: El enmascarado S02 E05
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/547994.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Batman: El enmascarado S02 E06" tvg-logo="http://redworld.pro:8880/images/c81905eeac902a281b0bcd0613733fd0.jpg" group-title="⭐️ Series Amazon ",Batman: El enmascarado S02 E06
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/547995.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Batman: El enmascarado S02 E07" tvg-logo="http://redworld.pro:8880/images/2bb391ba6763b57598a497355223ea7c.jpg" group-title="⭐️ Series Amazon ",Batman: El enmascarado S02 E07
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/547996.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Batman: El enmascarado S02 E08" tvg-logo="http://redworld.pro:8880/images/dcb18ad1ac96ac04c4f420750c057042.jpg" group-title="⭐️ Series Amazon ",Batman: El enmascarado S02 E08
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/547997.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Batman: El enmascarado S02 E09" tvg-logo="http://redworld.pro:8880/images/774fd5c83b9844c4fb6e67e866a024a4.jpg" group-title="⭐️ Series Amazon ",Batman: El enmascarado S02 E09
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/547998.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Batman: El enmascarado S02 E10" tvg-logo="http://redworld.pro:8880/images/84dcd3bf2e5f6a44cea9b2ef27e00172.jpg" group-title="⭐️ Series Amazon ",Batman: El enmascarado S02 E10
-http://superxlatino.com:8880/series/ZvnEucP8PBMC/Yz2jqkzspubV/547999.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S01 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S01 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/122674.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S01 E02" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S01 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/122675.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S01 E03" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S01 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/122676.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S01 E04" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S01 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/122677.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S01 E05" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S01 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/122678.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S01 E06" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S01 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/122679.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S01 E07" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S01 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/122680.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S01 E08" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S01 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/122681.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S02 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S02 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/122682.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S02 E02" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S02 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/122683.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S02 E03" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S02 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/122684.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S02 E04" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S02 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/122685.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S02 E05" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S02 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/122686.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S02 E06" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S02 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/122687.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S02 E07" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S02 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/122688.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S02 E08" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S02 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/122689.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S03 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S03 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/213687.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S03 E02" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S03 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/213688.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S03 E03" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S03 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/213689.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S03 E04" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S03 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/213690.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S03 E05" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S03 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/213691.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S03 E06" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S03 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/213692.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S03 E07" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S03 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/213693.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S03 E08" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S03 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/213694.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S04 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S04 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/510388.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S04 E02" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S04 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/510389.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S04 E03" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S04 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/510390.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S04 E04" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S04 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/510391.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S04 E05" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S04 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/510392.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S04 E06" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S04 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/510393.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S04 E07" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S04 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/510394.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S04 E08" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S04 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/510395.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Chespirito: Sin querer queriendo S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8oIQgw29NCd8EIazLetxHAHzdg7.jpg" group-title="ZONA HBO MAX",Chespirito: Sin querer queriendo S01 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/607395.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Chespirito: Sin querer queriendo S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8oIQgw29NCd8EIazLetxHAHzdg7.jpg" group-title="ZONA HBO MAX",Chespirito: Sin querer queriendo S01 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/607916.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Chespirito: Sin querer queriendo S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8oIQgw29NCd8EIazLetxHAHzdg7.jpg" group-title="ZONA HBO MAX",Chespirito: Sin querer queriendo S01 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/608691.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Chespirito: Sin querer queriendo S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8oIQgw29NCd8EIazLetxHAHzdg7.jpg" group-title="ZONA HBO MAX",Chespirito: Sin querer queriendo S01 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/609144.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Chespirito: Sin querer queriendo S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8oIQgw29NCd8EIazLetxHAHzdg7.jpg" group-title="ZONA HBO MAX",Chespirito: Sin querer queriendo S01 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/609681.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Chespirito: Sin querer queriendo S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8oIQgw29NCd8EIazLetxHAHzdg7.jpg" group-title="ZONA HBO MAX",Chespirito: Sin querer queriendo S01 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/610142.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Chespirito: Sin querer queriendo S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8oIQgw29NCd8EIazLetxHAHzdg7.jpg" group-title="ZONA HBO MAX",Chespirito: Sin querer queriendo S01 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/610556.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Chespirito: Sin querer queriendo S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8oIQgw29NCd8EIazLetxHAHzdg7.jpg" group-title="ZONA HBO MAX",Chespirito: Sin querer queriendo S01 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/611216.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S01 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124314.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S01 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124315.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S01 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124316.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S01 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124317.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S01 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124318.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S01 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124319.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S01 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124320.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S01 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124321.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S01 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124322.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S01 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124323.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S01 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S01 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124324.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S01 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S01 E12
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124325.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S01 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S01 E13
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124326.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S01 E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S01 E14
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124327.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S01 E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S01 E15
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124328.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S01 E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S01 E16
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124329.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S01 E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S01 E17
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124330.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S01 E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S01 E18
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124331.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S01 E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S01 E19
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124332.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S01 E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S01 E20
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124333.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S01 E21" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S01 E21
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124334.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S01 E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S01 E22
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124335.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S01 E23" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S01 E23
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124336.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S01 E24" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S01 E24
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124337.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S01 E25" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S01 E25
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124338.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S01 E26" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S01 E26
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124339.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S02 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S02 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124340.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S02 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S02 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124341.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S02 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S02 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124342.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S02 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S02 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124343.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S02 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S02 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124344.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S02 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S02 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124345.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S02 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S02 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124346.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S02 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S02 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124347.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S02 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S02 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124348.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S02 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S02 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124349.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S02 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S02 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124350.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S02 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S02 E12
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124351.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S02 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S02 E13
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124352.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S02 E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S02 E14
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124353.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S02 E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S02 E15
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124354.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S02 E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S02 E16
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124355.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S02 E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S02 E17
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124356.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S02 E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S02 E18
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124357.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S02 E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S02 E19
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124358.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S02 E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S02 E20
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124359.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S02 E21" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S02 E21
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124360.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S02 E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S02 E22
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124361.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S02 E23" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S02 E23
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124362.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S02 E24" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S02 E24
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124363.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S02 E25" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S02 E25
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124364.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S02 E26" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S02 E26
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124365.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S03 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S03 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124366.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S03 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S03 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124367.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S03 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S03 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124368.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S03 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S03 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124369.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S03 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S03 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124370.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S03 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S03 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124371.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S03 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S03 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124372.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S03 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S03 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124373.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S03 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S03 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124374.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S03 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S03 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124375.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S03 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S03 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124376.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S03 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S03 E12
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124377.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S03 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S03 E13
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/124378.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="IZZI | TLC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/TLC-Logo_2016.png/800px-TLC-Logo_2016.png" group-title="ZONA IZZI",IZZI | TLC
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/576550.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PA | RPC CANAL 4" tvg-logo="https://i.imgur.com/qFPfkdC.png" group-title="PANAMÁ",PA | RPC CANAL 4
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/46570.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Stargate: Puerta a las estrellas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3mKvXGYCjoSv3FJN85iislnlD1d.jpg" group-title="FICCIÓN",Stargate: Puerta a las estrellas
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/14311.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Superman II" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3ymtd76B8SkEcd51tQ1mzNf36s3.jpg" group-title="FICCIÓN",Superman II
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/14313.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El rey escorpión" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aKuouKg9pHiWe1Nu1YsEREBdGsM.jpg" group-title="FICCIÓN",El rey escorpión
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/14257.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Cincuenta sombras de Grey" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mNZcZOIlTwDKd30xLnRR4p0ZELg.jpg" group-title="DRAMA DUAL AUDIO",Cincuenta sombras de Grey
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/225546.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Cincuenta sombras liberadas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sM8hwgWZlmZf0h4aOkNopb3HBIo.jpg" group-title="DRAMA DUAL AUDIO",Cincuenta sombras liberadas
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/225544.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Cincuenta sombras más oscuras" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jvBAQOg2ObZKYXZGxYSz3Fkr7Qt.jpg" group-title="DRAMA DUAL AUDIO",Cincuenta sombras más oscuras
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/225543.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="La Liga de la Justicia: La nueva frontera" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AmaSvf4Muh0tERE6qNZZaiTN1Rr.jpg" group-title="ANIMACIÓN DUAL AUDIO",La Liga de la Justicia: La nueva frontera
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/227048.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="La Liga de la Justicia: Perdición" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n8V3EJxD78JZvKputjBCAgPjB3x.jpg" group-title="ANIMACIÓN DUAL AUDIO",La Liga de la Justicia: Perdición
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/227044.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Injustice" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kgHNxYZc6vXzb9i91Y3cie6fDFi.jpg" group-title="ANIMACIÓN DUAL AUDIO",Injustice
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/227032.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Frozen 2" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jnFCk7qGGWop2DgfnJXeKLZFuBq.jpg" group-title="ANIMACIÓN DUAL AUDIO",Frozen 2
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/226982.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Batman: Capucha Roja" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p8UzVTfi9ualTRzS7o8za8ctAAI.jpg" group-title="ANIMACIÓN DUAL AUDIO",Batman: Capucha Roja
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/226852.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Batman: Alma de Dragón" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vbwe6wuBBErsikY3xEnmMzx90CI.jpg" group-title="ANIMACIÓN DUAL AUDIO",Batman: Alma de Dragón
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/226836.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Atlantis: El imperio perdido" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uR7AKWMDTwyAub5r4QoPPiJImvx.jpg" group-title="ANIMACIÓN DUAL AUDIO",Atlantis: El imperio perdido
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/226791.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Atlantis: El regreso de Milo" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cGL75ElUUClVs8kpXbVcaUxmgbd.jpg" group-title="ANIMACIÓN DUAL AUDIO",Atlantis: El regreso de Milo
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/226790.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viernes 13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wYQA4UwVLaI4Sf0d5IXEhGO2Ueh.jpg" group-title="SAGAS",Viernes 13
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/132134.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="American Pie" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bOTrvXIrfVzZa00I2AXCCGI2Nqp.jpg" group-title="SAGAS",American Pie
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/132013.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Leprechaun 3 (El duende 3)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/t7ruHSlWBUZphIxgUv8MD9xMv4K.jpg" group-title="SAGAS",Leprechaun 3 (El duende 3)
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/95366.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="300: El origen de un imperio" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cbt5wY4rCe63JBmNYnJytJpFhnm.jpg" group-title="60 FPS",300: El origen de un imperio
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/225356.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="300" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h7Lcio0c9ohxPhSZg42eTlKIVVY.jpg" group-title="60 FPS",300
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/225355.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Saw X" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nzVkXj1IX0BNoYzpTVogtkcCStf.jpg" group-title="4K",Saw X
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/514684.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="La matanza de Texas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6GVnIHoUDsqf1ICQR9ovRReuNke.jpg" group-title="TERROR",La matanza de Texas
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/14923.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="En busca del arca perdida" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tECLVwLCMexSkls33RTCwedRZ6d.jpg" group-title="AVENTURA",En busca del arca perdida
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/94916.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Yu-Gi-Oh! La Película: Pirámide de la Luz" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cchfgNjkyEfjxdC7PLJzclitaNW.jpg" group-title="ANIMACIÓN",Yu-Gi-Oh! La Película: Pirámide de la Luz
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/95099.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Kickboxer" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tzEOkUn5708fQvF0bOPB5bLLRNk.jpg" group-title="ACCIÓN",Kickboxer
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/94931.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Punisher 2: Zona de guerra" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8X2r09vhgGc4dk0Es3jr2gFSD8o.jpg" group-title="ACCIÓN",Punisher 2: Zona de guerra
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/13590.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Karate Kid II, la historia continúa" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fOfjKdFdzDbbArgxk1sOLpQ211g.jpg" group-title="ACCIÓN",Karate Kid II, la historia continúa
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/13474.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Blade" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dCsTsFX4PT9wewpKYaddwPHYI3A.jpg" group-title="PELÍCULAS RETRO",Blade
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/233795.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Godzilla Minus One" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q35kdC8ci9Fm2gVQazJdsohtGpD.jpg" group-title="ESTRENOS 2024",Godzilla Minus One
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/544952.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Mortal Kombat Legends: La venganza de Scorpion" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sqBl12v4AXVoc5PmeGnd8oZ7HHY.jpg" group-title="ANIMACIÓN DUAL AUDIO",Mortal Kombat Legends: La venganza de Scorpion
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/227145.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Rocky III" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sHI45vT6yGST06JtzZ5UFcySysN.jpg" group-title="ACCIÓN",Rocky III
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/13548.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Alita: Ángel de combate" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gn2OqceeLGLrPy5Abz2dceB0po8.jpg" group-title="FICCIÓN DUAL AUDIO",Alita: Ángel de combate
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/224692.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Superman vs. La Élite" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8uAe1Zb8kMQOaRnCmXaoaAyGwNN.jpg" group-title="DC UNIVERSE",Superman vs. La Élite
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/132117.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Superman viaja al sol" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/30GAgK0SvrRoopHlEcrchXqD0hf.jpg" group-title="DC UNIVERSE",Superman viaja al sol
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/132116.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Superman: Sin límites" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yNuYHiZTr1zl4qPcTVXTW8QAxT6.jpg" group-title="DC UNIVERSE",Superman: Sin límites
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/132115.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Acorralado" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sYHRcd9p3rV3t3w8MHGaA7wdIBl.jpg" group-title="PELÍCULAS RETRO",Acorralado
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/415097.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Terminator" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kbPqRWsGS1siVUeEFVtLKloTG0Y.jpg" group-title="PELÍCULAS RETRO",Terminator
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/235565.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Superman II: El montaje de Richard Donner" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uqYl0YV4PeKPZfhjwlO9wu2VvRh.jpg" group-title="PELÍCULAS RETRO",Superman II: El montaje de Richard Donner
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/235179.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Rápidos y Furiosos 9" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/TX1T3c3CDBN0y8iDNvlQbtiA5Z.jpg" group-title="VERSIONES ESPECIALES",Rápidos y Furiosos 9
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/214239.mkv
+
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Barry S02 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/gtDpbcAmovEM311c7LPdmS3T482.jpg" group-title="ZONA HBO MAX",Barry S02 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/100657.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Barry S02 E02" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/gtDpbcAmovEM311c7LPdmS3T482.jpg" group-title="ZONA HBO MAX",Barry S02 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/100658.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Barry S02 E03" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/gtDpbcAmovEM311c7LPdmS3T482.jpg" group-title="ZONA HBO MAX",Barry S02 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/100659.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Barry S02 E04" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/gtDpbcAmovEM311c7LPdmS3T482.jpg" group-title="ZONA HBO MAX",Barry S02 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/100660.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Barry S02 E05" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/gtDpbcAmovEM311c7LPdmS3T482.jpg" group-title="ZONA HBO MAX",Barry S02 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/100661.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Barry S02 E06" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/gtDpbcAmovEM311c7LPdmS3T482.jpg" group-title="ZONA HBO MAX",Barry S02 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/100662.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Barry S02 E07" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/gtDpbcAmovEM311c7LPdmS3T482.jpg" group-title="ZONA HBO MAX",Barry S02 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/100663.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Barry S02 E08" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/gtDpbcAmovEM311c7LPdmS3T482.jpg" group-title="ZONA HBO MAX",Barry S02 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/100664.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Barry S03 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/gtDpbcAmovEM311c7LPdmS3T482.jpg" group-title="ZONA HBO MAX",Barry S03 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/644853.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Barry S03 E02" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/gtDpbcAmovEM311c7LPdmS3T482.jpg" group-title="ZONA HBO MAX",Barry S03 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/644854.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Barry S03 E03" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/gtDpbcAmovEM311c7LPdmS3T482.jpg" group-title="ZONA HBO MAX",Barry S03 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/644855.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Barry S03 E04" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/gtDpbcAmovEM311c7LPdmS3T482.jpg" group-title="ZONA HBO MAX",Barry S03 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/644856.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Barry S03 E05" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/gtDpbcAmovEM311c7LPdmS3T482.jpg" group-title="ZONA HBO MAX",Barry S03 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/644857.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Barry S03 E06" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/gtDpbcAmovEM311c7LPdmS3T482.jpg" group-title="ZONA HBO MAX",Barry S03 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/644858.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Barry S03 E07" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/gtDpbcAmovEM311c7LPdmS3T482.jpg" group-title="ZONA HBO MAX",Barry S03 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/644859.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Barry S03 E08" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/gtDpbcAmovEM311c7LPdmS3T482.jpg" group-title="ZONA HBO MAX",Barry S03 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/644860.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Duna: La profecía S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kwWQHEBTL2TrUFcINqgLjSJdqIQ.jpg" group-title="ZONA HBO MAX",Duna: La profecía S01 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/568077.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Duna: La profecía S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kwWQHEBTL2TrUFcINqgLjSJdqIQ.jpg" group-title="ZONA HBO MAX",Duna: La profecía S01 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/568961.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Duna: La profecía S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kwWQHEBTL2TrUFcINqgLjSJdqIQ.jpg" group-title="ZONA HBO MAX",Duna: La profecía S01 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/570287.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Duna: La profecía S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kwWQHEBTL2TrUFcINqgLjSJdqIQ.jpg" group-title="ZONA HBO MAX",Duna: La profecía S01 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/573146.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Duna: La profecía S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kwWQHEBTL2TrUFcINqgLjSJdqIQ.jpg" group-title="ZONA HBO MAX",Duna: La profecía S01 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/573973.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Duna: La profecía S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kwWQHEBTL2TrUFcINqgLjSJdqIQ.jpg" group-title="ZONA HBO MAX",Duna: La profecía S01 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/574614.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pingüino S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mW2qLgX1Z336obi5rWKQFaKw98n.jpg" group-title="ZONA HBO MAX",El Pingüino S01 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/573916.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pingüino S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mW2qLgX1Z336obi5rWKQFaKw98n.jpg" group-title="ZONA HBO MAX",El Pingüino S01 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/573910.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pingüino S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mW2qLgX1Z336obi5rWKQFaKw98n.jpg" group-title="ZONA HBO MAX",El Pingüino S01 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/573911.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pingüino S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mW2qLgX1Z336obi5rWKQFaKw98n.jpg" group-title="ZONA HBO MAX",El Pingüino S01 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/573912.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pingüino S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mW2qLgX1Z336obi5rWKQFaKw98n.jpg" group-title="ZONA HBO MAX",El Pingüino S01 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/573913.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pingüino S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mW2qLgX1Z336obi5rWKQFaKw98n.jpg" group-title="ZONA HBO MAX",El Pingüino S01 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/573917.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pingüino S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mW2qLgX1Z336obi5rWKQFaKw98n.jpg" group-title="ZONA HBO MAX",El Pingüino S01 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/573914.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pingüino S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mW2qLgX1Z336obi5rWKQFaKw98n.jpg" group-title="ZONA HBO MAX",El Pingüino S01 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/573915.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S01 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S01 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/121798.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S01 E02" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S01 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/121799.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S01 E03" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S01 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/121800.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S01 E04" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S01 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/121801.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S01 E05" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S01 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/121802.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S01 E06" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S01 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/121803.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S01 E07" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S01 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/121804.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S01 E08" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S01 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/121805.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S01 E09" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S01 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/121806.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S01 E10" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S01 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/121807.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S01 E11" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S01 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/121808.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S01 E12" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S01 E12
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/121810.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S01 E13" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S01 E13
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/121809.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S02 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S02 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/121823.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S02 E02" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S02 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/121816.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S02 E03" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S02 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/121817.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S02 E04" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S02 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/121818.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S02 E05" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S02 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/121820.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S02 E06" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S02 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/121821.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S02 E07" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S02 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/121819.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S02 E08" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S02 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/121822.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S02 E09" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S02 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/121811.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S02 E10" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S02 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/121812.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S02 E11" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S02 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/121813.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S02 E12" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S02 E12
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/121814.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S02 E13" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S02 E13
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/121815.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S03 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S03 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/394221.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S03 E02" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S03 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/394222.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S03 E03" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S03 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/394223.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S04 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S04 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/577842.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S04 E02" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S04 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/577843.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S04 E03" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S04 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/577844.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S04 E04" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S04 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/577845.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S04 E05" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S04 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/577846.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S04 E06" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S04 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/577847.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S04 E07" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S04 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/577848.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S04 E08" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S04 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/577849.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S04 E09" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S04 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/577850.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S04 E10" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S04 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/577851.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S05 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S05 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/577852.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S05 E02" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S05 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/578187.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S05 E03" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S05 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/588468.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S05 E04" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S05 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/589306.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S05 E05" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S05 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/589890.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S05 E06" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S05 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/590463.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S05 E07" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S05 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/591143.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S05 E08" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S05 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/591832.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S05 E09" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S05 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/592414.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S05 E10" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S05 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/592861.mkv
