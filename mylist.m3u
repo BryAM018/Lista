@@ -1,17 +1,7 @@
 #EXTM3U 
 #EXT-X-SESSION-DATA:DATA-ID="com.xui.1_8_1r10"
-#EXTINF:-1 tvg-id="" tvg-name="13 Cultura | CL" tvg-logo="https://cdn.m3u.cl/logo/1193_13_Cultura.png" group-title="CHILE",13 Cultura 
-https://redirector.dps.live/hls/13cultura/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="CL• 13 FESTIVAL (HD)" tvg-logo="https://i.postimg.cc/YCnWrsrF/13P.png" group-title="CHILE",13 FESTIVAL (HD)
-https://redirector.dps.live/hls/13festival/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="13T.cl@SD" tvg-name="CL | 13 TELESERIES" tvg-logo="https://i.imgur.com/csBNi2L.png" group-title="CHILE",13 Teleseries (720p)
 https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CL• 13 TELESERIES (HD)" tvg-logo="https://i.postimg.cc/GhnPVVth/13t.png" group-title="CHILE",13 TELESERIES (HD)
-https://redirector.dps.live/hls/13t/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="13 Pop | CL" tvg-logo="https://cdn.m3u.cl/logo/1033_13_Pop.png" group-title="CHILE",13 Pop 
-https://redirector.dps.live/hls/13pop/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="13 Viajes | CL" tvg-logo="https://cdn.m3u.cl/logo/1684_13_Viajes.png" group-title="CHILE",13 Viajes 
-https://redirector.dps.live/hls/13viajes/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="AhoraTV.do@SD" tvg-name="Ahora TV (720p)" tvg-logo="https://i.imgur.com/dyJyuXc.png" group-title="REP. DOMINICANA",Ahora TV (1080p)
 https://stream.haislin.com/ahoratv/index.m3u8
 #EXTINF:-1 tvg-id="AMCenEspanol.us@SD"tvg-name="CINE | AMC " tvg-logo="http://redworld.pro:8880/images/14559c93390a442b7e09e33ad58a18a9.jpg" group-title="USA",AMC en Espanol (1080p) 
@@ -32,7 +22,7 @@ https://streaming.onnethn.com/AXN_HD/playlist.m3u8
 http://45.167.1.138:8000/play/a04s
 #EXTINF:-1 tvg-id="Bandamax.mx@SD" tvg-name="MX | Bandamax " tvg-logo="http://www.tmsimg.com/assets/s18101_h3_aa.png" group-title="MEXICO",Bandamax (1080p)
 https://streaming.onnethn.com/Bandamax/index.m3u8
-#EXTINF:-1 tvg-id="beINSPORTSXTRA.us@SD" tvg-name="beIN SPORTS XTRA 1" tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="USA",beIN SPORTS XTRA (1080p)
+#EXTINF:-1 tvg-id="beINSPORTSXTRA.us@SD" tvg-name="beIN SPORTS XTRA " tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="USA",beIN SPORTS XTRA (1080p)
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="beINSportsXtra1.qa@SD",beIN Sports Xtra 1 (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
@@ -94,7 +84,7 @@ https://rcntv-rcnmas-1-us.roku.wurl.tv/playlist.m3u8
 https://stream1.bitred.cl/rcn-novelas/index.m3u8
 #EXTINF:-1 tvg-id="CNNenEspanol.us@SD" tvg-name="CNN ESPAÑOL" tvg-logo="https://secure.gravatar.com/blavatar/b238e5839cd6b86e354c397f8c58c295?s=200&ts=1559688083" group-title="USA",CNN en Espanol (1080p)
 https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CNN en Español" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/919cb801-a714-4e26-b4b1-9fe8e5586375.jpeg" group-title="NOTICIAS",CNN en Español
+#EXTINF:-1 tvg-id="" tvg-name="CNN en Español" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4c/Logotipo_de_CNN_en_Espa%C3%B1ol_%281997-2010%29.png" group-title="NOTICIAS",CNN en Español
 https://amg00803-amg00803c3-rakuten-us-5347.playouts.now.amagi.tv/playlist/amg00803-cnnfastinternational-cnnesponal-rakutenus/playlist.m3u8?ads_amagi_channel=948&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=com.rakuten.tv&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_classification=0&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_env=prod&ads_gam_correlator=&ads_gdpr_consent=&ads_market=es&ads_os_language=&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_ppid=&ads_rtv_content_id=6425&ads_rtv_content_language=spa&ads_rtvid=271859&ads_streaming_id=202642fd-27a1-4aff-88ee-7186acd464d4&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_uxloc=&ads_user_type=visitor
 #EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us@Panregional" tvg-name="USA | COMEDY CENTRAL" tvg-logo="http://apkip.tv/logos/USA/ComedyCentral.us.png" group-title="USA",Comedy Central Latin America (1080p)
 http://15.204.246.24:8080/ComedyCentralHD/index.m3u8
@@ -124,7 +114,7 @@ https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
 #EXTINF:-1 tvg-id="Ecuavisa.ec@Guayaquil" tvg-name="Ecuavisa [Gquil]"  tvg-logo="https://i.ibb.co/xDQ0sKg/ecuavisa.png" group-title="ECUADOR",Ecuavisa Guayaquil
 https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8
-#EXTINF:-1 tvg-id="Ecuavisa.ec@Quito" tvg-id="ecuavisa.ec" tvg-name="EC | ECUAVISA QUITO " tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f2/Ecuavisa_Logo_2019.png" group-title="ECUADOR",Ecuavisa (1080p)
+#EXTINF:-1 tvg-id="ecuavisa.ec" tvg-name="EC | ECUAVISA QUITO " tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f2/Ecuavisa_Logo_2019.png" group-title="ECUADOR",Ecuavisa (1080p)
 http://186.33.57.100:8000/play/a2cl/index.m3u8
 #EXTINF:-1 tvg-id="ElGourmet.ar@South" tvg-name="EN | EL GOURMET " tvg-logo="https://i.ibb.co/gVTnyDm/GOUE.png" group-title="ARGENTINA",El Gourmet South (1080p)
 https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
@@ -158,8 +148,6 @@ http://186.33.57.100:8000/play/a2po/index.m3u8
 http://186.33.57.100:8000/play/a2on/index.m3u8
 #EXTINF:-1 tvg-id="FOXCentral.mx@Nicaragua"tvg-name="ET | FOX" tvg-logo="https://w7.pngwing.com/pngs/831/264/png-transparent-fox-channel-television-show-fox-international-channels-fox-life-fox-television-angle-animals.png" group-title="USA",FOX Central Nicaragua (1080p)
 http://186.33.57.100:8000/play/a2r5/index.m3u8
-#EXTINF:-1 tvg-id="FOX.mx@HD" tvg-name="US: Fox HD" tvg-logo="https://imgx.fubo.tv/station_logos/fox_new_c.png" group-title="MEXICO",FOX (1080p)
-http://186.33.57.100:8000/play/a1t9/index.m3u8
 #EXTINF:-1 tvg-id="FUTV.cr@SD" tvg-name="CR | FUTV" tvg-logo="https://ticourbano.com/wp-content/uploads/2020/01/FUTV-Costa-Rica-2020.jpg" group-title="COSTA RICA",FUTV (720p)
 http://186.33.57.100:8000/play/a179/index.m3u8
 #EXTINF:-1 tvg-id="FXLatinAmerica.us@Panregional" tvg-name="EN | FX " tvg-logo="https://www.seekpng.com/png/full/302-3027403_fx-logo-fx-logo-white-png.png" group-title="LATINO",FX Latin America 
@@ -180,7 +168,7 @@ http://15.204.246.24:8080/HBOPlusHD/index.m3u8
 https://cdnbarinas.tvzamora.com/hbopop/index.m3u8
 #EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="HBO XTREME (HD)" tvg-logo="http://puntoz.net/LOGOS/hboxtreamb.png" group-title="LATINO",HBO Xtreme Latin America (1080p)
 https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8
-#EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="CINE | HBO XTREME " tvg-logo="https://i.postimg.cc/q7SD1rYX/HBO-XTREME-HD.png" group-title="LATINO",HBO Xtreme Latin America (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="CINE | HBO XTREME " tvg-logo="https://i.postimg.cc/q7SD1rYX/HBO-XTREME-HD.png" group-title="USA",HBO Xtreme Latin America (1080p) [Geo-blocked]
 http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8
 #EXTINF:-1 tvg-id="HistoryLatinAmerica.us@Panregional" tvg-name="HISTORY " tvg-logo="http://apkip.tv/logos/USA/History.us.png" group-title="USA",History Latin America 
 http://15.204.246.24:8080/HistoryHD/index.m3u8
@@ -206,10 +194,8 @@ http://45.171.108.253:8888/LATINA/index.m3u8
 https://streaming.onnethn.com/LAS_ESTRELLAS_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="LaRed.cl@SD" tvg-name="CL | LA RED " tvg-logo="http://redworld.pro:8880/images/bcfd743e350fccf33546292fffc48b26.png" group-title="CHILE",La Red 
 https://tv-mgmt.gtd.cl/bpk-tv/LARED/default/index.m3u8
-#EXTINF:-1 tvg-id="MakroDigitalTelevision.ec@SD"  tvg-name="MakroDigital Television (1080p)" tvg-logo="https://makrodigitaltelevision.com/logo.jpg" group-title="ECUADOR",MakroDigital Television (1080p)
+#EXTINF:-1 tvg-id="MakroDigitalTelevision.ec@SD" tvg-name="MakroDigital Television (1080p)" tvg-logo="https://makrodigitaltelevision.com/logo.jpg" group-title="ECUADOR",MakroDigital Television (1080p)
 http://205.235.6.29:8000/play/a0wp/index.m3u8
-#EXTINF:-1 tvg-id="MAXAnime.ve@SD" tvg-name="MAX Anime (720p)" tvg-logo="https://i.imgur.com/Oj3hEBh.jpg" group-title="LATINO",MAX Anime (1080p)
-https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
 #EXTINF:-1 tvg-id="mega.cl" tvg-name="MEGA (HD)" tvg-logo="https://i.postimg.cc/FHz0t4yc/mega.png" group-title="CHILE",MEGA 
 https://unlimited2-cl-isp.dps.live/mega/mega.smil/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="Mega.cl@SD" tvg-name="CL | MEGA" tvg-logo="https://i.imgur.com/2OL8sHD.png" group-title="CHILE",Mega (1080p)
@@ -448,6 +434,10 @@ https://unlimited2-cl-isp.dps.live/uct/uct.smil/playlist.m3u8?PlaylistM3UCL
 https://tv.arkeo.cl:1936/unetev/unetev/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="TVGloboSaoPaulo.br@SD",TV Globo Sao Paulo (720p)
 https://streaming.sattvgo.com.br/GLOBO_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="RaiSport.it@SD",Rai Sport (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/rai-sport/index.m3u8
+#EXTINF:-1 tvg-id="SkySportMax.it@SD",Sky Sport Max (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-max/index.m3u8
 
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: D4ZN 2 FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/200px-DAZN_Logo_Master.svg.png" group-title="PORTUGAL+",PT: D4ZN 2 FHD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/590131.ts
@@ -525,8 +515,6 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/177328.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/481992.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="telefe.ar" tvg-name="AR | TELEFÉ HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ac/Telefe.png" group-title="ARGENTINA",AR | TELEFÉ HD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/12933.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BO | TIGO SPORTS 2 HD" tvg-logo="https://play-lh.googleusercontent.com/ATDzhvgLEh3EvWctHOUoyuvkNU-NgisI8mTTCmzJEvnfsuOVtFGOqLH0MrK2B2DyhZvT" group-title="BOLIVIA",BO | TIGO SPORTS 2 HD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/485254.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="claro.sports.co" tvg-name="DEP | CLARO SPORTS HD" tvg-logo="https://static.epg.best/co/ClaroSports.co.png" group-title="DEPORTES",DEP | CLARO SPORTS HD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/164262.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="aztecamundo.mx" tvg-name="MX | AZ MUNDO" tvg-logo="https://cdn.storage.foromedios.com/gallery/category_2/large.gallery_1163_2_32434.png.09476cd90d78c2f0ab3a71f63cac5cf6.png" group-title="MÉXICO",MX | AZ MUNDO
@@ -535,8 +523,6 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/186631.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/52965.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BR | SPORTV 3 HD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/SporTV_3_logo_2011.png/1280px-SporTV_3_logo_2011.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="BRASIL",BR | SPORTV 3 HD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/236459.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="MOVISTAR SERIESMANIA HD" tvg-logo="https://www.andorratelecom.ad/documents/33347/2970868/21-m-seriesmania.png" group-title="MOVISTAR",MOVISTAR SERIESMANIA HD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/59536.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="IT | RAI SPORT 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Rai_Sport_2_Logo_2010.svg/langfr-300px-Rai_Sport_2_Logo_2010.svg.png" group-title="ITALIA",IT | RAI SPORT 1
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/215441.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: Eleven Sports 1 FHD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/90929690281.png" group-title="PORTUGAL+",PT: Eleven Sports 1 FHD
