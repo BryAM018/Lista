@@ -12,9 +12,7 @@ http://138.59.177.78:9999/play/a08q/index.m3u8
 https://unlimited6-cl.dps.live/atv/atv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Antofagasta TV | CL" tvg-logo="https://cdn.m3u.cl/logo/71_Antofagasta_TV.png" group-title="CHILE",Antofagasta TV 
 https://unlimited1-cl-isp.dps.live/atv/atv.smil/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="AXNLatinAmerica.us@Andes" tvg-name="LA: AXN" tvg-logo="https://docdog.top/logo/countries/latino/axn.png" group-title="LATINO",AxN Latin America Andes 
-http://15.204.246.24:8080/AXNHD/index.m3u8
-#EXTINF:-1 tvg-id="AXNLatinAmerica.us@Andes" tvg-name="AXN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/37/AXN_Logo.PNG" group-title="LATINO",AXN Latin America Andes (1080p)
+#EXTINF:-1 tvg-id="AXNLatinAmerica.us@Andes" tvg-name="LA: AXN" tvg-logo="https://docdog.top/logo/countries/latino/axn.png" group-title="LATINO",AXN Latin America Andes (1080p)
 http://181.78.8.199:8000/play/a0cu/index.m3u8
 #EXTINF:-1 tvg-id="AXNLatinAmerica.us@South" tvg-name="AXN " tvg-logo="https://i.ibb.co/Hxt8qXB/axn.png" group-title="USA",AXN Latin
 https://streaming.onnethn.com/AXN_HD/playlist.m3u8
@@ -46,8 +44,6 @@ http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8
 #EXTINF:-1 tvg-id="Canal10.sv@SD" tvg-name="SV | CANAL 10" tvg-logo="http://redworld.pro:8880/images/cd6a352a8383b27243e5422bc15abc7f.png" group-title="El Salvador",Canal 10 (1080p)
 http://186.33.57.100:8000/play/a1xa/index.m3u8
-#EXTINF:-1 tvg-id="canal13.cl" tvg-name="CL | CANAL 13" tvg-logo="http://redworld.pro:8880/images/a67edae422309f893a73707b38e9ca09.png" group-title="CHILE",Canal 13
-http://15.204.246.24:8080/Canal13HD/index.m3u8
 #EXTINF:-1 tvg-id="Canal13.cl@SD" tvg-name="CL | CANAL 13 " tvg-logo="http://imgfz.com/i/me042UC.jpeg" group-title="CHILE",Canal 13 (1080p)
 http://186.33.57.100:8000/play/a1yh/index.m3u8
 #EXTINF:-1 tvg-id="TVSurCanal14.cr@SD" tvg-name="CR | Canal 14 Tv Sur" tvg-logo="https://i.imgur.com/OpHYYZA.png" group-title="COSTA RICA",TV Sur Canal 14 (1080p)
@@ -62,8 +58,6 @@ https://stream.haislin.com/14tv/index.m3u8
 http://181.78.17.228:8081/CARACOL-HD/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-name="CO | CARACOL" tvg-logo="http://redworld.pro:8880/images/9cf64731edc6d4c3323718c6eb8138cd.png" group-title="COLOMBIA",Caracol TV
 http://181.78.8.199:8000/play/a0jz/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-name="CO | CARACOL 01" tvg-logo="http://ltv.ddns.net:8080/images/caracol.png" group-title="COLOMBIA",Caracol 
-https://tinyurl.com/COLcanalcaracol
 #EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-name="CO | CARACOL HD" tvg-logo="https://i.postimg.cc/N0JB6HBv/CARACOL-HD.png" group-title="COLOMBIA",Caracol TV (1080p)
 http://181.205.130.194:4000/play/a0dz
 #EXTINF:-1 tvg-id="CaracolHD2.co@SD" tvg-name="COL-Caracol HD2 " tvg-logo="https://i.imgur.com/Fww94l9.png" group-title="COLOMBIA",Caracol HD2 (1080p)
@@ -86,8 +80,6 @@ https://stream1.bitred.cl/rcn-novelas/index.m3u8
 https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CNN en Español" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4c/Logotipo_de_CNN_en_Espa%C3%B1ol_%281997-2010%29.png" group-title="NOTICIAS",CNN en Español
 https://amg00803-amg00803c3-rakuten-us-5347.playouts.now.amagi.tv/playlist/amg00803-cnnfastinternational-cnnesponal-rakutenus/playlist.m3u8?ads_amagi_channel=948&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=com.rakuten.tv&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_classification=0&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_env=prod&ads_gam_correlator=&ads_gdpr_consent=&ads_market=es&ads_os_language=&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_ppid=&ads_rtv_content_id=6425&ads_rtv_content_language=spa&ads_rtvid=271859&ads_streaming_id=202642fd-27a1-4aff-88ee-7186acd464d4&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_uxloc=&ads_user_type=visitor
-#EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us@Panregional" tvg-name="USA | COMEDY CENTRAL" tvg-logo="http://apkip.tv/logos/USA/ComedyCentral.us.png" group-title="USA",Comedy Central Latin America (1080p)
-http://15.204.246.24:8080/ComedyCentralHD/index.m3u8
 #EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us@Panregional" tvg-name="COMEDY CENTRAL " tvg-logo="http://ltv.ddns.net:8080/images/45383785-db59-475f-aa82-1735b7d5c9db.jpg" group-title="LATINO",Comedy Central Latin
 http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
 #EXTINF:-1 tvg-id="CostaRicaChannel.cr@SD" tvg-name="CR | Costa Rica Channel" tvg-logo="https://i.imgur.com/N4pFVVF.png" group-title="COSTA RICA",Costa Rica Channel 
@@ -134,8 +126,6 @@ https://estrellatv-oando.amagi.tv/playlist.m3u8
 https://estrellatv-roku.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ESPNLatinAmerica.us@Mexico" tvg-name="ESPN 1 " tvg-logo="https://i.pinimg.com/originals/94/07/fa/9407fa33a1873b022ed3169d51ea6aff.png" group-title="MEXICO",ESPN Latin America Mexico (1080p)
 http://168.228.44.241:9997/play/a06p/index.m3u8
-#EXTINF:-1 tvg-id="FMMundo.ec@SD" tvg-name="FM Mundo (1080p)" tvg-logo="https://i.imgur.com/1nNnYQO.png" group-title="ECUADOR",FM Mundo (1080p)
-https://video2.makrodigital.com/fmmundo/fmmundo/playlist.m3u8
 #EXTINF:-1 tvg-id="FoxSports1.us@HD" tvg-name="USA: FOX SPORTS 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e5/Fox_Sports_Netherlands_Logo.png" group-title="USA",FOX Sports
 https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8
 #EXTINF:-1 tvg-id="FOXCentral.mx@CostaRica" tvg-name="FOX" tvg-logo="http://restreamlatam.online:80/images/8uStHqx6XBm2WBfeN1XPida4uGljdjBREW0qZHLONxNK0WFJbysojAW6SPqCxcgaXYZMWu2VWIheWEXpZPziLA.png" group-title="USA",FOX Central
@@ -154,20 +144,12 @@ http://186.33.57.100:8000/play/a179/index.m3u8
 http://15.204.246.24:8080/FXHD/index.m3u8
 #EXTINF:-1 tvg-id="HBOLatinAmerica.us@SD" tvg-name="HBO " tvg-logo="https://assets.stickpng.com/images/6132214100feb70004beb7ca.png" group-title="LATINO",HBO Latin America (720p)
 http://15.204.246.24:8080/HBOHD/index.m3u8
-#EXTINF:-1 tvg-id="HBO2LatinAmerica.us@HD" tvg-name="CINE US | HBO 2" tvg-logo="https://static.epg.best/br/HBO2.br.png" group-title="USA",HBO 2 Latin America HD (1080p)
-https://cdnbarinas.tvzamora.com/hbo2/index.m3u8
-#EXTINF:-1 tvg-id="HBO2LatinAmerica.us@HD" tvg-name="HBO 2 HD" tvg-logo="https://i.ibb.co/KV2tjc7/hbo2.png" group-title="LATINO",HBO 2 Latin America HD (720p)
+#EXTINF:-1 tvg-id="HBO2LatinAmerica.us@HD" tvg-name="HBO 2 " tvg-logo="https://i.ibb.co/KV2tjc7/hbo2.png" group-title="LATINO",HBO 2 Latin America HD (720p)
 http://15.204.246.24:8080/HBO2HD/index.m3u8
 #EXTINF:-1 tvg-id="HBOFamilyLatinAmerica.us@SD" tvg-name="HBO FAMILY " tvg-logo="https://i.ibb.co/LRWCv9G/hbofam1.png" group-title="LATINO",HBO Family Latin America (720p) 
 http://15.204.246.24:8080/HBOFamilyHD/index.m3u8
-#EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us@SD" tvg-name="USA | HBO PLUS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/HBO_Plus.png" group-title="LATINO",HBO+ Latin America (1080p)
-https://cdnbarinas.tvzamora.com/hbomas/index.m3u8
 #EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us@SD" tvg-name="HBO PLUS" tvg-logo="https://i.ibb.co/HVFhb7C/hbo-3.png" group-title="USA",HBO+ Latin America (720p) 
 http://15.204.246.24:8080/HBOPlusHD/index.m3u8
-#EXTINF:-1 tvg-id="HBOPopLatinAmerica.us@SD" tvg-name="CINE | HBO POP" tvg-logo="https://i.ibb.co/nmPF9J3/hbopop2.png" group-title="LATINO",HBO Pop Latin America (1080p)
-https://cdnbarinas.tvzamora.com/hbopop/index.m3u8
-#EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="HBO XTREME (HD)" tvg-logo="http://puntoz.net/LOGOS/hboxtreamb.png" group-title="LATINO",HBO Xtreme Latin America (1080p)
-https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8
 #EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="CINE | HBO XTREME " tvg-logo="https://i.postimg.cc/q7SD1rYX/HBO-XTREME-HD.png" group-title="USA",HBO Xtreme Latin America (1080p) [Geo-blocked]
 http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8
 #EXTINF:-1 tvg-id="HistoryLatinAmerica.us@Panregional" tvg-name="HISTORY " tvg-logo="http://apkip.tv/logos/USA/History.us.png" group-title="USA",History Latin America 
@@ -194,14 +176,12 @@ http://45.171.108.253:8888/LATINA/index.m3u8
 https://streaming.onnethn.com/LAS_ESTRELLAS_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="LaRed.cl@SD" tvg-name="CL | LA RED " tvg-logo="http://redworld.pro:8880/images/bcfd743e350fccf33546292fffc48b26.png" group-title="CHILE",La Red 
 https://tv-mgmt.gtd.cl/bpk-tv/LARED/default/index.m3u8
-#EXTINF:-1 tvg-id="MakroDigitalTelevision.ec@SD" tvg-name="MakroDigital Television (1080p)" tvg-logo="https://makrodigitaltelevision.com/logo.jpg" group-title="ECUADOR",MakroDigital Television (1080p)
+#EXTINF:-1 tvg-id="MakroDigitalTelevision.ec@SD" tvg-name="MakroDigital Television " tvg-logo="https://makrodigitaltelevision.com/logo.jpg" group-title="ECUADOR",MakroDigital Television (1080p)
 http://205.235.6.29:8000/play/a0wp/index.m3u8
 #EXTINF:-1 tvg-id="mega.cl" tvg-name="MEGA (HD)" tvg-logo="https://i.postimg.cc/FHz0t4yc/mega.png" group-title="CHILE",MEGA 
 https://unlimited2-cl-isp.dps.live/mega/mega.smil/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="Mega.cl@SD" tvg-name="CL | MEGA" tvg-logo="https://i.imgur.com/2OL8sHD.png" group-title="CHILE",Mega (1080p)
 http://186.33.57.100:8000/play/a1h4/index.m3u8
-#EXTINF:-1 tvg-id="Mega2.cl@SD" tvg-name="CL| MEGA 2 " tvg-logo="http://redworld.pro:8880/images/e01d921297fdc4476e65a6ec8af447c8.png" group-title="CHILE",Mega 2 
-http://15.204.196.147:22880/MEGA2-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
 #EXTINF:-1 tvg-id="MegaFiccion.cl@SD",Mega Ficcion (1080p)
 http://15.204.196.147:22880/MEGAFICCION-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
 #EXTINF:-1 tvg-id="MegavisionCanal21.sv@SD" tvg-name="EL SALVADOR| MEGAVISION CANAL 21" tvg-logo="https://i.imgur.com/HbdYU9k.png" group-title="El Salvador",Megavisión Canal 21 
@@ -240,7 +220,7 @@ https://video1.getstreamhosting.com:1936/8172/8172/playlist.m3u8
 https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8
 #EXTINF:-1 tvg-id="SimavisionCanal18.do@SD" tvg-name="Sima Vision TV " tvg-logo="https://i.imgur.com/io9o30K.jpg" group-title="REP. DOMINICANA",Simavision Canal 18 (1080p)
 https://stream1.28tv.online/Simavision/index.m3u8
-#EXTINF:-1 tvg-id="SonyChannelAndes.us@SD" tvg-name="SONY " tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" group-title="USA",Sony Channel
+#EXTINF:-1 tvg-id="SonyChannelAndes.us@SD" tvg-name="SONY " tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b9/Sony_Channel_Logo.png" group-title="USA",Sony Channel
 http://15.204.246.24:8080/SonyHD/index.m3u8
 #EXTINF:-1 tvg-id="SonyChannelAndes.us@SD" tvg-name="CINE | SONY" tvg-logo="http://ltv.ddns.net:8080/images/ba42f44f-5b81-4144-a901-dc5e478ee886.jpg" group-title="LATINO",Sony Channel Andes (1080p)
 http://190.93.224.42/SONY-CHANNEL/index.m3u8
@@ -255,9 +235,7 @@ http://15.204.246.24:8080/StudioUniversalHD/index.m3u8
 #EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Panregional" tvg-name="STUDIO UNIVERSAL" tvg-logo="https://i.ibb.co/jL5S1mw/STUDIO.png" group-title="USA",Studio Universal Latin America (1080p)
 http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8
 #EXTINF:-1 tvg-id="TCMLatinAmerica.us@Chile" tvg-name="CINE | TCM " tvg-logo="https://logos.xbots.com.mx/3936.png" group-title="CHILE",TCM Latin America Chile (1080p)
-https://streaming.onnethn.com/TCM_HD/playlist.m3u8
-#EXTINF:-1 tvg-id="TCMLatinAmerica.us@Panregional" tvg-name="USA | TCM " tvg-logo="https://tmsimg.fancybits.co/assets/s64312_ll_h3_aa.png" group-title="LATINO",TCM Latin America (1080p)
-https://tinyurl.com/COLtcm
+https://streaming.onnethn.com/TCM_HD/playlist.m3u8  
 #EXTINF:-1 tvg-id="CanalTDC.ar@SD" tvg-name="TDC TV Santa Fe" tvg-logo="https://i.imgur.com/nPG38B2.png" group-title="Argentina",Canal TDC
 https://tdcserver.com:19360/tdconlione-2/tdconlione-2.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="TeleFormula.mx@SD" tvg-name="MX Teleformula" tvg-logo="https://i.imgur.com/y0a0xwY.png" group-title="MEXICO",TeleFórmula (720p)
@@ -274,7 +252,7 @@ https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8
 https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/adcee832-5511-4ed1-bcef-58616c0f530f/4.m3u8
 #EXTINF:-1 tvg-id="WKAQTV21.pr@HD" tvg-name="PR | TELEMUNDO" tvg-logo="https://i.imgur.com/DVASpQj.png" group-title="PUERTO RICO",WKAQ-DT1 (Telemundo PR)
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
-#EXTINF:-1 tvg-id="Telemundo.us@WKAQTV" tvg-name="PR | TELEMUNDO" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7a/WKAQ_Logo_Telemundo_%282018-presente%29.png/revision/latest/scale-to-width-down/200?cb=20200308213727&path-prefix=es" group-title="USA",Telemundo WKAQ-TV
+#EXTINF:-1 tvg-id="Telemundo.us@WKAQTV" tvg-name="PR | TELEMUNDO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/84/Telemundo-nuevo-logo.png" group-title="USA",Telemundo WKAQ-TV
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master_1080.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Noticias Telemundo Ahora" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3000005RS_20260421T142020SQUARE.png" group-title="USA",Telemundo Noticias Ahora (1080p)
 https://xumo-xumoent-ch827-uj0ch.fast.nbcuni.com/live/master.m3u8
@@ -324,16 +302,12 @@ https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8
 https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="VillaAltagraciaTV.do@SD" tvg-name="VillaAltagracia TV" tvg-logo="https://i.imgur.com/uQAeKKa.png" group-title="REP. DOMINICANA",Villa Altagracia TV (1080p)
 https://cdn.streamrd.cloud/watch/villa-altagracia-tv.m3u8
-#EXTINF:-1 tvg-id="WarnerChannel.us@Panregional" tvg-name="CINE - Warner Channel" tvg-logo="https://1.bp.blogspot.com/-FfuoassQMwg/XaqRIDyHsII/AAAAAAAAAXI/jd8OpoO8C20tOoSbCOmLgf-lG87ZA8V5gCLcBGAsYHQ/s200/18.png" group-title="LATINO",Warner Channel 
-http://181.78.197.59:8000/play/a07s/index.m3u8
 #EXTINF:-1 tvg-id="WillaxTV.pe@SD" tvg-name="PE | WILLAX " tvg-logo="https://i.ibb.co/sJyp1mYH/WILLAX.png" group-title="PERU",Willax TV
 http://190.93.224.42/WILLAX/index.m3u8
 #EXTINF:-1 tvg-id="Chikitoonz.pe@SD" tvg-name="Chikitoonz (1080p)" tvg-logo="" group-title="PERU",Chikitoonz (1080p)
 http://45.70.201.81:8000/play/a00p/index.m3u8
 #EXTINF:-1 tvg-id="CanaldelSol.do@SD" tvg-logo="https://i.imgur.com/gK0M1jB.png" group-title="REP. DOMINICANA",Canal del Sol (1080p)
 https://stream.canaldelsol.com/sol26/live_1080.m3u8
-#EXTINF:-1 tvg-id="FRATATV.do@SD" tvg-logo="https://i.imgur.com/VxeTREd.png" group-title="REP. DOMINICANA",FRATA TV (1080p) [Not 24/7]
-https://vdopanel.jlahozconsulting.com:3706/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="ManaclarTelevision.do@SD" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3445-294x165-FFFFFF.jpg" group-title="REP. DOMINICANA",Manaclar Television [Not 24/7]
 https://5790d294af2dc.streamlock.net/manaclar/manaclar/playlist.m3u8
 #EXTINF:-1 tvg-id="TSNTheOcho.ca@SD" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400003R3_20240709T002034SQUARE.png" group-title="DEPORTES",TSN The Ocho (1080p)
@@ -354,12 +328,8 @@ https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="BicolorPlusPremium3.pe@SD",Bicolor+ Premium 3 (720p)
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal70.do@HD",Canal 70 (1080p)
-https://183.giatvcdn.com/giatv/giatv-cnal70tv/cnal70tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalGuapa.py@SD",Canal Guapa (1080p)
 https://guapa-live.argosworkspace.com/guapa/index.m3u8
-#EXTINF:-1 tvg-id="CanalMultivision.do@SD",Canal Multivision (720p) [Not 24/7]
-https://183.giatvcdn.com/ssh101/ssh101/canalmulti24/playlist.m3u8
 #EXTINF:-1 tvg-id="CGTNSpanish.cn@SD" tvg-name="CGTN ESPAÑOL HD" tvg-logo="http://ltv.ddns.net:8080/images/ea2f7b38-f20b-44d8-aa52-1c1354246929.jpg" group-title="INTERNACIONALES",CGTN Spanish (1080p)
 https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CGTN" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/830975d8-58b0-443f-a276-f9eb93ef9364.jpeg" group-title="ESPAÑA",CGTN
@@ -432,25 +402,9 @@ https://v4.tustreaming.cl/sannicolastv/index.m3u8?PlaylistM3UCL
 https://unlimited2-cl-isp.dps.live/uct/uct.smil/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="Unetev | CL" tvg-logo="https://cdn.m3u.cl/logo/1314_Unetev.png" group-title="CHILE",Unetev | CL
 https://tv.arkeo.cl:1936/unetev/unetev/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="TVGloboSaoPaulo.br@SD",TV Globo Sao Paulo (720p)
-https://streaming.sattvgo.com.br/GLOBO_HD/playlist.m3u8
-#EXTINF:-1 tvg-id="RaiSport.it@SD",Rai Sport (1080p)
-http://edge01.cdn.omxx.net/live/it/it/unit/rai-sport/index.m3u8
-#EXTINF:-1 tvg-id="SkySportMax.it@SD",Sky Sport Max (1080p)
-http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-max/index.m3u8
 
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: D4ZN 2 FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/200px-DAZN_Logo_Master.svg.png" group-title="PORTUGAL+",PT: D4ZN 2 FHD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/590131.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: D4ZN 3 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/200px-DAZN_Logo_Master.svg.png" group-title="PORTUGAL+",PT: D4ZN 3 HD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/590134.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: D4ZN 4 FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/200px-DAZN_Logo_Master.svg.png" group-title="PORTUGAL+",PT: D4ZN 4 FHD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/590135.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: D4ZN 5 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/200px-DAZN_Logo_Master.svg.png" group-title="PORTUGAL+",PT: D4ZN 5 HD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/590138.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="fox.sports.2.ar" tvg-name="DEP | FOX SPORTS 2 FHD" tvg-logo="http://i.ibb.co/D7Dbqf8/Fox-Sports-2-Logo.png" group-title="DEPORTES",DEP | FOX SPORTS 2 FHD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/186606.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="MEX | ESPN 2" tvg-logo="https://i.postimg.cc/LXsTfXrz/2.png" group-title="ESPN PACK",MEX | ESPN 2
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/588134.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="futv.cr" tvg-name="CR | FUTV" tvg-logo="https://ticourbano.com/wp-content/uploads/2020/01/FUTV-Costa-Rica-2020.jpg" group-title="COSTA RICA",CR | FUTV
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/11034.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | ENT COMEDY" tvg-logo="https://www.40mediagroup.com/channels/sm/ent-comedy.webp" group-title="CINE PREMIUM",CINE | ENT COMEDY
@@ -483,28 +437,12 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/395946.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/276162.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="EN | SONY ÉXITOS" tvg-logo="https://play-lh.googleusercontent.com/7DRaDczy1zOuBcLdixMRf_NAxAFq6BuNJ1OQdlmN-nuSWfGYj_phTEpa_PiFqHxMRF_-=w240-h480-rw" group-title="ENTRETENIMIENTO",EN | SONY ÉXITOS
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/619024.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="IZZI | AZTECA 1 -2HRS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7d/Azteca_Uno.png" group-title="ZONA IZZI",IZZI | AZTECA 1 -2HRS
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/576508.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="IZZI | FOOD NETWORK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Food_Network_logo.svg/1200px-Food_Network_logo.svg.png" group-title="ZONA IZZI",IZZI | FOOD NETWORK
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/576526.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="IZZI | HOLATV" tvg-logo="https://television.com.ar/wp-content/uploads/2024/05/holatvtw.jpg" group-title="ZONA IZZI",IZZI | HOLATV
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/576532.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="IZZI | IMAGEN TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1d/Logo_Imagen_Televisi%C3%B3n_2016.png" group-title="ZONA IZZI",IZZI | IMAGEN TV
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/576534.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="UK S | PREMIER SPORTS 1 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8c/PS_Logo_STACKED_4.png" group-title="UK SPORTS",UK S | PREMIER SPORTS 1 HD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/47624.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="UK S | Sky SPORTS FOOTBALL" tvg-logo="https://pbs.twimg.com/profile_images/3085874404/2647cc712f0673100b0e3eca81c94be5_400x400.png" group-title="UK SPORTS",UK S | Sky SPORTS FOOTBALL
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/183600.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="24.horas.es" tvg-name="SPORTS | AT&T SPORTSNET PITT" tvg-logo="https://static.wikia.nocookie.net/logo-timeline/images/a/a4/AT%26T_SportsNet_%282017%29.png/revision/latest?cb=20221230185554" group-title="USA SPORTS ⭐️",SPORTS | AT&T SPORTSNET PITT
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/238704.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="SPORT TV 3" tvg-name="PT | Sport TV 3" tvg-logo="https://1.bp.blogspot.com/-5VEMXsL8q9Y/WT2FMruoncI/AAAAAAAAGhk/1RBFbRfw4m4CdlwfXpX1jxSkdYCu3w9XQCLcB/s1600/sport_tv_pt.png" group-title="ALL SPORTS",PT | Sport TV 3
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/40681.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: Sport TV 4 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/93955074211.png" group-title="PORTUGAL+",PT: Sport TV 4 HD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/590099.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: Sport TV 5 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/28051143461.png" group-title="PORTUGAL+",PT: Sport TV 5 HD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/590102.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: Sport TV 6 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/62783331421.png" group-title="PORTUGAL+",PT: Sport TV 6 HD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/590104.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="24/7 | TOY STORY ⭐️" tvg-logo="http://panel.tured.live:8080/images/1069f1aba07d6c26f72572038b9f3ade.png" group-title="24/7",24/7 | TOY STORY ⭐️
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/177367.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="24/7 | LAS CHICAS SUPERPODEROSAS" tvg-logo="http://assets.stickpng.com/thumbs/59cfc96ed3b1936210a5ddde.png" group-title="24/7",24/7 | LAS CHICAS SUPERPODEROSAS
@@ -519,26 +457,12 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/12933.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/164262.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="aztecamundo.mx" tvg-name="MX | AZ MUNDO" tvg-logo="https://cdn.storage.foromedios.com/gallery/category_2/large.gallery_1163_2_32434.png.09476cd90d78c2f0ab3a71f63cac5cf6.png" group-title="MÉXICO",MX | AZ MUNDO
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/186631.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="azteca7.mx" tvg-name="MX | AZTECA 7 SD" tvg-logo="http://i.ibb.co/CJhfsQN/Azteca-7-2019-2.png" group-title="MÉXICO",MX | AZTECA 7 SD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/52965.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BR | SPORTV 3 HD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/SporTV_3_logo_2011.png/1280px-SporTV_3_logo_2011.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="BRASIL",BR | SPORTV 3 HD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/236459.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="IT | RAI SPORT 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Rai_Sport_2_Logo_2010.svg/langfr-300px-Rai_Sport_2_Logo_2010.svg.png" group-title="ITALIA",IT | RAI SPORT 1
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/215441.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: Eleven Sports 1 FHD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/90929690281.png" group-title="PORTUGAL+",PT: Eleven Sports 1 FHD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/590113.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: Eleven Sports 5 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/80858478501.png" group-title="PORTUGAL+",PT: Eleven Sports 5 HD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/590123.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT: Eleven Sports 6 FHD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/56263321141.png" group-title="PORTUGAL+",PT: Eleven Sports 6 FHD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/590128.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="DEP | PREMIERE 1" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/thumb/a/a2/Logo_Premiere_FC_2018.png/1200px-Logo_Premiere_FC_2018.png" group-title="DEPORTES",DEP | PREMIERE 1
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/56720.ts
-#EXTINF:-1 tvg-id="" tvg-name="12 | STAR + (STAR+ 01)" tvg-logo="http://ltv.ddns.net:8080/images/b74efa8e-5cf9-4dd3-9b5a-c45ff6861150.jpg" group-title="⚽ EVENTOS DISNEY+",12 | STAR + (STAR+ 01)
-http://ltv.ddns.net:8080/DEMO6444/DEMO64443/116319
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CA: Sportsnet Pacific FHD" tvg-logo="https://img-cdn.curl.pk/channels_icon/33804287671.png" group-title="CANADÁ",CA: Sportsnet Pacific FHD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/479290.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="IZZI | TLC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/TLC-Logo_2016.png/800px-TLC-Logo_2016.png" group-title="ZONA IZZI",IZZI | TLC
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/576550.ts
 #EXTINF:-1 tvg-name="La guerra del planeta de los simios (2017)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4s51V3REPzdABoEDLC4TPDPkY3b.jpg" group-title="VOD-CIENCIA FICCION",La guerra del planeta de los simios (2017)
 http://nn.nnyx4k.com:8444/movie/richard.castro.alvear/oe1HYAD8F5/7052.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Kung Fu Panda 3" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/t11f8palNbICK9Ip5QLrUfhLJYq.jpg" group-title="ANIMACIÓN DUAL AUDIO",Kung Fu Panda 3
@@ -551,8 +475,6 @@ http://livetv-plus.com:8880/movie/CR70706134/CPTJD/414728.mkv
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/233358.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Titanes del Pacifico" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qGu6CHagpxv1XW6Bn3sUJ9SFaH0.jpg" group-title="FICCIÓN DUAL AUDIO",Titanes del Pacifico
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/236443.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Halo: Nightfall" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xaJtfesBGzQNrjsIhWfhqTkGshG.jpg" group-title="FICCIÓN DUAL AUDIO",Halo: Nightfall
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/225731.mp4
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Blade Runner 2049" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cOt8SQwrxpoTv9Bc3kyce3etkZX.jpg" group-title="FICCIÓN DUAL AUDIO",Blade Runner 2049
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/224901.mp4
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Stargate: Puerta a las estrellas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3mKvXGYCjoSv3FJN85iislnlD1d.jpg" group-title="FICCIÓN",Stargate: Puerta a las estrellas
@@ -577,12 +499,6 @@ http://livetv-plus.com:8880/movie/CR70706134/CPTJD/227032.mkv
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/226982.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Batman: Capucha Roja" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p8UzVTfi9ualTRzS7o8za8ctAAI.jpg" group-title="ANIMACIÓN DUAL AUDIO",Batman: Capucha Roja
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/226852.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Batman: Alma de Dragón" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vbwe6wuBBErsikY3xEnmMzx90CI.jpg" group-title="ANIMACIÓN DUAL AUDIO",Batman: Alma de Dragón
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/226836.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Atlantis: El imperio perdido" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uR7AKWMDTwyAub5r4QoPPiJImvx.jpg" group-title="ANIMACIÓN DUAL AUDIO",Atlantis: El imperio perdido
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/226791.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Atlantis: El regreso de Milo" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cGL75ElUUClVs8kpXbVcaUxmgbd.jpg" group-title="ANIMACIÓN DUAL AUDIO",Atlantis: El regreso de Milo
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/226790.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viernes 13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wYQA4UwVLaI4Sf0d5IXEhGO2Ueh.jpg" group-title="SAGAS",Viernes 13
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/132134.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="American Pie" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bOTrvXIrfVzZa00I2AXCCGI2Nqp.jpg" group-title="SAGAS",American Pie
@@ -923,89 +839,383 @@ http://livetv-plus.com:8880/series/CR70706134/CPTJD/121801.mkv
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/121802.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S01 E06" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S01 E06
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/121803.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S01 E07" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S01 E07
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/121804.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S01 E08" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S01 E08
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/121805.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S01 E09" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S01 E09
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/121806.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S01 E10" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S01 E10
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/121807.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S01 E11" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S01 E11
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/121808.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S01 E12" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S01 E12
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/121810.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S01 E13" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S01 E13
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/121809.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S02 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S02 E01
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/121823.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S02 E02" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S02 E02
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/121816.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S02 E03" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S02 E03
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/121817.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S02 E04" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S02 E04
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/121818.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S02 E05" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S02 E05
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/121820.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S02 E06" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S02 E06
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/121821.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S02 E07" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S02 E07
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/121819.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S02 E08" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S02 E08
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/121822.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S02 E09" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S02 E09
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/121811.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S02 E10" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S02 E10
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/121812.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S02 E11" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S02 E11
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/121813.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S02 E12" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S02 E12
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/121814.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S02 E13" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S02 E13
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/121815.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S03 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S03 E01
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/394221.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S03 E02" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S03 E02
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/394222.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S03 E03" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S03 E03
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/394223.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S04 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S04 E01
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/577842.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S04 E02" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S04 E02
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/577843.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S04 E03" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S04 E03
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/577844.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S04 E04" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S04 E04
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/577845.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S04 E05" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S04 E05
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/577846.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S04 E06" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S04 E06
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/577847.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S04 E07" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S04 E07
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/577848.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S04 E08" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S04 E08
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/577849.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S04 E09" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S04 E09
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/577850.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S04 E10" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S04 E10
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/577851.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S05 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S05 E01
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/577852.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S05 E02" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S05 E02
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/578187.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S05 E03" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S05 E03
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/588468.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S05 E04" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S05 E04
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/589306.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S05 E05" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S05 E05
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/589890.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S05 E06" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S05 E06
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/590463.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S05 E07" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S05 E07
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/591143.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S05 E08" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S05 E08
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/591832.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S05 E09" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S05 E09
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/592414.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S05 E10" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S05 E10
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/592861.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT | ELEVEN SPORTS 2 FHD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/26437584021.png" group-title="PORTUGAL+",PT | ELEVEN SPORTS 2 FHD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/635298.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S01 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292242.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S01 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292243.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S01 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292244.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S01 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292245.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S01 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292246.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S01 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292247.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S01 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292248.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S01 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292249.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S01 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292250.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S01 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292251.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S01 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S01 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292252.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S01 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S01 E12
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292253.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S01 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S01 E13
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292254.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S02 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S02 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292255.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S02 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S02 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292256.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S02 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S02 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292257.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S02 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S02 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292258.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S02 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S02 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292259.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S02 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S02 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292260.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S02 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S02 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292261.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S02 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S02 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292262.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S02 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S02 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292263.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S03 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S03 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292264.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S03 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S03 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292265.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S03 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S03 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292266.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S03 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S03 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292267.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S03 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S03 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292268.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S03 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S03 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292269.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S03 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S03 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292270.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S03 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S03 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292271.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S03 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S03 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292272.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S03 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S03 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292273.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S03 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S03 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292274.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S03 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S03 E12
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292275.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S03 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S03 E13
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292276.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S03 E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S03 E14
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292277.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S03 E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S03 E15
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292278.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S03 E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S03 E16
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292279.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S03 E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S03 E17
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292280.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S03 E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S03 E18
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292281.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S03 E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S03 E19
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292282.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S03 E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S03 E20
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292283.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S03 E21" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S03 E21
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292284.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S03 E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S03 E22
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292285.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S03 E23" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S03 E23
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292286.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S04 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S04 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292287.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S04 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S04 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292288.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S04 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S04 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292289.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S04 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S04 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292290.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S04 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S04 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292291.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S04 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S04 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292292.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S04 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S04 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292293.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S04 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S04 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292294.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S04 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S04 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292295.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S04 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S04 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292296.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S04 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S04 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292297.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S05 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S05 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292298.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S05 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S05 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292299.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S05 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S05 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292300.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S05 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S05 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292301.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S05 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S05 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292302.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S05 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S05 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292303.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S05 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S05 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292304.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S05 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S05 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292305.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S05 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S05 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292306.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S05 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S05 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292307.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S05 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S05 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292308.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S05 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S05 E12
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292309.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S05 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S05 E13
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292310.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S05 E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S05 E14
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292311.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S05 E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S05 E15
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292312.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S05 E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S05 E16
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292313.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S05 E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S05 E17
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292314.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S05 E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S05 E18
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292315.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S05 E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S05 E19
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292316.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S05 E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S05 E20
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292317.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S05 E21" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S05 E21
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292318.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S06 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S06 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292319.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S06 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S06 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292320.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S06 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S06 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292321.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S06 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S06 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292322.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S06 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S06 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292323.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S06 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S06 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292324.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S06 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S06 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292325.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S06 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S06 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292326.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S06 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S06 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292327.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S06 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S06 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292328.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S06 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S06 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292329.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S06 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S06 E12
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292330.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S06 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S06 E13
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292331.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S06 E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S06 E14
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292332.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S06 E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S06 E15
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292333.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S06 E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S06 E16
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292334.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S06 E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S06 E17
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292335.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S06 E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S06 E18
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292336.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S06 E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S06 E19
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292337.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S07 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S07 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292338.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S07 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S07 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292339.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S07 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S07 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292340.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S07 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S07 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292341.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S07 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S07 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292342.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S07 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S07 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292343.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S07 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S07 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292344.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S07 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S07 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292345.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S07 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S07 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292346.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S07 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S07 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292347.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S07 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S07 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292348.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S07 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S07 E12
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292349.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S07 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S07 E13
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292350.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S07 E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S07 E14
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292351.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S07 E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S07 E15
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292352.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S07 E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S07 E16
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292353.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S07 E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S07 E17
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292354.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S07 E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S07 E18
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292355.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S07 E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S07 E19
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292356.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S07 E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S07 E20
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292357.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S07 E21" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S07 E21
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292358.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S07 E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S07 E22
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292359.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S08 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S08 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292360.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S08 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S08 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292361.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S08 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S08 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292362.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S08 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S08 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292363.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S08 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S08 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292364.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S08 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S08 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292365.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S08 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S08 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292366.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S08 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S08 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292367.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S08 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S08 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292368.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S08 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S08 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292369.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S08 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S08 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292370.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S08 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S08 E12
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292371.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S08 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S08 E13
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292372.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S08 E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S08 E14
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292373.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S08 E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S08 E15
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292374.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S08 E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S08 E16
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292375.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S08 E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S08 E17
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292376.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S08 E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S08 E18
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292377.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S08 E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S08 E19
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292378.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S08 E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S08 E20
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292379.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S09 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S09 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292380.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S09 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S09 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292381.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S09 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S09 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292382.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S09 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S09 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292383.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S09 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S09 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292384.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S09 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S09 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292385.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S09 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S09 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292386.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S09 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S09 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292387.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S09 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S09 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292388.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S09 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S09 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292389.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S09 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S09 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292390.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S09 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S09 E12
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292391.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S09 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S09 E13
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292392.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S09 E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S09 E14
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292393.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S09 E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S09 E15
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292394.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S09 E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S09 E16
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292395.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S09 E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S09 E17
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292396.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S09 E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S09 E18
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292397.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S09 E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S09 E19
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292398.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S09 E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S09 E20
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292399.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S09 E21" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S09 E21
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292400.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S09 E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S09 E22
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292401.mkv
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 2 HD" tvg-logo="https://static.wikia.nocookie.net/espn/images/7/79/ESPN2-Logo-D795.png/revision/latest/scale-to-width-down/300?cb=20130819193813" group-title="DEPORTES HD",ESPN 2 HD
+http://go.iptvhn.net:25461/5213/52132021/837
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 3  HD" tvg-logo="https://espnpressroom.com/us/files/2012/04/ESPN3-Logo.jpg" group-title="DEPORTES HD",ESPN 3  HD
+http://go.iptvhn.net:25461/5213/52132021/838
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 4 HD" tvg-logo="https://static.wikia.nocookie.net/programacao/images/d/dc/ESPN_4_Logo_tipo.jpg/revision/latest?cb=20220117191627&path-prefix=pt-br" group-title="DEPORTES HD",ESPN 4 HD
+http://go.iptvhn.net:25461/5213/52132021/909
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 6   HD" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/84tr6c1660760555.png" group-title="DEPORTES HD",ESPN 6   HD
+http://go.iptvhn.net:25461/5213/52132021/1072
+#EXTINF:-1 tvg-id="" tvg-name="NICKELODEON HD" tvg-logo="http://iptvposter.xperfil.shop/poster/nickelodeon.png" group-title="INFANTIL",NICKELODEON HD
+http://go.iptvhn.net:25461/5213/52132021/1279
+#EXTINF:-1 tvg-id="" tvg-name="UNIVERSAL CINEMA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9b/Universal_Cinema_2021.png" group-title="PELICULAS",UNIVERSAL CINEMA
+http://go.iptvhn.net:25461/5213/52132021/2461
+#EXTINF:-1 tvg-id="" tvg-name="UNIVERSAL COMEDY " tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/eb/Universal_Comedy_2021.png/revision/latest?cb=20220102015318&path-prefix=es" group-title="PELICULAS",UNIVERSAL COMEDY 
+http://go.iptvhn.net:25461/5213/52132021/2462
+#EXTINF:-1 tvg-id="" tvg-name="UNIVISION MIAMI (R)" tvg-logo="https://static.univision.com/fragments/noticias/home-locales-tudn-v2/images/radio-stations/miami/univision-23-fl.png" group-title="ENTRETENIMIENTO HD",UNIVISION MIAMI (R)
+http://go.iptvhn.net:25461/5213/52132021/2501
+#EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 4K (R)" tvg-logo="https://s3.sky.ch/img/images/sky/logos/sport-neg.png" group-title="DEPORTES HD",SKY BUNDESLIGA 4K (R)
+http://go.iptvhn.net:25461/5213/52132021/2504
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORT 4K" tvg-logo="https://play-lh.googleusercontent.com/jBDZq3aBmCXuvtuJHEasqsdYPRxMBGzYmEha4dMlgoIk19Zlh6BGQC08Zt6Ifrmzhg" group-title="DEPORTES HD",BEIN SPORT 4K
+http://go.iptvhn.net:25461/5213/52132021/2728
+#EXTINF:-1 tvg-id="" tvg-name="UNIVERSAL CRIME " tvg-logo="https://iili.io/JKgZg87.md.png" group-title="PELICULAS",UNIVERSAL CRIME 
+http://go.iptvhn.net:25461/5213/52132021/2732
+#EXTINF:-1 tvg-id="" tvg-name="UNIVERSAL  REALITY" tvg-logo="https://universalplus.com/files/channels/120254749.png" group-title="PELICULAS",UNIVERSAL  REALITY
+http://go.iptvhn.net:25461/5213/52132021/2733
+#EXTINF:-1 tvg-id="" tvg-name="GOLDEN PREMIER " tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/5b/Golden_premier.png/revision/latest?cb=20200422173832" group-title="PELICULAS",GOLDEN PREMIER 
+http://go.iptvhn.net:25461/5213/52132021/2735
+#EXTINF:-1 tvg-id="" tvg-name="UNIVERSAL PREMIER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/Universal_Premiere_2021.png" group-title="PELICULAS",UNIVERSAL PREMIER
+http://go.iptvhn.net:25461/5213/52132021/3426
+#EXTINF:-1 tvg-id="" tvg-name="DIREC TV 4k" tvg-logo="https://1.bp.blogspot.com/-JY2BGd_8ikw/X6yAFyIzoYI/AAAAAAAAAIQ/avoT814P-lkSvX9AKpRgmBbigknojKBQgCLcBGAsYHQ/w480/directv%2Bsport.png" group-title="DEPORTES HD",DIREC TV 4k
+http://go.iptvhn.net:25461/5213/52132021/3431
+#EXTINF:-1 tvg-id="" tvg-name="TV AZTECA HONDURAS " tvg-logo="https://yt3.googleusercontent.com/rfH4xcB5QR-0TSH3ruvBvCzHYC4CW8O1qzJMqjKtdkyG4qQYjhZjtJUW-7et_fv2mqO47YTr=s900-c-k-c0x00ffffff-no-rj" group-title="NACIONALES",TV AZTECA HONDURAS 
+http://go.iptvhn.net:25461/5213/52132021/3432
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES TVC" tvg-logo="data:image/jpeg;base64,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" group-title="NACIONALES",DEPORTES TVC
+http://go.iptvhn.net:25461/5213/52132021/3433
+#EXTINF:-1 tvg-id="" tvg-name="DISCOVERY CHANNEL  4K" tvg-logo="https://pbs.twimg.com/profile_images/1189445364266553344/EAkpaQ7a.jpg" group-title="+ CANALES HD",DISCOVERY CHANNEL  4K
+http://go.iptvhn.net:25461/5213/52132021/1338
+#EXTINF:-1 tvg-id="" tvg-name="DISCOVERY THEATER  4K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/2015_Discovery_theater_HD_logo.svg/1280px-2015_Discovery_theater_HD_logo.svg.png" group-title="+ CANALES HD",DISCOVERY THEATER  4K
+http://go.iptvhn.net:25461/5213/52132021/1341
+#EXTINF:-1 tvg-id="" tvg-name="DISCOVERY ID  4K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d5/Idlogo2016.png" group-title="+ CANALES HD",DISCOVERY ID  4K
+http://go.iptvhn.net:25461/5213/52132021/1342
+#EXTINF:-1 tvg-id="" tvg-name="ANIMAL PLANET  4K" tvg-logo="https://4.bp.blogspot.com/-Q7cfaXgyF3Q/Ugmw-hPb7BI/AAAAAAAAAAk/hso2_DhjGO0/s1600/Animal_Planet_Europe_2003.png" group-title="+ CANALES HD",ANIMAL PLANET  4K
+http://go.iptvhn.net:25461/5213/52132021/1343
+#EXTINF:-1 tvg-id="" tvg-name="NAT GEO  4K" tvg-logo="https://variety.com/wp-content/uploads/2014/05/national-geographic-channel-logo.jpg?w=1000" group-title="+ CANALES HD",NAT GEO  4K
+http://go.iptvhn.net:25461/5213/52132021/1344
+#EXTINF:-1 tvg-id="" tvg-name="TNT SERIES 4K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/TNT_Series_Logo_2016.png" group-title="+ CANALES HD",TNT SERIES 4K
+http://go.iptvhn.net:25461/5213/52132021/1347
+#EXTINF:-1 tvg-id="" tvg-name="E" ENTERTAIRMENT  4K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/E%21_Logo.svg/1200px-E%21_Logo.svg.png" group-title="+ CANALES HD",E" ENTERTAIRMENT  4K
+http://go.iptvhn.net:25461/5213/52132021/1351
+#EXTINF:-1 tvg-id="" tvg-name="WARNER 4K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c2/Warner-azul.png" group-title="+ CANALES HD",WARNER 4K
+http://go.iptvhn.net:25461/5213/52132021/1948
+#EXTINF:-1 tvg-id="" tvg-name="HOLA TV  4K" tvg-logo="https://laguia.tv/_nuxt/img/HolaTV_256.25422fa.png" group-title="+ CANALES HD",HOLA TV  4K
+http://go.iptvhn.net:25461/5213/52132021/1961
+#EXTINF:-1 tvg-id="" tvg-name="STAR TVE 4K" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/7/7c/Star_TVE_%282016-.n.v.%29.png/revision/latest?cb=20180831084140" group-title="+ CANALES HD",STAR TVE 4K
+http://go.iptvhn.net:25461/5213/52132021/1963
+#EXTINF:-1 tvg-id="" tvg-name="AZ CLICK  4K" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/ce/TV_Azteca_Clic_logo_2021.png/revision/latest/scale-to-width-down/200?cb=20220316004010&path-prefix=es" group-title="+ CANALES HD",AZ CLICK  4K
+http://go.iptvhn.net:25461/5213/52132021/1964
+#EXTINF:-1 tvg-id="" tvg-name="FILM  &  ARTS  4K" tvg-logo="https://cdn.mitvstatic.com/channels/ar_film-arts_m.png" group-title="+ CANALES HD",FILM  &  ARTS  4K
+http://go.iptvhn.net:25461/5213/52132021/1970
