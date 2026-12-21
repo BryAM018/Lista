@@ -12,36 +12,24 @@ http://138.59.177.78:9999/play/a08q/index.m3u8
 https://unlimited6-cl.dps.live/atv/atv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Antofagasta TV | CL" tvg-logo="https://cdn.m3u.cl/logo/71_Antofagasta_TV.png" group-title="CHILE",Antofagasta TV 
 https://unlimited1-cl-isp.dps.live/atv/atv.smil/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="AXNLatinAmerica.us@Andes" tvg-name="LA: AXN" tvg-logo="https://docdog.top/logo/countries/latino/axn.png" group-title="LATINO",AXN Latin America Andes (1080p)
-http://181.78.8.199:8000/play/a0cu/index.m3u8
 #EXTINF:-1 tvg-id="AXNLatinAmerica.us@South" tvg-name="AXN " tvg-logo="https://i.ibb.co/Hxt8qXB/axn.png" group-title="USA",AXN Latin
 https://streaming.onnethn.com/AXN_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="AXNLatinAmerica.us@Andes" tvg-name="LA: AXN" tvg-logo="https://docdog.top/logo/countries/latino/axn.png" group-title="LATINO",AXN Latin America Andes (1080p)
+http://181.78.8.199:8000/play/a0cu/index.m3u8
+#EXTINF:-1 tvg-id="AXNLatinAmerica.us@Andes" tvg-name="AXN Latin America " tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_(2015).svg/960px-AXN_logo_(2015).svg.png" group-title="PARAGUAY",AXN Latin America Andes (1080p)
+http://190.121.140.222:8081/AXN/index.m3u8
 #EXTINF:-1 tvg-id="AXNLatinAmerica.us@CentralAmerica" tvg-name="AXN HD" tvg-logo="https://i.postimg.cc/ZR26s9ys/AXN-logo-2015-svg.png" group-title="LATINO",AXN Latin America
 http://45.167.1.138:8000/play/a04s
 #EXTINF:-1 tvg-id="Bandamax.mx@SD" tvg-name="MX | Bandamax " tvg-logo="http://www.tmsimg.com/assets/s18101_h3_aa.png" group-title="MEXICO",Bandamax (1080p)
 https://streaming.onnethn.com/Bandamax/index.m3u8
 #EXTINF:-1 tvg-id="beINSPORTSXTRA.us@SD" tvg-name="beIN SPORTS XTRA " tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="USA",beIN SPORTS XTRA (1080p)
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="beINSportsXtra1.qa@SD",beIN Sports Xtra 1 (1080p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
-#EXTINF:-1 tvg-id="beINSportsXtra2.qa@SD",beIN Sports Xtra 2 (1080p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
-#EXTINF:-1 tvg-id="beINSports1.qa@France",beIN Sports 1 France (1080p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
-#EXTINF:-1 tvg-id="beINSportsEnglish1.qa@SD" tvg-name="BEIN SPORT " tvg-logo="https://play-lh.googleusercontent.com/jBDZq3aBmCXuvtuJHEasqsdYPRxMBGzYmEha4dMlgoIk19Zlh6BGQC08Zt6Ifrmzhg" group-title="DEPORTE",beIN Sports English 1 (1080p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
-#EXTINF:-1 tvg-id="beINSports4.qa@MENA",beIN Sports 4 (1080p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
-#EXTINF:-1 tvg-id="beINSports5.qa@MENA",beIN Sports 5 (1080p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
-#EXTINF:-1 tvg-id="beINSports6.qa@MENA",beIN Sports 6 (1080p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
-#EXTINF:-1 tvg-id="beINSports7.qa@MENA",beIN Sports 7 (1080p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
-#EXTINF:-1 tvg-id="beINSports8.qa@MENA",beIN Sports 8 (1080p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
-#EXTINF:-1 tvg-id="beINSports9.qa@MENA",beIN Sports 9 (1080p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8
+#EXTINF:-1 tvg-id="bitMeLatinAmerica.mx@SD" tvg-name="BITME" tvg-logo="http://ltv.ddns.net:8080/images/321d30b58558757466b0e446c46f4948.png" group-title="MEXICO",bitMe Latin America (720p)
+https://streaming.onnethn.com/BITME/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal2Quellon.cl@SD" tvg-name="CHI - TV Quellón" tvg-logo="https://i.imgur.com/MOwLCwT.png" group-title="CHILE",TV Quellón (1080p) 
+https://pantera1-100gb-cl-movistar.dps.live/tvquellon/tvquellon.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Canal 2 Quellon " tvg-logo="https://cdn.m3u.cl/logo/86_Canal_2_Quellon.png" group-title="CHILE",Canal 2 Quellon 
+https://unlimited1-cl-isp.dps.live/tvquellon/tvquellon.smil/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="Canal10.sv@SD" tvg-name="SV | CANAL 10" tvg-logo="http://redworld.pro:8880/images/cd6a352a8383b27243e5422bc15abc7f.png" group-title="El Salvador",Canal 10 (1080p)
 http://186.33.57.100:8000/play/a1xa/index.m3u8
 #EXTINF:-1 tvg-id="Canal13.cl@SD" tvg-name="CL | CANAL 13 " tvg-logo="http://imgfz.com/i/me042UC.jpeg" group-title="CHILE",Canal 13 (1080p)
@@ -54,8 +42,6 @@ https://5fe2654d6127d.streamlock.net:443/telemetrika3/_definst_/videotelemetrika
 https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalCatorce.do@SD" tvg-name="Canal Catorce (720p)" tvg-logo="https://i.imgur.com/iKLGBbA.png" group-title="REP. DOMINICANA",Canal Catorce (1080p)
 https://stream.haislin.com/14tv/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-name="LA: CARACOL" tvg-logo="https://docdog.top/logo/countries/latino/caracol.png" group-title="LATINO",Caracol HD
-http://181.78.17.228:8081/CARACOL-HD/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-name="CO | CARACOL" tvg-logo="http://redworld.pro:8880/images/9cf64731edc6d4c3323718c6eb8138cd.png" group-title="COLOMBIA",Caracol TV
 http://181.78.8.199:8000/play/a0jz/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-name="CO | CARACOL HD" tvg-logo="https://i.postimg.cc/N0JB6HBv/CARACOL-HD.png" group-title="COLOMBIA",Caracol TV (1080p)
@@ -64,9 +50,7 @@ http://181.205.130.194:4000/play/a0dz
 http://181.78.79.131:8000/play/a0uo
 #EXTINF:-1 tvg-id="CanalRCN.co@SD" tvg-name="CO | RCN " tvg-logo="http://redworld.pro:8880/images/734a5c146a57899f2e1a2dac311a747d.png" group-title="COLOMBIA",Canal RCN
 http://38.134.250.110:8000/play/a00i/index.m3u8
-#EXTINF:-1 tvg-id="CanalRCN.co@SD" tvg-name="CO: RCN " tvg-logo="https://i.ibb.co/WpfqM6LT/Dise-o-sin-t-tulo-11-removebg-preview.png" group-title="COLOMBIA",RCN
-http://181.78.17.228:8081/RCN-HD/index.m3u8
-#EXTINF:-1 tvg-id="CanalRCN.co@SD" tvg-name="CO | RCN HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/94/Canal_RCN_Sept_2019.svg/revision/latest/scale-to-width-down/200?cb=20230817193645" group-title="COLOMBIA",Canal RCN (1080p)
+#EXTINF:-1 tvg-id="CanalRCN.co@SD" tvg-name="CO: RCN " tvg-logo="https://i.ibb.co/WpfqM6LT/Dise-o-sin-t-tulo-11-removebg-preview.png" group-title="COLOMBIA",Canal RCN (1080p)
 http://181.205.130.194:4000/play/a0dl
 #EXTINF:-1 tvg-id="NuestraTeleInternacional.co@SD" tvg-name="RCN Nuestra Tele Int" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4f/RCNNuestraTeleInternacional_2023.png/revision/latest?cb=20240424223607" group-title="COLOMBIA",Nuestra Tele Internacional (1080p)
 https://stream1.bitred.cl/nuestra-tele/index.m3u8
@@ -104,6 +88,8 @@ http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="DW Español (1080p)" tvg-logo="https://i.imgur.com/A1xzjOI.png" group-title="ARGENTINA",DW Español (1080p)
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
+#EXTINF:-1 tvg-id="ELatinAmerica.us@Andes" tvg-name="USA | E!" tvg-logo="http://apkip.tv/logos/USA/EEntertainmentTelevision.us.png" group-title="USA",E! Latin America Andes (720p)
+https://streaming.onnethn.com/E_ENTERTAINMENT/playlist.m3u8
 #EXTINF:-1 tvg-id="Ecuavisa.ec@Guayaquil" tvg-name="Ecuavisa [Gquil]"  tvg-logo="https://i.ibb.co/xDQ0sKg/ecuavisa.png" group-title="ECUADOR",Ecuavisa Guayaquil
 https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8
 #EXTINF:-1 tvg-id="ecuavisa.ec" tvg-name="EC | ECUAVISA QUITO " tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f2/Ecuavisa_Logo_2019.png" group-title="ECUADOR",Ecuavisa (1080p)
@@ -116,8 +102,6 @@ http://15.204.246.24:8080/elnueveHD/index.m3u8
 https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=IPTVgh26
 #EXTINF:-1 tvg-id="" tvg-name="EnerGeek FAN | CL" tvg-logo="https://cdn.m3u.cl/logo/1112_EnerGeek_FAN.png" group-title="CHILE",EnerGeek FAN 
 https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=D3m0M3UCLWeb&PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="EnerGeek Radio | CL" tvg-logo="https://cdn.m3u.cl/logo/1266_EnerGeek_Radio.png" group-title="CHILE",EnerGeek Radio 
-https://cl-2.backend.energeek.cl/bkp/egradioweb/index.m3u8?token=D3m0M3UCLWeb&PlaylistM3UCL
 #EXTINF:-1 tvg-id="entelevision.do@SD" tvg-name="Entelevisión (720p)" tvg-logo="https://i.imgur.com/gVtLpMD.png" group-title="REP. DOMINICANA",entelevision (1080p) [Not 24/7]
 https://stream.haislin.com/entelevision/index.m3u8
 #EXTINF:-1 tvg-id="EstrellaTV.us@SD" tvg-name="EN | ESTRELLA TV" tvg-logo="https://i.imgur.com/IZxjnyp.png" group-title="USA",Estrella TV (1080p)
@@ -128,6 +112,8 @@ https://estrellatv-roku.amagi.tv/playlist.m3u8
 http://168.228.44.241:9997/play/a06p/index.m3u8
 #EXTINF:-1 tvg-id="FoxSports1.us@HD" tvg-name="USA: FOX SPORTS 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e5/Fox_Sports_Netherlands_Logo.png" group-title="USA",FOX Sports
 https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8
+#EXTINF:-1 tvg-id="FoxSports2.us@HD" tvg-name="USA | FOX Sports 2" tvg-logo="http://restreamlatam.online:80/images/8uStHqx6XBm2WBfeN1XPida4uGljdjBREW0qZHLONxPttUI66bvHTzVfsDeffHeB_2ah61DsMVPg83DCI5lLcA.png" group-title="USA",Fox Sports 2 (1080p)
+http://23.237.104.27:8080/USA_FS1/index.m3u8
 #EXTINF:-1 tvg-id="FOXCentral.mx@CostaRica" tvg-name="FOX" tvg-logo="http://restreamlatam.online:80/images/8uStHqx6XBm2WBfeN1XPida4uGljdjBREW0qZHLONxNK0WFJbysojAW6SPqCxcgaXYZMWu2VWIheWEXpZPziLA.png" group-title="USA",FOX Central
 http://181.78.106.127:5000/play/a009/index.m3u8
 #EXTINF:-1 tvg-id="FOXCentral.mx@CostaRica" tvg-name="CR | FOX " tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt1cOfLyUd0fEsZRTkjf9PU3gt65Zk4FtH5xS0lPuZOlXjU3gJI6oKHQ4&s=10" group-title="COSTA RICA",FOX Central (1080p)
@@ -142,6 +128,8 @@ http://186.33.57.100:8000/play/a2r5/index.m3u8
 http://186.33.57.100:8000/play/a179/index.m3u8
 #EXTINF:-1 tvg-id="FXLatinAmerica.us@Panregional" tvg-name="EN | FX " tvg-logo="https://www.seekpng.com/png/full/302-3027403_fx-logo-fx-logo-white-png.png" group-title="LATINO",FX Latin America 
 http://15.204.246.24:8080/FXHD/index.m3u8
+#EXTINF:-1 tvg-id="Golden.mx@Panregional" tvg-name="GOLDEN " tvg-logo="http://ltv.ddns.net:8080/images/c8ee44cd-f360-475b-84ae-c1fa2c962bfc.jpg" group-title="CINE",Golden (1080p)
+http://190.121.140.222:8081/GOLDEN/index.m3u8
 #EXTINF:-1 tvg-id="HBOLatinAmerica.us@SD" tvg-name="HBO " tvg-logo="https://assets.stickpng.com/images/6132214100feb70004beb7ca.png" group-title="LATINO",HBO Latin America (720p)
 http://15.204.246.24:8080/HBOHD/index.m3u8
 #EXTINF:-1 tvg-id="HBO2LatinAmerica.us@HD" tvg-name="HBO 2 " tvg-logo="https://i.ibb.co/KV2tjc7/hbo2.png" group-title="LATINO",HBO 2 Latin America HD (720p)
@@ -162,8 +150,6 @@ http://181.225.190.242:8000/play/a023
 https://tv.arkeo.cl:1936/unetev/unetev/playlist.m3u8
 #EXTINF:-1 tvg-id="JuntosTV.pe@SD" tvg-name="PE | Juntօs Tʋ" tvg-logo="https://i.ibb.co/sdfG1CfB/JUNTOS.png" group-title="PERU",Juntos TV (576p)
 http://45.70.201.81:8000/play/a019/index.m3u8
-#EXTINF:-1 tvg-id="KTVSport.kw@SD" tvg-name="KSA Sports 1" tvg-logo="https://i.imgur.com/R1hGX1d.png" group-title="DEPORTES",KTV Sport (1080p)
-https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="L1.pe@SD" tvg-name="PE | L1 - (Ex Liga 1)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG1HgNv5Y27wtO0u-5c-rXNtH7dxAZ_8KGLw&usqp=CAU" group-title="PERU",L1 (1080p)
 http://186.33.57.100:8000/play/a2hh/index.m3u8
 #EXTINF:-1 tvg-id="L1Max.pe@SD" tvg-name="PE | L1MAX " tvg-logo="http://ltv.ddns.net:8080/images/L1MAX.png" group-title="PERU",L1 Max (1080p)
@@ -182,8 +168,6 @@ http://205.235.6.29:8000/play/a0wp/index.m3u8
 https://unlimited2-cl-isp.dps.live/mega/mega.smil/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="Mega.cl@SD" tvg-name="CL | MEGA" tvg-logo="https://i.imgur.com/2OL8sHD.png" group-title="CHILE",Mega (1080p)
 http://186.33.57.100:8000/play/a1h4/index.m3u8
-#EXTINF:-1 tvg-id="MegaFiccion.cl@SD",Mega Ficcion (1080p)
-http://15.204.196.147:22880/MEGAFICCION-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
 #EXTINF:-1 tvg-id="MegavisionCanal21.sv@SD" tvg-name="EL SALVADOR| MEGAVISION CANAL 21" tvg-logo="https://i.imgur.com/HbdYU9k.png" group-title="El Salvador",Megavisión Canal 21 
 https://mgvchannel21-ioriver-cdn.encoders.immergo.tv/master.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us@Panregional" tvg-name="USA: National Geographic HD" tvg-logo="https://i.postimg.cc/T1nwr9Hs/latest-24-removebg-preview.png" group-title="USA",National Geographic Latin America (1080p)
@@ -218,7 +202,7 @@ http://186.33.57.100:8000/play/a2h3/index.m3u8
 https://video1.getstreamhosting.com:1936/8172/8172/playlist.m3u8
 #EXTINF:-1 tvg-id="SBTNacional.br@SD" tvg-name="SBT " tvg-logo="https://logonoid.com/images/sbt-logo.png" group-title="BRASIL",SBT Nacional (720p)
 https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8
-#EXTINF:-1 tvg-id="SimavisionCanal18.do@SD" tvg-name="Sima Vision TV " tvg-logo="https://i.imgur.com/io9o30K.jpg" group-title="REP. DOMINICANA",Simavision Canal 18 (1080p)
+#EXTINF:-1 tvg-id="SimavisionCanal18.do@SD" tvg-name="Sima Vision TV" tvg-logo="https://i.imgur.com/io9o30K.jpg" group-title="REP. DOMINICANA",Simavision Canal 18 (1080p)
 https://stream1.28tv.online/Simavision/index.m3u8
 #EXTINF:-1 tvg-id="SonyChannelAndes.us@SD" tvg-name="SONY " tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b9/Sony_Channel_Logo.png" group-title="USA",Sony Channel
 http://15.204.246.24:8080/SonyHD/index.m3u8
@@ -226,16 +210,22 @@ http://15.204.246.24:8080/SonyHD/index.m3u8
 http://190.93.224.42/SONY-CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us@SD" tvg-name="USA: SONY MOVIES" tvg-logo="https://s34792.pcdn.co//wp-content/uploads/2023/11/logo_sony-movies_white_v3.png" group-title="USA",Sony Movies Latin America (720p)
 http://15.204.246.24:8080/SonyMoviesHD/index.m3u8
+#EXTINF:-1 tvg-id="Space.ar@Panregional" tvg-name="SPACE " tvg-logo="https://logos-world.net/wp-content/uploads/2023/03/Space-Logo.png" group-title="LATINO",Space (1080p)
+http://190.121.140.222:8081/SPACE/index.m3u8
 #EXTINF:-1 tvg-id="SportitaliaSolocalcio.it@SD" tvg-name="|IT| SPORTITALIA CALCIO" tvg-logo="https://raw.githubusercontent.com/maginetweb-arch/TVITALIA/refs/heads/main/TVL/sportitalia.png" group-title="ITALIA",Sportitalia Solocalcio (1080p)
 https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@Panregional" tvg-name="STAR CHANNEL" tvg-logo="https://seeklogo.com/images/S/star-channel-logo-21915A5369-seeklogo.com.png" group-title="LATINO",Star Channel Latin America (1080p)
 http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
+#EXTINF:-1 tvg-id="StarzEdge.us@East" tvg-name="US: STARZ EDGE" tvg-logo="http://restreamlatam.online:80/images/8uStHqx6XBm2WBfeN1XPida4uGljdjBREW0qZHLONxPbkxnu-vvydddjvUjTOciY_anE0VwqdGE_oMH5wmqXEw.png" group-title="USA",Starz Edge (480p)
+http://edge02.cdn.omxx.net/live/en/us/unit/starz_edge/index.m3u8
 #EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Panregional" tvg-name="STUDIO UNIVERSAL " tvg-logo="https://cdn.mitvstatic.com/channels/fd8cde27-1fa8-46f4-a2ff-96436bbe6912_m.jpg" group-title="LATINO",Studio Universal Latin 
 http://15.204.246.24:8080/StudioUniversalHD/index.m3u8
 #EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Panregional" tvg-name="STUDIO UNIVERSAL" tvg-logo="https://i.ibb.co/jL5S1mw/STUDIO.png" group-title="USA",Studio Universal Latin America (1080p)
 http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8
 #EXTINF:-1 tvg-id="TCMLatinAmerica.us@Chile" tvg-name="CINE | TCM " tvg-logo="https://logos.xbots.com.mx/3936.png" group-title="CHILE",TCM Latin America Chile (1080p)
 https://streaming.onnethn.com/TCM_HD/playlist.m3u8  
+#EXTINF:-1 tvg-id="TCMLatinAmerica.us@Panregional" tvg-name="TCM HD" tvg-logo="http://ltv.ddns.net:8080/images/1d5b5e61-27e7-41d7-972d-97cd8f79da92.jpg" group-title="CINE",TCM Latin America (1080p)
+http://190.121.140.222:8081/TCM/index.m3u8
 #EXTINF:-1 tvg-id="CanalTDC.ar@SD" tvg-name="TDC TV Santa Fe" tvg-logo="https://i.imgur.com/nPG38B2.png" group-title="Argentina",Canal TDC
 https://tdcserver.com:19360/tdconlione-2/tdconlione-2.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="TeleFormula.mx@SD" tvg-name="MX Teleformula" tvg-logo="https://i.imgur.com/y0a0xwY.png" group-title="MEXICO",TeleFórmula (720p)
@@ -262,16 +252,16 @@ http://190.61.101.11:7050/play/a07t/index.m3u8
 http://181.119.177.253:8000/play/a0da
 #EXTINF:-1 tvg-id="TeleOnce.pr@HD" tvg-name="PR | TeleOnce" tvg-logo="https://i.imgur.com/Crt3P4N.png" group-title="PUERTO RICO",TeleOnce (1080p)
 https://live.11-cdn.com/TeleOnce/3fc63fe00050c646635f16b071cd33e2.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="Telepacifico.co@SD" tvg-name="CO | Telepacifico HD" tvg-logo="https://i.postimg.cc/yd7fWhVK/TELEFACIFICO-HD.png" group-title="COLOMBIA",Telepacifico (1080p)
-https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC021/040/playlist.m3u8
 #EXTINF:-1 tvg-id="ThemaTelevision.cl@SD" tvg-name="CL: Thema TV (La Serena)" tvg-logo="https://cdn.m3u.cl/logo/326_ThemaTV.png" group-title="CHILE",Thema Televisión (La Serena)
 https://unlimited1-us.dps.live/thema/thema.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TigoSports.bo@SD" tvg-name="BO | TIGO SPORTS " tvg-logo="https://play-lh.googleusercontent.com/ATDzhvgLEh3EvWctHOUoyuvkNU-NgisI8mTTCmzJEvnfsuOVtFGOqLH0MrK2B2DyhZvT" group-title="BOLIVIA",Tigo Sports (1080p)
 http://186.33.57.100:8000/play/a1az/index.m3u8
 #EXTINF:-1 tvg-id="TlnovelasLatinAmerica.mx@SD" tvg-name="Latino | TLNovelas" tvg-logo="http://redworld.pro:8880/images/efd44a468c4d56cd88590b069b3fd14a.png" group-title="Telenovelas",Tlnovelas Latin America (720p)
 https://streaming.onnethn.com/TELENOVELAS/index.m3u8
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us@Brazil" tvg-name="CINE | TNT " tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREx6xag_8jHvToBLGBqlHfK3Y6oMAi5cqnLw&usqp=CAU" group-title="BRASIL",TNT Latin America Brazil (720p)
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us@Brazil" tvg-name="CINE | TNT " tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREx6xag_8jHvToBLGBqlHfK3Y6oMAi5cqnLw&usqp=CAU" group-title="USA",TNT Latin America Brazil (720p)
 http://15.204.246.24:8080/TNTHD/index.m3u8
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us@Pacific" tvg-name="TNT HD" tvg-logo="https://e7.pngegg.com/pngimages/743/619/png-clipart-tnt-roku-television-channel-screen-actors-guild-award-tbs-tnt-film-television-trademark-thumbnail.png" group-title="LATINO",TNT Latin America Pacific (1080p)
+http://190.121.140.222:8081/TNT/index.m3u8
 #EXTINF:-1 tvg-id="TNTSportsPremium.cl@HD" tvg-name="TNT SPORTS PREMIUM " tvg-logo="https://i.postimg.cc/wMmydQdY/descarga-2.png" group-title="CHILE",TNT Sports Premium HD (1080p)
 http://205.235.6.29:8000/play/a104/index.m3u8
 #EXTINF:-1 tvg-id="TVAgro.co@SD" tvg-name="CO | TV AGRO" tvg-logo="https://1.bp.blogspot.com/-QFD7HnsLCKs/X3Irz_DnKfI/AAAAAAAABjY/bqXo7qn-MmkSIx4pMnWUZr_pJ5bUV7aPgCLcBGAsYHQ/w200-h200/Tv%2Bagro.png" group-title="COLOMBIA",TVAgro (720p)
@@ -286,8 +276,6 @@ https://iptv.bitred.cl/tvn/index.m3u8
 http://186.33.57.100:8000/play/a10b/index.m3u8
 #EXTINF:-1 tvg-id="TVPeru.pe@SD" tvg-name="PE | TV PERÚ" tvg-logo="https://i.ibb.co/sfbmzW7/TVPERU.png" group-title="PERU",TV Peru
 http://190.93.224.42/VIVA-TV/index.m3u8
-#EXTINF:-1 tvg-id="Canal2Quellon.cl@SD" tvg-name="CHI-TV Quellón " tvg-logo="https://i.imgur.com/MOwLCwT.png" group-title="CHILE",TV Quellón (1080p) 
-https://pantera1-100gb-cl-movistar.dps.live/tvquellon/tvquellon.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ufcnetwork.us" tvg-name="USA | UFC FIGHT PASS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiLrGbYJ8rW58YXUksTu0ZYW8Zg2c-PmfzIg&usqp=CAU" group-title="USA",UFC (1080p)
 https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us@Colombia" tvg-name="UNIVERSAL CHANNEL" tvg-logo="http://www.vod-logo.net/photos/a1e1a4fa3d12c6e582f6e0d6286397fc.jpg" group-title="LATINO",Universal TV Latin America Colombia (1080p)
@@ -304,7 +292,11 @@ https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
 https://cdn.streamrd.cloud/watch/villa-altagracia-tv.m3u8
 #EXTINF:-1 tvg-id="WillaxTV.pe@SD" tvg-name="PE | WILLAX " tvg-logo="https://i.ibb.co/sJyp1mYH/WILLAX.png" group-title="PERU",Willax TV
 http://190.93.224.42/WILLAX/index.m3u8
-#EXTINF:-1 tvg-id="Chikitoonz.pe@SD" tvg-name="Chikitoonz (1080p)" tvg-logo="" group-title="PERU",Chikitoonz (1080p)
+#EXTINF:-1 tvg-id="CGTNSpanish.cn@SD" tvg-name="CGTN ESPAÑOL HD" tvg-logo="http://ltv.ddns.net:8080/images/ea2f7b38-f20b-44d8-aa52-1c1354246929.jpg" group-title="INTERNACIONALES",CGTN Spanish (1080p)
+https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CGTN" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/830975d8-58b0-443f-a276-f9eb93ef9364.jpeg" group-title="ESPAÑA",CGTN
+https://amg01314-cgtn-amg01314c3-rakuten-uk-1318.playouts.now.amagi.tv/cgtn-es-rakuten/playlist.m3u8?ads_amagi_channel=878&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=com.rakuten.tv&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_classification=7&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_env=prod&ads_gam_correlator=&ads_gdpr_consent=&ads_market=es&ads_os_language=&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_ppid=&ads_rtv_content_id=5546&ads_rtv_content_language=spa&ads_rtvid=271859&ads_streaming_id=85d4d485-e2b6-46a6-b499-c9e9086710e3&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_uxloc=&ads_user_type=visitor
+#EXTINF:-1 tvg-id="Chikitoonz.pe@SD" tvg-name="Chikitoonz " tvg-logo="" group-title="PERU",Chikitoonz (1080p)
 http://45.70.201.81:8000/play/a00p/index.m3u8
 #EXTINF:-1 tvg-id="CanaldelSol.do@SD" tvg-logo="https://i.imgur.com/gK0M1jB.png" group-title="REP. DOMINICANA",Canal del Sol (1080p)
 https://stream.canaldelsol.com/sol26/live_1080.m3u8
@@ -330,22 +322,28 @@ https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/playlist.m3u8
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalGuapa.py@SD",Canal Guapa (1080p)
 https://guapa-live.argosworkspace.com/guapa/index.m3u8
-#EXTINF:-1 tvg-id="CGTNSpanish.cn@SD" tvg-name="CGTN ESPAÑOL HD" tvg-logo="http://ltv.ddns.net:8080/images/ea2f7b38-f20b-44d8-aa52-1c1354246929.jpg" group-title="INTERNACIONALES",CGTN Spanish (1080p)
-https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CGTN" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/830975d8-58b0-443f-a276-f9eb93ef9364.jpeg" group-title="ESPAÑA",CGTN
-https://amg01314-cgtn-amg01314c3-rakuten-uk-1318.playouts.now.amagi.tv/cgtn-es-rakuten/playlist.m3u8?ads_amagi_channel=878&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=com.rakuten.tv&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_classification=7&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_env=prod&ads_gam_correlator=&ads_gdpr_consent=&ads_market=es&ads_os_language=&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_ppid=&ads_rtv_content_id=5546&ads_rtv_content_language=spa&ads_rtvid=271859&ads_streaming_id=85d4d485-e2b6-46a6-b499-c9e9086710e3&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_uxloc=&ads_user_type=visitor
 #EXTINF:-1 tvg-id="ConstanzaTV.do@SD",ConstanzaTV (720p) [Not 24/7]
 https://183.giatvcdn.com/ssh101/ssh101/ctv8hd/playlist.m3u8
 #EXTINF:-1 tvg-id="DigiSport1.ro@HD",Digi Sport 1 HD (1080p)
 http://92.83.151.161:8808/play/a041/index.m3u8
+#EXTINF:-1 tvg-id="DAZN1.uk@Spain",DAZN 1 Spain
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8
+#EXTINF:-1 tvg-id="DAZN3.uk@Spain" tvg-name="D4ZN 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/ba/DAZN_3.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="DAZN ",DAZN 3 Spain (1080p)
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8
 #EXTINF:-1 tvg-id="HogarTV.co@SD",Hogar TV (1080p)
 http://181.78.211.244:8005/play/a06w/index.m3u8
+#EXTINF:-1 tvg-id="HolaTVLatinAmerica.us@Panregional",Hola! TV Latin America (720p)
+https://streaming.onnethn.com/HOLA_TV/playlist.m3u8
 #EXTINF:-1 tvg-id="M4Sport.hu@SD",M4 Sport (1080p)
 http://88.212.7.14/live/uatlmvixrr/index.m3u8
 #EXTINF:-1 tvg-id="NewsoftheWorld.us@Spanish",NOW News Spanish (1080p)
 https://live.nowtelly.com/now_spanish/live/playlist.m3u8
 #EXTINF:-1 tvg-id="NowMediaTelevision.us@Spanish",NowMedia Television Spanish (1080p)
 https://stream-204968.castr.net/64e0c91d08bff3041638aee3/live_a16fa020f4c411f09ddaa1978319689a/index.m3u8
+#EXTINF:-1 tvg-id="PremierSports1.ie@SD",Premier Sports 1 (1080p)
+http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8
+#EXTINF:-1 tvg-id="PremierSports2.ie@SD",Premier Sports 2 (720p)
+http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8
 #EXTINF:-1 tvg-id="SiTV.do@SD",SiTV (1080p) [Not 24/7]
 http://190.122.104.210:5080/LiveApp/streams/sitv2.m3u8
 #EXTINF:-1 tvg-id="STVETelebasica.hn@SD",STVE Telebasica (1080p)
@@ -360,18 +358,20 @@ https://stream8.cinerama.uz/1229/tracks-v1a1/mono.m3u8
 https://cdn-cloudfront.us-east-1.prod.ingest.aws-infra.dacast.com/live/64917431-2f51-0a46-d4d0-04d111b2393f/master.m3u8
 #EXTINF:-1 tvg-id="VosTV.bo@SD",Vos TV (1080p)
 https://edge.enhdtv.com/vostv/index.m3u8
+#EXTINF:-1 tvg-id="ZiggoSport3.nl@HD",Ziggo Sport 3 (1080p)
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_3/index.m3u8
+#EXTINF:-1 tvg-id="ZiggoSport5.nl@HD",Ziggo Sport 5 (720p)
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_5/index.m3u8
+#EXTINF:-1 tvg-id="ZiggoSport6.nl@HD",Ziggo Sport 6 (1080p)
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_6/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Canal 2 de San Antonio | CL" tvg-logo="https://cdn.m3u.cl/logo/76_Canal_2_de_San_Antonio.png" group-title="CHILE",Canal 2 de San Antonio | CL
 https://unlimited1-cl-isp.dps.live/canal2/canal2.smil/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="Canal 2 Quellon | CL" tvg-logo="https://cdn.m3u.cl/logo/86_Canal_2_Quellon.png" group-title="CHILE",Canal 2 Quellon | CL
-https://unlimited1-cl-isp.dps.live/tvquellon/tvquellon.smil/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="Canal 2 Misiones | AR" tvg-logo="https://cdn.m3u.cl/logo/1182_Canal_2_Misiones.png" group-title="CHILE",Canal 2 Misiones | AR
 https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="Canal 9 Bío Bí­o TV | CL" tvg-logo="https://cdn.m3u.cl/logo/353_Canal_9_Bio_Bi­o_TV.png" group-title="CHILE",Canal 9 Bío Bí­o TV | CL
 https://unlimited1-cl-isp.dps.live/c9/c9.smil/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="Central TV  | CL" tvg-logo="https://cdn.m3u.cl/logo/1706_Central_TV.png" group-title="CHILE",Central TV | CL
 https://freya.mivideo.pro/centraltv/video.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="Ciudad Magica TV | AR" tvg-logo="https://cdn.m3u.cl/logo/1132_Ciudad_Magica_TV.png" group-title="Argentina",CIUDAD MAGICA TV
-https://tuvideoonline.com.ar:3145/live/grupocitylive.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="C y G TV | CL" tvg-logo="https://cdn.m3u.cl/logo/1626_C_y_G_TV.png" group-title="CHILE",C y G TV | CL
 https://stream.cygtv.cl/live/cygtv/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="El 3 de Conce | CL" tvg-logo="https://cdn.m3u.cl/logo/65_El_3_de_Conce.png" group-title="CHILE",El 3 de Conce | CL
@@ -400,23 +400,23 @@ https://srt01.logicahost.com.br/senal3/index.m3u8?PlaylistM3UCL
 https://v4.tustreaming.cl/sannicolastv/index.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="TV UCT | CL" tvg-logo="https://cdn.m3u.cl/logo/802_TV_UCT.png" group-title="CHILE",TV UCT | CL
 https://unlimited2-cl-isp.dps.live/uct/uct.smil/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="Unetev | CL" tvg-logo="https://cdn.m3u.cl/logo/1314_Unetev.png" group-title="CHILE",Unetev | CL
+#EXTINF:-1 tvg-id="" tvg-name="Unetev | CL" tvg-logo="https://cdn.m3u.cl/logo/1314_Unetev.png" group-title="CHILE",Unetev 
 https://tv.arkeo.cl:1936/unetev/unetev/playlist.m3u8?PlaylistM3UCL
 
 #EXTINF:-1 xm-ott="{ID}" tvg-id="fox.sports.2.ar" tvg-name="DEP | FOX SPORTS 2 FHD" tvg-logo="http://i.ibb.co/D7Dbqf8/Fox-Sports-2-Logo.png" group-title="DEPORTES",DEP | FOX SPORTS 2 FHD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/186606.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="futv.cr" tvg-name="CR | FUTV" tvg-logo="https://ticourbano.com/wp-content/uploads/2020/01/FUTV-Costa-Rica-2020.jpg" group-title="COSTA RICA",CR | FUTV
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/11034.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="24.horas.es" tvg-name="CINE | UNIVERSAL REALITY FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/34/Universal_Reality.png/revision/latest/scale-to-width-down/250?cb=20211201172008" group-title="CINE PREMIUM",CINE | UNIVERSAL REALITY FHD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/198741.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | GOLDEN PREMIER 2 NORTE HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/90/Golden_Premier_2_2020.png/revision/latest?cb=20201201141739&path-prefix=es" group-title="CINE PREMIUM",CINE | GOLDEN PREMIER 2 NORTE HD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/469057.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | EUROPA EUROPA" tvg-logo="https://ewsat.com/img/EUROPA_EUROPA.png" group-title="CINE PREMIUM",CINE | EUROPA EUROPA
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/473708.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | ENT COMEDY" tvg-logo="https://www.40mediagroup.com/channels/sm/ent-comedy.webp" group-title="CINE PREMIUM",CINE | ENT COMEDY
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/680811.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | ENT EXTREME" tvg-logo="https://www.40mediagroup.com/channels/sm/ent-extreme.webp" group-title="CINE PREMIUM",CINE | ENT EXTREME
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/680814.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | GOLDEN PREMIER 2 NORTE HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/90/Golden_Premier_2_2020.png/revision/latest?cb=20201201141739&path-prefix=es" group-title="CINE PREMIUM",CINE | GOLDEN PREMIER 2 NORTE HD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/469057.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="24.horas.es" tvg-name="CINE | UNIVERSAL REALITY FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/34/Universal_Reality.png/revision/latest/scale-to-width-down/250?cb=20211201172008" group-title="CINE PREMIUM",CINE | UNIVERSAL REALITY FHD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/198741.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | EUROPA EUROPA" tvg-logo="https://ewsat.com/img/EUROPA_EUROPA.png" group-title="CINE PREMIUM",CINE | EUROPA EUROPA
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/473708.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | ENT MOVIES" tvg-logo="https://www.40mediagroup.com/channels/ent-movies.webp" group-title="CINE PREMIUM",CINE | ENT MOVIES
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/680801.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | ENT CHANNEL" tvg-logo="https://static.elektamedia.com/ch/entch.png" group-title="CINE PREMIUM",CINE | ENT CHANNEL
@@ -443,6 +443,8 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/47624.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/183600.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="SPORT TV 3" tvg-name="PT | Sport TV 3" tvg-logo="https://1.bp.blogspot.com/-5VEMXsL8q9Y/WT2FMruoncI/AAAAAAAAGhk/1RBFbRfw4m4CdlwfXpX1jxSkdYCu3w9XQCLcB/s1600/sport_tv_pt.png" group-title="ALL SPORTS",PT | Sport TV 3
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/40681.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT | ELEVEN SPORTS 2 FHD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/26437584021.png" group-title="PORTUGAL+",PT | ELEVEN SPORTS 2 FHD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/635298.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="24/7 | TOY STORY ⭐️" tvg-logo="http://panel.tured.live:8080/images/1069f1aba07d6c26f72572038b9f3ade.png" group-title="24/7",24/7 | TOY STORY ⭐️
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/177367.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="24/7 | LAS CHICAS SUPERPODEROSAS" tvg-logo="http://assets.stickpng.com/thumbs/59cfc96ed3b1936210a5ddde.png" group-title="24/7",24/7 | LAS CHICAS SUPERPODEROSAS
@@ -463,10 +465,6 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/236459.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/215441.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CA: Sportsnet Pacific FHD" tvg-logo="https://img-cdn.curl.pk/channels_icon/33804287671.png" group-title="CANADÁ",CA: Sportsnet Pacific FHD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/479290.ts
-#EXTINF:-1 tvg-name="La guerra del planeta de los simios (2017)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4s51V3REPzdABoEDLC4TPDPkY3b.jpg" group-title="VOD-CIENCIA FICCION",La guerra del planeta de los simios (2017)
-http://nn.nnyx4k.com:8444/movie/richard.castro.alvear/oe1HYAD8F5/7052.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Kung Fu Panda 3" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/t11f8palNbICK9Ip5QLrUfhLJYq.jpg" group-title="ANIMACIÓN DUAL AUDIO",Kung Fu Panda 3
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/227062.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Jurassic World: Dominion" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sXeWfpT1EhG7f4uBouqraOhmouH.jpg" group-title="ESTRENOS 2022",Jurassic World: Dominion
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/394890.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Cruella" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tNFBP5OTmKm7CTc5ptUwgmepd8G.jpg" group-title="COMEDIA DUAL AUDIO",Cruella
@@ -579,6 +577,116 @@ http://livetv-plus.com:8880/series/CR70706134/CPTJD/644858.mp4
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/644859.mp4
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Barry S03 E08" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/gtDpbcAmovEM311c7LPdmS3T482.jpg" group-title="ZONA HBO MAX",Barry S03 E08
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/644860.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="(Des)encanto S02 E03" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/jREoudMNIhrlDUUO3iy3HmVHwmX.jpg" group-title="ZONA NETFLIX",(Des)encanto S02 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/299517.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="(Des)encanto S02 E04" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/jREoudMNIhrlDUUO3iy3HmVHwmX.jpg" group-title="ZONA NETFLIX",(Des)encanto S02 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/299518.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="(Des)encanto S02 E05" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/jREoudMNIhrlDUUO3iy3HmVHwmX.jpg" group-title="ZONA NETFLIX",(Des)encanto S02 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/299519.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="(Des)encanto S02 E06" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/jREoudMNIhrlDUUO3iy3HmVHwmX.jpg" group-title="ZONA NETFLIX",(Des)encanto S02 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/299520.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="(Des)encanto S02 E07" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/jREoudMNIhrlDUUO3iy3HmVHwmX.jpg" group-title="ZONA NETFLIX",(Des)encanto S02 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/299521.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="(Des)encanto S02 E08" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/jREoudMNIhrlDUUO3iy3HmVHwmX.jpg" group-title="ZONA NETFLIX",(Des)encanto S02 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/299522.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="(Des)encanto S02 E09" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/jREoudMNIhrlDUUO3iy3HmVHwmX.jpg" group-title="ZONA NETFLIX",(Des)encanto S02 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/299523.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="(Des)encanto S02 E10" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/jREoudMNIhrlDUUO3iy3HmVHwmX.jpg" group-title="ZONA NETFLIX",(Des)encanto S02 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/299524.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="(Des)encanto S03 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/jREoudMNIhrlDUUO3iy3HmVHwmX.jpg" group-title="ZONA NETFLIX",(Des)encanto S03 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/299525.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="(Des)encanto S03 E02" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/jREoudMNIhrlDUUO3iy3HmVHwmX.jpg" group-title="ZONA NETFLIX",(Des)encanto S03 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/299526.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="(Des)encanto S03 E03" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/jREoudMNIhrlDUUO3iy3HmVHwmX.jpg" group-title="ZONA NETFLIX",(Des)encanto S03 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/299527.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="(Des)encanto S03 E04" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/jREoudMNIhrlDUUO3iy3HmVHwmX.jpg" group-title="ZONA NETFLIX",(Des)encanto S03 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/299528.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="(Des)encanto S03 E05" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/jREoudMNIhrlDUUO3iy3HmVHwmX.jpg" group-title="ZONA NETFLIX",(Des)encanto S03 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/299529.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="(Des)encanto S03 E06" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/jREoudMNIhrlDUUO3iy3HmVHwmX.jpg" group-title="ZONA NETFLIX",(Des)encanto S03 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/299530.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="(Des)encanto S03 E07" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/jREoudMNIhrlDUUO3iy3HmVHwmX.jpg" group-title="ZONA NETFLIX",(Des)encanto S03 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/299531.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="(Des)encanto S03 E08" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/jREoudMNIhrlDUUO3iy3HmVHwmX.jpg" group-title="ZONA NETFLIX",(Des)encanto S03 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/299532.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="(Des)encanto S03 E09" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/jREoudMNIhrlDUUO3iy3HmVHwmX.jpg" group-title="ZONA NETFLIX",(Des)encanto S03 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/299533.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="(Des)encanto S03 E10" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/jREoudMNIhrlDUUO3iy3HmVHwmX.jpg" group-title="ZONA NETFLIX",(Des)encanto S03 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/299534.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="(Des)encanto S04 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/jREoudMNIhrlDUUO3iy3HmVHwmX.jpg" group-title="ZONA NETFLIX",(Des)encanto S04 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/285380.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="(Des)encanto S04 E02" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/jREoudMNIhrlDUUO3iy3HmVHwmX.jpg" group-title="ZONA NETFLIX",(Des)encanto S04 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/285381.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="(Des)encanto S04 E03" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/jREoudMNIhrlDUUO3iy3HmVHwmX.jpg" group-title="ZONA NETFLIX",(Des)encanto S04 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/285382.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="(Des)encanto S04 E04" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/jREoudMNIhrlDUUO3iy3HmVHwmX.jpg" group-title="ZONA NETFLIX",(Des)encanto S04 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/285383.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="(Des)encanto S04 E05" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/jREoudMNIhrlDUUO3iy3HmVHwmX.jpg" group-title="ZONA NETFLIX",(Des)encanto S04 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/285384.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="(Des)encanto S04 E06" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/jREoudMNIhrlDUUO3iy3HmVHwmX.jpg" group-title="ZONA NETFLIX",(Des)encanto S04 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/285385.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="(Des)encanto S04 E07" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/jREoudMNIhrlDUUO3iy3HmVHwmX.jpg" group-title="ZONA NETFLIX",(Des)encanto S04 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/285386.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="(Des)encanto S04 E08" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/jREoudMNIhrlDUUO3iy3HmVHwmX.jpg" group-title="ZONA NETFLIX",(Des)encanto S04 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/285387.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="(Des)encanto S04 E09" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/jREoudMNIhrlDUUO3iy3HmVHwmX.jpg" group-title="ZONA NETFLIX",(Des)encanto S04 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/285388.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="(Des)encanto S04 E10" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/jREoudMNIhrlDUUO3iy3HmVHwmX.jpg" group-title="ZONA NETFLIX",(Des)encanto S04 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/285389.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Love, Death + Robots S02 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlrRI2b6RvM9I9xOBTKqcTaehkE.jpg" group-title="ANIME",Love, Death + Robots S02 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294038.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Love, Death + Robots S02 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlrRI2b6RvM9I9xOBTKqcTaehkE.jpg" group-title="ANIME",Love, Death + Robots S02 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294039.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Love, Death + Robots S02 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlrRI2b6RvM9I9xOBTKqcTaehkE.jpg" group-title="ANIME",Love, Death + Robots S02 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294040.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Love, Death + Robots S02 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlrRI2b6RvM9I9xOBTKqcTaehkE.jpg" group-title="ANIME",Love, Death + Robots S02 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294041.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Love, Death + Robots S02 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlrRI2b6RvM9I9xOBTKqcTaehkE.jpg" group-title="ANIME",Love, Death + Robots S02 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294042.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Love, Death + Robots S02 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlrRI2b6RvM9I9xOBTKqcTaehkE.jpg" group-title="ANIME",Love, Death + Robots S02 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294043.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Love, Death + Robots S02 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlrRI2b6RvM9I9xOBTKqcTaehkE.jpg" group-title="ANIME",Love, Death + Robots S02 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294044.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Love, Death + Robots S02 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlrRI2b6RvM9I9xOBTKqcTaehkE.jpg" group-title="ANIME",Love, Death + Robots S02 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294045.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Love, Death + Robots S03 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlrRI2b6RvM9I9xOBTKqcTaehkE.jpg" group-title="ANIME",Love, Death + Robots S03 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/271971.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Love, Death + Robots S03 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlrRI2b6RvM9I9xOBTKqcTaehkE.jpg" group-title="ANIME",Love, Death + Robots S03 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/271972.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Love, Death + Robots S03 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlrRI2b6RvM9I9xOBTKqcTaehkE.jpg" group-title="ANIME",Love, Death + Robots S03 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/271973.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Love, Death + Robots S03 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlrRI2b6RvM9I9xOBTKqcTaehkE.jpg" group-title="ANIME",Love, Death + Robots S03 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/271974.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Love, Death + Robots S03 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlrRI2b6RvM9I9xOBTKqcTaehkE.jpg" group-title="ANIME",Love, Death + Robots S03 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/271975.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Love, Death + Robots S03 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlrRI2b6RvM9I9xOBTKqcTaehkE.jpg" group-title="ANIME",Love, Death + Robots S03 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/271976.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Love, Death + Robots S03 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlrRI2b6RvM9I9xOBTKqcTaehkE.jpg" group-title="ANIME",Love, Death + Robots S03 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/271977.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Love, Death + Robots S03 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlrRI2b6RvM9I9xOBTKqcTaehkE.jpg" group-title="ANIME",Love, Death + Robots S03 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/271978.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Love, Death + Robots S03 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlrRI2b6RvM9I9xOBTKqcTaehkE.jpg" group-title="ANIME",Love, Death + Robots S03 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/271979.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Love, Death + Robots S04 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlrRI2b6RvM9I9xOBTKqcTaehkE.jpg" group-title="ANIME",Love, Death + Robots S04 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/605332.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Love, Death + Robots S04 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlrRI2b6RvM9I9xOBTKqcTaehkE.jpg" group-title="ANIME",Love, Death + Robots S04 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/605333.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Love, Death + Robots S04 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlrRI2b6RvM9I9xOBTKqcTaehkE.jpg" group-title="ANIME",Love, Death + Robots S04 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/605334.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Love, Death + Robots S04 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlrRI2b6RvM9I9xOBTKqcTaehkE.jpg" group-title="ANIME",Love, Death + Robots S04 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/605335.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Love, Death + Robots S04 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlrRI2b6RvM9I9xOBTKqcTaehkE.jpg" group-title="ANIME",Love, Death + Robots S04 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/605336.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Love, Death + Robots S04 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlrRI2b6RvM9I9xOBTKqcTaehkE.jpg" group-title="ANIME",Love, Death + Robots S04 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/605337.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Love, Death + Robots S04 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlrRI2b6RvM9I9xOBTKqcTaehkE.jpg" group-title="ANIME",Love, Death + Robots S04 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/605338.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Love, Death + Robots S04 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlrRI2b6RvM9I9xOBTKqcTaehkE.jpg" group-title="ANIME",Love, Death + Robots S04 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/605339.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Love, Death + Robots S04 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlrRI2b6RvM9I9xOBTKqcTaehkE.jpg" group-title="ANIME",Love, Death + Robots S04 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/605340.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Love, Death + Robots S04 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlrRI2b6RvM9I9xOBTKqcTaehkE.jpg" group-title="ANIME",Love, Death + Robots S04 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/605341.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Duna: La profecía S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kwWQHEBTL2TrUFcINqgLjSJdqIQ.jpg" group-title="ZONA HBO MAX",Duna: La profecía S01 E01
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/568077.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Duna: La profecía S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kwWQHEBTL2TrUFcINqgLjSJdqIQ.jpg" group-title="ZONA HBO MAX",Duna: La profecía S01 E02
@@ -591,6 +699,82 @@ http://livetv-plus.com:8880/series/CR70706134/CPTJD/573146.mkv
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/573973.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Duna: La profecía S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kwWQHEBTL2TrUFcINqgLjSJdqIQ.jpg" group-title="ZONA HBO MAX",Duna: La profecía S01 E06
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/574614.mkv
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 2 HD" tvg-logo="https://static.wikia.nocookie.net/espn/images/7/79/ESPN2-Logo-D795.png/revision/latest/scale-to-width-down/300?cb=20130819193813" group-title="DEPORTES HD",ESPN 2 HD
+http://go.iptvhn.net:25461/5213/52132021/837
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 3  HD" tvg-logo="https://espnpressroom.com/us/files/2012/04/ESPN3-Logo.jpg" group-title="DEPORTES HD",ESPN 3  HD
+http://go.iptvhn.net:25461/5213/52132021/838
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 4 HD" tvg-logo="https://static.wikia.nocookie.net/programacao/images/d/dc/ESPN_4_Logo_tipo.jpg/revision/latest?cb=20220117191627&path-prefix=pt-br" group-title="DEPORTES HD",ESPN 4 HD
+http://go.iptvhn.net:25461/5213/52132021/909
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 6   HD" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/84tr6c1660760555.png" group-title="DEPORTES HD",ESPN 6   HD
+http://go.iptvhn.net:25461/5213/52132021/1072
+#EXTINF:-1 tvg-id="" tvg-name="NICKELODEON HD" tvg-logo="http://iptvposter.xperfil.shop/poster/nickelodeon.png" group-title="INFANTIL",NICKELODEON HD
+http://go.iptvhn.net:25461/5213/52132021/1279
+#EXTINF:-1 tvg-id="" tvg-name="UNIVERSAL CINEMA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9b/Universal_Cinema_2021.png" group-title="PELICULAS",UNIVERSAL CINEMA
+http://go.iptvhn.net:25461/5213/52132021/2461
+#EXTINF:-1 tvg-id="" tvg-name="UNIVERSAL COMEDY " tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/eb/Universal_Comedy_2021.png/revision/latest?cb=20220102015318&path-prefix=es" group-title="PELICULAS",UNIVERSAL COMEDY 
+http://go.iptvhn.net:25461/5213/52132021/2462
+#EXTINF:-1 tvg-id="" tvg-name="UNIVERSAL CRIME " tvg-logo="https://iili.io/JKgZg87.md.png" group-title="PELICULAS",UNIVERSAL CRIME 
+http://go.iptvhn.net:25461/5213/52132021/2732
+#EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 4K (R)" tvg-logo="https://s3.sky.ch/img/images/sky/logos/sport-neg.png" group-title="DEPORTES HD",SKY BUNDESLIGA 4K (R)
+http://go.iptvhn.net:25461/5213/52132021/2504
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORT 4K" tvg-logo="https://play-lh.googleusercontent.com/jBDZq3aBmCXuvtuJHEasqsdYPRxMBGzYmEha4dMlgoIk19Zlh6BGQC08Zt6Ifrmzhg" group-title="DEPORTES HD",BEIN SPORT 4K
+http://go.iptvhn.net:25461/5213/52132021/2728
+#EXTINF:-1 tvg-id="" tvg-name="UNIVERSAL  REALITY" tvg-logo="https://universalplus.com/files/channels/120254749.png" group-title="PELICULAS",UNIVERSAL  REALITY
+http://go.iptvhn.net:25461/5213/52132021/2733
+#EXTINF:-1 tvg-id="" tvg-name="GOLDEN PREMIER " tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/5b/Golden_premier.png/revision/latest?cb=20200422173832" group-title="PELICULAS",GOLDEN PREMIER 
+http://go.iptvhn.net:25461/5213/52132021/2735
+#EXTINF:-1 tvg-id="" tvg-name="UNIVERSAL PREMIER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/Universal_Premiere_2021.png" group-title="PELICULAS",UNIVERSAL PREMIER
+http://go.iptvhn.net:25461/5213/52132021/3426
+#EXTINF:-1 tvg-id="" tvg-name="DIREC TV 4k" tvg-logo="https://1.bp.blogspot.com/-JY2BGd_8ikw/X6yAFyIzoYI/AAAAAAAAAIQ/avoT814P-lkSvX9AKpRgmBbigknojKBQgCLcBGAsYHQ/w480/directv%2Bsport.png" group-title="DEPORTES HD",DIREC TV 4k
+http://go.iptvhn.net:25461/5213/52132021/3431
+#EXTINF:-1 tvg-id="" tvg-name="TV AZTECA HONDURAS " tvg-logo="https://yt3.googleusercontent.com/rfH4xcB5QR-0TSH3ruvBvCzHYC4CW8O1qzJMqjKtdkyG4qQYjhZjtJUW-7et_fv2mqO47YTr=s900-c-k-c0x00ffffff-no-rj" group-title="NACIONALES",TV AZTECA HONDURAS 
+http://go.iptvhn.net:25461/5213/52132021/3432
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES TVC" tvg-logo="data:image/jpeg;base64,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" group-title="NACIONALES",DEPORTES TVC
+http://go.iptvhn.net:25461/5213/52132021/3433
+#EXTINF:-1 tvg-id="" tvg-name="DISCOVERY CHANNEL  4K" tvg-logo="https://pbs.twimg.com/profile_images/1189445364266553344/EAkpaQ7a.jpg" group-title="+ CANALES HD",DISCOVERY CHANNEL  4K
+http://go.iptvhn.net:25461/5213/52132021/1338
+#EXTINF:-1 tvg-id="" tvg-name="DISCOVERY THEATER  4K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/2015_Discovery_theater_HD_logo.svg/1280px-2015_Discovery_theater_HD_logo.svg.png" group-title="+ CANALES HD",DISCOVERY THEATER  4K
+http://go.iptvhn.net:25461/5213/52132021/1341
+#EXTINF:-1 tvg-id="" tvg-name="DISCOVERY ID  4K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d5/Idlogo2016.png" group-title="+ CANALES HD",DISCOVERY ID  4K
+http://go.iptvhn.net:25461/5213/52132021/1342
+#EXTINF:-1 tvg-id="" tvg-name="ANIMAL PLANET  4K" tvg-logo="https://4.bp.blogspot.com/-Q7cfaXgyF3Q/Ugmw-hPb7BI/AAAAAAAAAAk/hso2_DhjGO0/s1600/Animal_Planet_Europe_2003.png" group-title="+ CANALES HD",ANIMAL PLANET  4K
+http://go.iptvhn.net:25461/5213/52132021/1343
+#EXTINF:-1 tvg-id="" tvg-name="NAT GEO  4K" tvg-logo="https://variety.com/wp-content/uploads/2014/05/national-geographic-channel-logo.jpg?w=1000" group-title="+ CANALES HD",NAT GEO  4K
+http://go.iptvhn.net:25461/5213/52132021/1344
+#EXTINF:-1 tvg-id="" tvg-name="TNT SERIES 4K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/TNT_Series_Logo_2016.png" group-title="+ CANALES HD",TNT SERIES 4K
+http://go.iptvhn.net:25461/5213/52132021/1347
+#EXTINF:-1 tvg-id="" tvg-name="E" ENTERTAIRMENT  4K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/E%21_Logo.svg/1200px-E%21_Logo.svg.png" group-title="+ CANALES HD",E" ENTERTAIRMENT  4K
+http://go.iptvhn.net:25461/5213/52132021/1351
+#EXTINF:-1 tvg-id="" tvg-name="HOLA TV  4K" tvg-logo="https://laguia.tv/_nuxt/img/HolaTV_256.25422fa.png" group-title="+ CANALES HD",HOLA TV  4K
+http://go.iptvhn.net:25461/5213/52132021/1961
+#EXTINF:-1 tvg-id="" tvg-name="STAR TVE 4K" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/7/7c/Star_TVE_%282016-.n.v.%29.png/revision/latest?cb=20180831084140" group-title="+ CANALES HD",STAR TVE 4K
+http://go.iptvhn.net:25461/5213/52132021/1963
+#EXTINF:-1 tvg-id="" tvg-name="AZ CLICK  4K" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/ce/TV_Azteca_Clic_logo_2021.png/revision/latest/scale-to-width-down/200?cb=20220316004010&path-prefix=es" group-title="+ CANALES HD",AZ CLICK  4K
+http://go.iptvhn.net:25461/5213/52132021/1964
+#EXTINF:-1 tvg-id="" tvg-name="FILM  &  ARTS  4K" tvg-logo="https://cdn.mitvstatic.com/channels/ar_film-arts_m.png" group-title="+ CANALES HD",FILM  &  ARTS  4K
+http://go.iptvhn.net:25461/5213/52132021/1970
+#EXTINF:-1 tvg-id="" tvg-name="TELECADENA 7/4  4K" tvg-logo="http://iptvposter.xperfil.shop/poster/telecadena.png" group-title="NACIONALES HD",TELECADENA 7/4  4K
+http://go.iptvhn.net:25461/5213/52132021/3135
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES TVC  HD" tvg-logo="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAPEBUQEBAPFRUQEBUVEBUWFRAVFQ8QFRUWFhUVFhUYHSgiGBolHRUVITEhJSkrLi4uGB8zODMsNygtLisBCgoKDg0OGhAQFy8lHyUtLS0tLS0tLS0rLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLf/AABEIAOEA4QMBIgACEQEDEQH/xAAcAAABBAMBAAAAAAAAAAAAAAAAAQMFBgQHCAL/xABPEAABAwICBAgICwUGBQUAAAABAAIDBBEFIQYSMUEHEyIyUWFxkUJydIGhsbPRCBQjNDVSVGKCwdIVFpKToiRDU2Oy4Rczc6PCNoO08PH/xAAaAQACAwEBAAAAAAAAAAAAAAAAAQIDBAYF/8QAOBEAAgECAwQIBAUDBQAAAAAAAAECAxEEITEFEkFRE2FxgZGh0fAiMrHBFSNCUuEGFPEkM2KCkv/aAAwDAQACEQMRAD8A0ulSJVsKQQhCBgkSoQIEI25BStHgj35vOqOjwj7lKEJTdoonCEpu0URKz6fCZn+Dqjpdl6NqsNLRxxc1ov0nM96ybLVHC/ufgbqWCX634ENDo+3w3k9QFvSVmxYXA3wAe0uK9T4lCza8X6BmfQsGXSBvgxOPaQPVdD6KPL6mlf21LW31ZKMpo27I4x2NCdDQNwVdfpBJuYwen802cdn6W/wtUHUjwJrH0FpfwLOQvDqdh2xxntaFWxjs/S3+FvuTjNIZRtYw+a35qDnFli2lh3rfwJqTCqd22Jo7Lj1LCm0djPMe5vaA4fkvEWkg8OIjsI/Oyz6bFoH7H2PQ7L07FB2LYvA18vhv4P7PzIKpwOZmYaHD7u3uKjCCDY3BG0Hcr83PYmqmljlFpGa3X4Q7HbVB5FdXYsZZ0pW6nmvHXyZRkKdrdHnDOE6w+qcneY71CPYWmzgQRtByISTPFxGFq0HapG3J8H2M8JUiVMzgkSoQAiEqEAIhCEwFQkSpDBCRKgQLIo6N8ps0ZbydgT2G4cZjc3DBtPT1BWSGJrAGtAAC1UMM5/FLT6milRc83oY9DhzIswLu3uO3zdCy3vDRckADaTksOvxFkIttdub7+hV6rrHym7j2AbB5lpqVoUluxXd6mqVaFJbqXvrJirxxrcoxrHpOQ95UNU1sknOebdGwdwTCRYKlWc9WY6lac9WCVCFWUgkSoQAJEqRAxUiEqA1H6aqkj5j3Dq3enJTVHpFulbb7zfzb7lXUJGmhjK1D5JZcnmvD0s+sv0UrXjWY67TvCZrqGOYWkGe5w53f+Sp1LVPiOsxxHT0HtCs+F4wyazXWa/6u53Z7lCSaOiwu0aOKXRVUk3wej7PTwZAYlhj4Dnm07HDZ2HoKwVsBzAQQQCN4O8KsYxgxiu+O5ZvG0x+8IjPmYNobIdJOpRzjxXFeq80QyEJFYeGKhCECBCEIAEiEIGCz8LoDMbnJoOfWegJiipTK8NH4j0BWqKIMaGtFgNi14TD9I96XyrzZbSp7zu9D0xoAAAsBsHQozFMV1Lsj5287m/7oxjEdT5Nh5R5x+qPeq8r8Vid34Id79++/S2rW3fhiK4km5NydvWkQheYZAQhCAFSIQgASpEJjBCEJCBCEIAEIQgAQQhKmBYcHxrZHMeprz6ne9WHMHoIWvFYcAxa1oZD1RuP+k/kqZx5HS7J2q21RrPsl9n9n3MYxzCOK+UjHIJzH+GfcoVbCLRYggEEWIO8KnYzhxgflzHZsPR9YHrCKc75Mq2xs3ovz6S+F6rk/R+T7SOQhCtOfBCEIAEAIUpgVLrP1zsZs63f7e5WUqbqTUVxJJXdiWwyk4pljzjm7t6PMkxOt4lmXOdk0fmspzgASTYAXPUFVK6pMry49jR0N3L1cTUVCmow14dXX745mmUtyNkMOJJuTmdvWUiELxjKbZ0K0Xwc4KcTxKOU6kzmvcx8wNjI2NlmMI3uCdp9D9H8XDosJqpIalrS5kcvGar7dUguR0lpJG2ySi/8ARc/lI/8AlwrWmjc8sdZTvhvxjamLi7bS7XaAPPe1t91Sk3d3Jlt4PNDmTYvJh+IxO+RikL2B7m2e0s1SHNIuCHXG4ghTtczRCGV8L4a3WikdG+zqkjWY4tNjr55hXiaNjdK4y22s/CCZPGErmgnrsAPMFTMa0c0YdUzumxWqZI6eUytGpZkpe4vaPkDkDcbUr7zzv3BYZ0G0XwatZiNVLFM6npJi6Cz5mvbTBjn2IDrk2G/NPYVgei2JyfFKR1VDPI08S5xmzcATYa5LTkCbG17Gyf4FooXYbijJZCyJxLZJBtZEYngvGRzAz2JjA26MYTMK6PEKmolhDuJj1SeWWkXsI2i9iQNYgZ9ib1eoEFozwXTVNZUQ1MgigoZCyomFuWQNYCPWyF2EOJPNBCm3s0MjPEnj3kGxnBrSLjInkkAjrDSOhSeleMyVOjD6yMapraouqQ0nksdO5oYT2MiYekZb7LRqaTlqw0NgcIPB+2hhZX0M3xijmIs+4c6HW5t3Nyc07L5WOR2qzx6MaPUmGUVZiEVRrVcMZJY+oOtK6MPdyWuyG1Y/Bo8y6PYpFNnBG2Qxk7GvMWu4C+yxDHdpU/imFYfVYHhbMRq3UzBDCY3DV5bzCBYkggZElJvgwRBSaGYHXUzq7DJJ9Sika6thcZbvp2kPlADuUHcWHlpabEi23ZJ6KaMaL4pI+OlhqHOiYHv1n1LAGk2FiXZpjSb4loxQTUNN8YlnxOJ3yrwNQRlpjJD2gN5IcSGi5u8E5EKO+Dl88qvJme0Ss7N3A9Ydh2i9bUQU1HFUl80wBDnVLQYwx7nZl2WwJ7HcP0SoaiSlnhrBJCQH6rqki5aHCx188iFSeCP6Zo/+o72Mi2HpvgWjsuITyVuJ1MU7nt46NurqsIY0AC8J3AHadqHkwK7o1ofhmKV9TNC6WPDqOKN7gS8Pe4su4FzrkNu15J22tbanK6n0TqIJRTyVFLLFGXRvdx7uOI2arHucH3JHJ5J7LEiJ0M0yhwWuqWRtdUUUz3MOzXfExzhHIAQASWuNxYXvusrLLoJg2MsfLgtVxczWlxp331QfEcNdgJNtYFzRlkm9cwRp0IKdqYHxPdHI0tfG8se07WvabOB7CCmlcQLdgOJcc3UeeWwZ/ebvPas6tpRNGYzsPNO5rvBJVIpp3RvD27Wm/b0hXqnnErA9ux/oO8LPUjuu6Oy2RjFiqLo1c2lZ/wDKPvJ9z1KJLEWOLXCxabFNqx6U0Wydo+6/r+qfy7lXFdGW8rnMY7CPC1nSemq609PR9aBCEKRlBWygg4uNrd9ru8Y7VAYTDryjobyj5tnpsrMvV2dTyc32L7ltJcSLx6ps0Rja7N3ij/f1KBT1dPxkjnbicuwZBMrBiKvSVHLhouz3mQnK7uCRSEWB1j2h7KSqc1wBa5sMxa5p2EENsR1r1+79d9irP5E/6Vn3kRsbU0LfQ1WjrsOqcRpKV8s7ideSEPYGzMkB4tz2nPUt514wui0ewJ3xx1eK+ePOBkRjcGvsbENYSAfvOdluF7LV37vVv2Ks/kT/AKUv7v132Ks/kT/pULLmO/UbA4PNLxUY9JX100MIlp5AC+RrI423YGRtc8gbB5zcp/FNAMKqJ5Z/3joG8fNJJq/2Y6uu8utfj87X2rV9Zh88P/Ogmjvs4yN7L/xAJ2DBKuRoeykqnNcLtc2GVzXDpBDbEJ2tmmFzZ+hVVR0NDjFIa6ldfjGU7jJEz40BC9odG3WOtc22ErUA2KU/d6u+xVn8if8ASk/d+u+xVn8if9KaaXETLjwa6b09LFLhuIsL6OqJuc3cS5wAdcDPUNgeTmCLjblOO4NcDeeOjxyJsG0tL6YuaOjjC4W87brWEuBVjGl76Sqa1oJc50Mwa1ozJJLbAdawLJbt9GO5s7T3TGiioRg+EA8QD/aJs/lbG5aCc3EuAJdsysMkcIGK002BYXDFUQPkiZHxsbZGOfFaCx12A3bnlmtYrPjwOrcA5tJVEOALSIZSHNIuCCG5g9Ke6kFzY+BYxS4xgz8Nr6iCGoowDRTTyMjDwAeLaXOO7mO+6QcyE1wE4nT0dXUmpqKeEGBrQZJY2Nc4SZhribO8y19+wK37HWfyJv0o/YFb9jq/5E36UrK1rhfqJbgvqY4MWpZZpGRsZI4ue9zWNYOKeM3OyGZAWwNLdEMKxGtmrP3goI+Pc06l6d2rZjW87jhfm32b1qafB6qNpfJTVLGt5znRSta0bMyRYLCsnbO6YXNm4Bh2A09TVYdW1EcwkY0U2INc0Rs1mNcWtsXNje13hkm+YNthsWjWB4PgEzq+TF4pyI3iCNnFaxa7byWPcZDaw3DO/ZpBP09DLJ/y4ZXeKx7vUEON+IX6h7HMQNXVTVJbq8fM+TV26uu4kC++11grInoZo+fDM3xmPb6wmAVMTBT+itXZxhOx3Kj8YbR3epQCcglLHteNrXAjtCjKO8rGnBYl4avGry17Hr/HWXyWISNcx2xw1SqFNEWOLXbW3B7Qr9HIHNDhsc3WHYVWNKYNWVrx/etz8ZnJPosqKMs7HS7fw6nRjWX6fNS087W7WQqEIWg5AnNHosnP6SAPNmfWs3E5tSJx3kWHacl4whmrC3rF+8rF0hk5LW9Lie4W/Ne5focJ17vm/wDPkXrKJBpEqF4iKDrjg/8Aomh8hp/ZNVgVe4P/AKJofIYPZNVhWQtBCEIAZqIGSNLJGNe1ws5rgHNcOgg5FYuE4ZFSx8TA3VjDnOYy5LY9Y3LWDc25JA2C+WVgpBCABCEIAxq6lbPE+F4BbLG5jxtu17S0juK42rKV0Ej4X86KR0b/ABmOLT6Qu0ly7wy4X8Wxiews2oDJ2/jFnf1serKbzIyKnhVC6pnip27Z5WRjte4Nv6V2TTwtjY2Nos1jQ1o6GtFgO4LmfgSwz4xjETjspo5Jz+EBjf6pGnzLp1FR52CIIQhVkjUfDviksjafCqZr3y1T+NkYwEudGw2jaQNxdc3/AMtQ+iPAg94EuJyll7HiIiC4dT5cwD1Nv2rcVJhEMc8lSG3mmsHyOsXCNos2Np8FgtsG03JuVJKSk0rIVivYNoThlGBxFFThzdj3NEkn8x93elT7QBkBZekKIzyRfIqqaZ6K4fPTTyyUdOZGU8jmyBjWyBzWOLTrts7IjpVtUbpL8yqfJZvZuQBxwEqRuxKtZUW7RubXp7b2OLfNm5vpv3I0mh1qcu3scCew8k+sdyjtEpLPkZ9Zgd/Bf9SsFZFrxPb9Zju/cscvhnc7jB3xWzNx67rj4XS+xQkJu6FrOC6ZFxpm2Y0dDQPQoXSB3yjR0M9ZPuU80ZKvY6flj4oXuY/KhbsNc/lI9CELxCk624PXA4TQ2IP9igHnEbQVYlyTgenWJ0MXE0tW9kYJIYWxPDSczq67TqjqGSkf+KuN/bj/ACqb9Co6Nk946lQtM8DGmeI4jXSw1lSZGMpS9rdSFtn8ZG292tB2E963MoNWdiSYIQo7H6h0VJPIw2dHTyuYcjquawkGx6wkBIoWlOB7hErKytdSV8/GcbETAS2JhEsfKc0ajRe7dY/g61utNqzsCYLSfwjsMypKsDYZIJD22fH6pO9bsVK4X8L+M4PUC2cDRO3q4o6zv6NfvRF2YmU74OeF2iqqsjnvZCw9TBrvt53t/hW5lT+CbC/iuD0rbZyx8c7rMx1x/SWjzK4Ik7saBCEJACEKG0p0hgwylfVTk6rMmtHOlkPNY0byfQATsCAJWSRrQXOIAAuSSAAOkk7FU8R4TMGgOq+vicf8oSTDvjBC590004rMWkJmeWRA/JwMJ4tgvlrfXd94+YDYqyrVT5kXI6noOE7BZzqtromn/MbJCO+RoCm8fla+gqHMc1zXUkxa5pBDhxbswRtXHqmsA0prKBskcEp4uZj2SxOu6Jwe0tJ1b8l2e0WOW8ZIdPkG8Qbdi9IAQriBJaOPtUt+814/pcfyVzZtHaFR8FNqmLx/XkruslfU7P8ApyT/ALeS5T+0Sl/skdaVWn4sEI6aXMq/AaP7UYwKruOD5Y+K31Kfp3XY09LAfQoTSBvygPSz1ErptoZ0L9a9Dl5/KRaEiVeEUghCCgDafwdvpKfyF3tYl0Muefg7fSU/kLvaxLoZUT+YsWgKL0o+Y1Xks3s3KUUXpR8xqvJZvZuURnI2CYk+kqIamPnQSNkb16puW9hFx512HhtcyphjnjN2TRtkYelrgCPWuL27F0PwBaQcfQvo3nl0b+R0mCQlze52uOoaqtqLiRibTTFXTtljfE/myMcx3W1wIPoKfQqiQ1TxCNjWN2MaGt7ALD1J1CEACEIQALm7hy0jdVYiaVp+SohqAXydO4AyOPWMm9Vj0rpFcdaUSF1fVOO11ZOT2mV5KnBZkZaEWhCFcQESpEoQAIQhAGZgovUxeOFeVTdHGXqWdQef6HK5M2jtCzVtTsv6cj/p5PnL7RGPjAQq1+1G9KEuifIl+N0f3rxJDCn60LOoW7slhaRR5Md0Ejvz/JetH5btc36rr+Y//iycXi14XdLeUPNt9F10z/Nwn/XzX8pnJawKwhCF4ZQCEIQBtP4O30lP5C72sS6GXPPwdvpKfyF3tYl0MqJ/MWLQFF6U/MaryWb2blKKL0o+Y1Xks3s3KIzjhuxXTglx/wCIYrC5zrR1B4ibo1ZCAwnsfqG/RdUtuxeloeaK9DtlCrPB3j/7Rw2CoJBfqak/VNHyXdl7B3Y4KzLOWAsesqmQxvlkcGsiY57yfBY0Ek9wWQtYcPWkHxbDxSsNn1r9V1jYiBlnP7zqN7HFCV3YCV4JNInYlS1E7+d8fmyNrtjcGPjHYGuDfwq9LQHwesbEVVNROOVTGJIv+rFfWA6y0k/gW/05KzEtAXKfCpg7qPFqlhB1ZpTPGelkxLzbqDi9v4V1YqDwsaD/ALWpw+EAVNMCYr5CVh50RPXa4O49pTi7MGcyITk8D43ujka5r2OLXtcCHMcDYgg7Cm1cQBCVACBCISL0mBOaJx3ke76rNXzvv7irHUSakbnfUYXdzVGaLw6sBcf7x1/wC4HpLk5pJLq07hvkLW/+R/0rLP4p2O4wD/tdmqo/2ufjdrysUuyF7QtdzguhRn4LNqSgbnjV8+0er0qy2uqYDYgjdmO1W6lnEjGvG8Z9R3jvXq7Nq3i6b4Z++/6muk+BVaqHi3uZ9U5dm0eiybU1pBTbJRu5LvyP5KFXnYil0VRx4cOzh6dqK5qzsCEIVJE2l8Hb6Sn8id7WJdDLnn4O/wBJT+Qu9rEuhlTPUsWgKL0o+Y1Xks3s3KUUXpT8xqvJZvZuURnHTNnmSry3Z5l6WgrZt74PWPcXPNh7zyZ28dD0CVgAeO0t1T/7a30uNsAxV9FVQ1Ud9aCVr7bNZoPKb2Obceddg0VUyaNk0bg5krGvY4bHMcAQe4qqazJxMhcr8LGP/tDFJntN44DxEPRqxkhzh2v1zfost+8JmkX7Nw2aZptI8cVB08dICAR4oDnfhXKICcFxFIzMJxGSkniqYTZ8EjXs22Jab2NtxzBG8ErrjRvG4sQpY6qE8mVt7ZXjfscw9YNwuPFeOC3T12ETlkus6lncOOaLkxP2CVg6bWBG8AbwE5xuJM6gQsejq4542yxPa9kjQ5jmkFrmnYQVkKomVXS7QGgxTlTxlstrNmjs2QAbATazx1OBWr8S4B6oE/Fq2neL5caySMgdZbr37lvpCabQrGg6DgGq3H+0VtMwb+LbJKbfi1FfKPg9oMLoql8LC+b4pMDNJZzxeN19XKzB2BbAUbpL8yqfJZvZuQ5NhY43bsTkbC4ho2usB2nIJtuxTujFHrSGY7Iub1vPuFz5wrm7IuwmHeIrRpLjr1LVv3xyLNBEI2tYNjWavcVWtK6i8jIx4DLntfY+oDvVldIGtLnc1t3HsCoVTOZHukO15ueo9Copq7udPt7EKnh1RX6vKMf5tbvG7oQhaDjhFL6P1ViYz4WbfG3j/wC9CiErHEEEbQbjqKso1XSmprgSi7O5cZIw9padjhYqpVMBjeWHd6RuKs9DVCVgcNuxw6HJjF6HjW6zRym7PvDoXrYuiq0FOGqz7V7z8UaJx3ldFaQlQvFMptL4O/0lP5C72sS6GXI+hOls2DzvqII4nukiMZEmvYNLmuuNUjPkhXb/AI74h9kov+/+pVyi2yaaOglF6UfMaryWb2blpH/jviH2Si/7/wCpY9fw2V08MkLqWjAljcxxHHXAe0tJHK25qO6x3Rq9uxegvIC9K25AF0XwD6QfGcPNK9130T9UdJgfd0Z8xD2/hC50Vu4MNKxhVdx0hdxUkT2TAXN8taM2A267QOoOKUldDiWbh/0g4+sjoWHkUjdaS2+eQA2Pist/GVqtZGI1slRNJPKbvmkdJId2s8km3VmsdNKyE2CRCVMC3aB8IFXhD9Vh42ncbyQOOVztdG7wHeg7xsI6A0U0+w/EwBBMGykZwSWZKDvsDk8dbSVyggHfvGzqPUoOCY0ztlC5RwXhGxejAbHWyOa3wJdWVtui7wXAdhCskHDlijcnQ0DuvUnaT3SW9ChuMlvI6KUbpL8yqfJZvZuWiJ+HLFDzYKBvXqTuI75LehVrG+EfFa1rmS1j2scLFkQbE0tO0EtGsR2ko3GG8irQRl5DWi5cAAOtXqipRDG2MeCeUfrPPOUVo1huo3jnjN45A+ow+F2n1dqmKiobEwvfzWek7mjrRN3yOs2Ng1QpuvVybXHhHXPt1fcnxRD6U1mqwQtOcmbupo2Dzn/SqynaqodK8vdtce4bgmlZFbqsc5tDFvFV3U4aLsXu4iEWSqRiEQlSJDMvDawwvv4JycOrp7QrSxwIBBuDmD0hUtSmEYjxZ1Hnkk5H6h9y34LEqn8EtOHU/fvldSnbJj+M4dtlYPHH/kFBq7BQuK4VtfEPGaPWPcrMXhM3Ugu1fdengTq0v1RIVIlSLzDMCEJEAKhCVACJUJEAIlQhACoSJEAKkSoQAIQhAApnAsJ4wiSQcgHIf4h9yMGwYyWkkFmbhvk9wVpAFrAdgG4KLkdBsrZbm1WrLLgufW+rkuPZquZPWVUsfxPjnajDyGHL77t7uxZmkOLXvBGduUrh/pH5quKMY8SW2do718PSeX6nz6vXm8uDv6QkSqw5wRCEIGCEIQAJEqEASmFYpxfIfm3cd7P9lYWuBFwQQdhG9UpZuH4i+E22t3t/MdC3YbGbi3J6c+RopVt3J6EviOEtk5TLNd6HdvQetV+eF0Z1Xgg+vs6VbKSrZKLsPaN47Qvc8DZBqvaCPV2Hcr62GhV+KDzfgy+dCNTOJTEimqvAnDOI3H1Tt8x3qIljcw2c0g9YsvNqU5U/mRknTlD5keUJEqgVglSIQAISJUAKhIlSARC9MYXGzQSeixJ7gpei0ee7OU8WOja4/kE7F9HDVaztTjf6d70IiKNzyGtBJOwBWTC8CDbPmsTubtA7ek+hSdHSRwizG26Ttce0pyonZE3We6w9fUBvQzosHsqnR/MrNNr/AMr17X4DuZPSVXsaxy944T1OePU33rDxXGXTXay7Wel/b1dSilGxm2htfeTp0Hlxl6evhzEQlQpHPghKhACIQhACpEqRIAQhCABCEqAFjkc06zSQRsIU1R45ulH4h+Y9yg0KynVnTd4snCpKHyl1hla8XY4EdS9SMa4WcAR0EXVJje5pu0kHpBspSnx2RvPAd6D3j3LbHGReUlbzXr9TfTxkXlJW8ySnwSF2zWaeo5dxWDLo+8c17T2gj3rOgxyF3O1m9ouO8LOiqo3817D50nCjPTyyLlSw9XS3c7Fafgs48AHsLU0cLqB/cv8AWrgB1IVcsNFcWS/Dab4vy9CnjDJ/8J/cnWYLUHwLdrme9W1LbqUOgRZHZVLm/L0K1Fo5IedIwdnK9ykKfR+FvOL3f0juHvUhJPGznPYO0rCnxuBuwl3ii3pKg4xiXrC4OjnNLvd/J+hIQwsYLMaGDqFl6ke1o1nHVA2kmwVbqNIXnJjQ3rPKPpyUVPUPkN3uLj17uzoUHJcBVdr0qatSV/Jevkiw12kLW5RDWP1jzR2Deq9U1D5Haz3En1dg3JpCgeLicbWxHzvLktP89bBCVIgyghCEAKhIhAAhKhACIQhACpEIQAIQhJgCVCEwEQhCABeHoQoz0Iy0JTCdisVKlQtlD5Uezs/5Ue59ir+K80pEJVi7H/7b7CFanEIWWOhz1PQEIQmWCpEIQAoSIQgAQhCABKhCSA8oQhMD/9k=" group-title="DEPORTES HD",DEPORTES TVC  HD
+http://go.iptvhn.net:25461/5213/52132021/3434
+#EXTINF:-1 tvg-id="" tvg-name="GOLDEN PREMIER 4K" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/5b/Golden_premier.png/revision/latest?cb=20200422173832" group-title="+ CANALES HD",GOLDEN PREMIER 4K
+http://go.iptvhn.net:25461/5213/52132021/3361
+#EXTINF:-1 tvg-id="" tvg-name="GOLDEN PREMIER 2 4K" tvg-logo="https://claroperupoc.vtexassets.com/arquivos/golden-premier-2hd-v2.png" group-title="+ CANALES HD",GOLDEN PREMIER 2 4K
+http://go.iptvhn.net:25461/5213/52132021/3362
+#EXTINF:-1 tvg-id="" tvg-name="FX 4K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/FX_Turkey_logo.svg/2560px-FX_Turkey_logo.svg.png" group-title="+ CANALES HD",FX 4K
+http://go.iptvhn.net:25461/5213/52132021/3371
+#EXTINF:-1 tvg-name="The Umbrella Academy S04E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bEWi0TlXEhTGkSwwIWzVV6jHqvM.jpg" group-title="SERIES ¦ NETFLIX",The Umbrella Academy S04E01
+http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/137642.mkv
+#EXTINF:-1 tvg-name="The Umbrella Academy S04E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8VSjRZkI5ojRBmreoM4v1YLTFUX.jpg" group-title="SERIES ¦ NETFLIX",The Umbrella Academy S04E02
+http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/137643.mkv
+#EXTINF:-1 tvg-name="The Umbrella Academy S04E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/f054NdZFSDnBjuIGBdzBHDT1mPp.jpg" group-title="SERIES ¦ NETFLIX",The Umbrella Academy S04E03
+http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/137644.mkv
+#EXTINF:-1 tvg-name="The Umbrella Academy S04E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/v32S52gVwsuagt8ctz3kYCOjSxt.jpg" group-title="SERIES ¦ NETFLIX",The Umbrella Academy S04E04
+http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/137645.mkv
+#EXTINF:-1 tvg-name="The Umbrella Academy S04E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5oPftPwK1wPXDN1eDzeCWYD2bzx.jpg" group-title="SERIES ¦ NETFLIX",The Umbrella Academy S04E05
+http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/137646.mkv
+#EXTINF:-1 tvg-name="The Umbrella Academy S04E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ayvyG61em6h9mRQO7CiTAXbzYLv.jpg" group-title="SERIES ¦ NETFLIX",The Umbrella Academy S04E06
+http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/137647.mkv
 #EXTINF:-1 tvg-name="My Hero Academia: Vigilantes S01E01" tvg-logo="https://image.tmdb.org/t/p/w1280/by6mOFlmTK6jKYKgk2YFaMvjlSx.jpg" group-title="SERIES RETRO ¦ ANIMACIÓN",My Hero Academia: Vigilantes S01E01
 http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/191416.mkv
 #EXTINF:-1 tvg-name="My Hero Academia: Vigilantes S01E02" tvg-logo="https://image.tmdb.org/t/p/w1280/kveOWw2d13KkPsjMOiYJrgOTrQi.jpg" group-title="SERIES RETRO ¦ ANIMACIÓN",My Hero Academia: Vigilantes S01E02
@@ -617,6 +801,64 @@ http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/191426.mkv
 http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/191427.mkv
 #EXTINF:-1 tvg-name="My Hero Academia: Vigilantes S01E13" tvg-logo="https://image.tmdb.org/t/p/w1280/cr24iejjmWRjcunpV3AYKceLOaS.jpg" group-title="SERIES RETRO ¦ ANIMACIÓN",My Hero Academia: Vigilantes S01E13
 http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/191428.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pingüino S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mW2qLgX1Z336obi5rWKQFaKw98n.jpg" group-title="ZONA HBO MAX",El Pingüino S01 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/573916.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pingüino S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mW2qLgX1Z336obi5rWKQFaKw98n.jpg" group-title="ZONA HBO MAX",El Pingüino S01 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/573910.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pingüino S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mW2qLgX1Z336obi5rWKQFaKw98n.jpg" group-title="ZONA HBO MAX",El Pingüino S01 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/573911.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pingüino S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mW2qLgX1Z336obi5rWKQFaKw98n.jpg" group-title="ZONA HBO MAX",El Pingüino S01 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/573912.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pingüino S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mW2qLgX1Z336obi5rWKQFaKw98n.jpg" group-title="ZONA HBO MAX",El Pingüino S01 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/573913.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pingüino S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mW2qLgX1Z336obi5rWKQFaKw98n.jpg" group-title="ZONA HBO MAX",El Pingüino S01 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/573917.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pingüino S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mW2qLgX1Z336obi5rWKQFaKw98n.jpg" group-title="ZONA HBO MAX",El Pingüino S01 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/573914.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pingüino S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mW2qLgX1Z336obi5rWKQFaKw98n.jpg" group-title="ZONA HBO MAX",El Pingüino S01 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/573915.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El tren infinito S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jbobEBeSyPs2gPa2Kwz8FuDfWl9.jpg" group-title="ANIMACION",El tren infinito S01 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292764.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El tren infinito S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jbobEBeSyPs2gPa2Kwz8FuDfWl9.jpg" group-title="ANIMACION",El tren infinito S01 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292765.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El tren infinito S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jbobEBeSyPs2gPa2Kwz8FuDfWl9.jpg" group-title="ANIMACION",El tren infinito S01 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292766.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El tren infinito S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jbobEBeSyPs2gPa2Kwz8FuDfWl9.jpg" group-title="ANIMACION",El tren infinito S01 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292767.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El tren infinito S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jbobEBeSyPs2gPa2Kwz8FuDfWl9.jpg" group-title="ANIMACION",El tren infinito S01 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292768.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El tren infinito S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jbobEBeSyPs2gPa2Kwz8FuDfWl9.jpg" group-title="ANIMACION",El tren infinito S01 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292769.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El tren infinito S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jbobEBeSyPs2gPa2Kwz8FuDfWl9.jpg" group-title="ANIMACION",El tren infinito S01 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292770.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El tren infinito S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jbobEBeSyPs2gPa2Kwz8FuDfWl9.jpg" group-title="ANIMACION",El tren infinito S01 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292771.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El tren infinito S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jbobEBeSyPs2gPa2Kwz8FuDfWl9.jpg" group-title="ANIMACION",El tren infinito S01 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292772.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El tren infinito S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jbobEBeSyPs2gPa2Kwz8FuDfWl9.jpg" group-title="ANIMACION",El tren infinito S01 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292773.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El tren infinito S01 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jbobEBeSyPs2gPa2Kwz8FuDfWl9.jpg" group-title="ANIMACION",El tren infinito S01 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292774.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El tren infinito S02 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jbobEBeSyPs2gPa2Kwz8FuDfWl9.jpg" group-title="ANIMACION",El tren infinito S02 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292775.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El tren infinito S02 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jbobEBeSyPs2gPa2Kwz8FuDfWl9.jpg" group-title="ANIMACION",El tren infinito S02 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292776.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El tren infinito S02 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jbobEBeSyPs2gPa2Kwz8FuDfWl9.jpg" group-title="ANIMACION",El tren infinito S02 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292777.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El tren infinito S02 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jbobEBeSyPs2gPa2Kwz8FuDfWl9.jpg" group-title="ANIMACION",El tren infinito S02 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292778.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El tren infinito S02 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jbobEBeSyPs2gPa2Kwz8FuDfWl9.jpg" group-title="ANIMACION",El tren infinito S02 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292779.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El tren infinito S02 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jbobEBeSyPs2gPa2Kwz8FuDfWl9.jpg" group-title="ANIMACION",El tren infinito S02 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292780.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El tren infinito S02 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jbobEBeSyPs2gPa2Kwz8FuDfWl9.jpg" group-title="ANIMACION",El tren infinito S02 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292781.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El tren infinito S02 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jbobEBeSyPs2gPa2Kwz8FuDfWl9.jpg" group-title="ANIMACION",El tren infinito S02 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292782.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El tren infinito S02 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jbobEBeSyPs2gPa2Kwz8FuDfWl9.jpg" group-title="ANIMACION",El tren infinito S02 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292783.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El tren infinito S02 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jbobEBeSyPs2gPa2Kwz8FuDfWl9.jpg" group-title="ANIMACION",El tren infinito S02 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/292784.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S01 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S01 E01
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/122674.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Sex Education S01 E02" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg" group-title="ZONA NETFLIX",Sex Education S01 E02
@@ -811,22 +1053,6 @@ http://livetv-plus.com:8880/series/CR70706134/CPTJD/124376.mkv
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/124377.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Transformers: Prime S03 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg" group-title="ANIMACION",Transformers: Prime S03 E13
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/124378.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pingüino S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mW2qLgX1Z336obi5rWKQFaKw98n.jpg" group-title="ZONA HBO MAX",El Pingüino S01 E01
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/573916.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pingüino S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mW2qLgX1Z336obi5rWKQFaKw98n.jpg" group-title="ZONA HBO MAX",El Pingüino S01 E02
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/573910.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pingüino S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mW2qLgX1Z336obi5rWKQFaKw98n.jpg" group-title="ZONA HBO MAX",El Pingüino S01 E03
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/573911.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pingüino S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mW2qLgX1Z336obi5rWKQFaKw98n.jpg" group-title="ZONA HBO MAX",El Pingüino S01 E04
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/573912.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pingüino S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mW2qLgX1Z336obi5rWKQFaKw98n.jpg" group-title="ZONA HBO MAX",El Pingüino S01 E05
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/573913.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pingüino S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mW2qLgX1Z336obi5rWKQFaKw98n.jpg" group-title="ZONA HBO MAX",El Pingüino S01 E06
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/573917.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pingüino S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mW2qLgX1Z336obi5rWKQFaKw98n.jpg" group-title="ZONA HBO MAX",El Pingüino S01 E07
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/573914.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pingüino S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mW2qLgX1Z336obi5rWKQFaKw98n.jpg" group-title="ZONA HBO MAX",El Pingüino S01 E08
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/573915.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S01 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S01 E01
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/121798.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S01 E02" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S01 E02
@@ -839,8 +1065,6 @@ http://livetv-plus.com:8880/series/CR70706134/CPTJD/121801.mkv
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/121802.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Harley Quinn S01 E06" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/sefSAj6FqEdmXQ7CRfvuEhcHwGl.jpg" group-title="ZONA HBO MAX",Harley Quinn S01 E06
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/121803.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT | ELEVEN SPORTS 2 FHD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/26437584021.png" group-title="PORTUGAL+",PT | ELEVEN SPORTS 2 FHD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/635298.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S01 E01
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/292242.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S01 E02
@@ -1161,61 +1385,3 @@ http://livetv-plus.com:8880/series/CR70706134/CPTJD/292399.mkv
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/292400.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S09 E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S09 E22
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/292401.mkv
-#EXTINF:-1 tvg-id="" tvg-name="ESPN 2 HD" tvg-logo="https://static.wikia.nocookie.net/espn/images/7/79/ESPN2-Logo-D795.png/revision/latest/scale-to-width-down/300?cb=20130819193813" group-title="DEPORTES HD",ESPN 2 HD
-http://go.iptvhn.net:25461/5213/52132021/837
-#EXTINF:-1 tvg-id="" tvg-name="ESPN 3  HD" tvg-logo="https://espnpressroom.com/us/files/2012/04/ESPN3-Logo.jpg" group-title="DEPORTES HD",ESPN 3  HD
-http://go.iptvhn.net:25461/5213/52132021/838
-#EXTINF:-1 tvg-id="" tvg-name="ESPN 4 HD" tvg-logo="https://static.wikia.nocookie.net/programacao/images/d/dc/ESPN_4_Logo_tipo.jpg/revision/latest?cb=20220117191627&path-prefix=pt-br" group-title="DEPORTES HD",ESPN 4 HD
-http://go.iptvhn.net:25461/5213/52132021/909
-#EXTINF:-1 tvg-id="" tvg-name="ESPN 6   HD" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/84tr6c1660760555.png" group-title="DEPORTES HD",ESPN 6   HD
-http://go.iptvhn.net:25461/5213/52132021/1072
-#EXTINF:-1 tvg-id="" tvg-name="NICKELODEON HD" tvg-logo="http://iptvposter.xperfil.shop/poster/nickelodeon.png" group-title="INFANTIL",NICKELODEON HD
-http://go.iptvhn.net:25461/5213/52132021/1279
-#EXTINF:-1 tvg-id="" tvg-name="UNIVERSAL CINEMA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9b/Universal_Cinema_2021.png" group-title="PELICULAS",UNIVERSAL CINEMA
-http://go.iptvhn.net:25461/5213/52132021/2461
-#EXTINF:-1 tvg-id="" tvg-name="UNIVERSAL COMEDY " tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/eb/Universal_Comedy_2021.png/revision/latest?cb=20220102015318&path-prefix=es" group-title="PELICULAS",UNIVERSAL COMEDY 
-http://go.iptvhn.net:25461/5213/52132021/2462
-#EXTINF:-1 tvg-id="" tvg-name="UNIVISION MIAMI (R)" tvg-logo="https://static.univision.com/fragments/noticias/home-locales-tudn-v2/images/radio-stations/miami/univision-23-fl.png" group-title="ENTRETENIMIENTO HD",UNIVISION MIAMI (R)
-http://go.iptvhn.net:25461/5213/52132021/2501
-#EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 4K (R)" tvg-logo="https://s3.sky.ch/img/images/sky/logos/sport-neg.png" group-title="DEPORTES HD",SKY BUNDESLIGA 4K (R)
-http://go.iptvhn.net:25461/5213/52132021/2504
-#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORT 4K" tvg-logo="https://play-lh.googleusercontent.com/jBDZq3aBmCXuvtuJHEasqsdYPRxMBGzYmEha4dMlgoIk19Zlh6BGQC08Zt6Ifrmzhg" group-title="DEPORTES HD",BEIN SPORT 4K
-http://go.iptvhn.net:25461/5213/52132021/2728
-#EXTINF:-1 tvg-id="" tvg-name="UNIVERSAL CRIME " tvg-logo="https://iili.io/JKgZg87.md.png" group-title="PELICULAS",UNIVERSAL CRIME 
-http://go.iptvhn.net:25461/5213/52132021/2732
-#EXTINF:-1 tvg-id="" tvg-name="UNIVERSAL  REALITY" tvg-logo="https://universalplus.com/files/channels/120254749.png" group-title="PELICULAS",UNIVERSAL  REALITY
-http://go.iptvhn.net:25461/5213/52132021/2733
-#EXTINF:-1 tvg-id="" tvg-name="GOLDEN PREMIER " tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/5b/Golden_premier.png/revision/latest?cb=20200422173832" group-title="PELICULAS",GOLDEN PREMIER 
-http://go.iptvhn.net:25461/5213/52132021/2735
-#EXTINF:-1 tvg-id="" tvg-name="UNIVERSAL PREMIER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/Universal_Premiere_2021.png" group-title="PELICULAS",UNIVERSAL PREMIER
-http://go.iptvhn.net:25461/5213/52132021/3426
-#EXTINF:-1 tvg-id="" tvg-name="DIREC TV 4k" tvg-logo="https://1.bp.blogspot.com/-JY2BGd_8ikw/X6yAFyIzoYI/AAAAAAAAAIQ/avoT814P-lkSvX9AKpRgmBbigknojKBQgCLcBGAsYHQ/w480/directv%2Bsport.png" group-title="DEPORTES HD",DIREC TV 4k
-http://go.iptvhn.net:25461/5213/52132021/3431
-#EXTINF:-1 tvg-id="" tvg-name="TV AZTECA HONDURAS " tvg-logo="https://yt3.googleusercontent.com/rfH4xcB5QR-0TSH3ruvBvCzHYC4CW8O1qzJMqjKtdkyG4qQYjhZjtJUW-7et_fv2mqO47YTr=s900-c-k-c0x00ffffff-no-rj" group-title="NACIONALES",TV AZTECA HONDURAS 
-http://go.iptvhn.net:25461/5213/52132021/3432
-#EXTINF:-1 tvg-id="" tvg-name="DEPORTES TVC" tvg-logo="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAPEBUQEBAPFRUQEBUVEBUWFRAVFQ8QFRUWFhUVFhUYHSgiGBolHRUVITEhJSkrLi4uGB8zODMsNygtLisBCgoKDg0OGhAQFy8lHyUtLS0tLS0tLS0rLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLf/AABEIAOEA4QMBIgACEQEDEQH/xAAcAAABBAMBAAAAAAAAAAAAAAAAAQMFBgQHCAL/xABPEAABAwICBAgICwUGBQUAAAABAAIDBBEFIQYSMUEHEyIyUWFxkUJydIGhsbPRCBQjNDVSVGKCwdIVFpKToiRDU2Oy4Rczc6PCNoO08PH/xAAaAQACAwEBAAAAAAAAAAAAAAAAAQIDBAYF/8QAOBEAAgECAwQIBAUDBQAAAAAAAAECAxEEITEFEkFRE2FxgZGh0fAiMrHBFSNCUuEGFPEkM2KCkv/aAAwDAQACEQMRAD8A0ulSJVsKQQhCBgkSoQIEI25BStHgj35vOqOjwj7lKEJTdoonCEpu0URKz6fCZn+Dqjpdl6NqsNLRxxc1ov0nM96ybLVHC/ufgbqWCX634ENDo+3w3k9QFvSVmxYXA3wAe0uK9T4lCza8X6BmfQsGXSBvgxOPaQPVdD6KPL6mlf21LW31ZKMpo27I4x2NCdDQNwVdfpBJuYwen802cdn6W/wtUHUjwJrH0FpfwLOQvDqdh2xxntaFWxjs/S3+FvuTjNIZRtYw+a35qDnFli2lh3rfwJqTCqd22Jo7Lj1LCm0djPMe5vaA4fkvEWkg8OIjsI/Oyz6bFoH7H2PQ7L07FB2LYvA18vhv4P7PzIKpwOZmYaHD7u3uKjCCDY3BG0Hcr83PYmqmljlFpGa3X4Q7HbVB5FdXYsZZ0pW6nmvHXyZRkKdrdHnDOE6w+qcneY71CPYWmzgQRtByISTPFxGFq0HapG3J8H2M8JUiVMzgkSoQAiEqEAIhCEwFQkSpDBCRKgQLIo6N8ps0ZbydgT2G4cZjc3DBtPT1BWSGJrAGtAAC1UMM5/FLT6milRc83oY9DhzIswLu3uO3zdCy3vDRckADaTksOvxFkIttdub7+hV6rrHym7j2AbB5lpqVoUluxXd6mqVaFJbqXvrJirxxrcoxrHpOQ95UNU1sknOebdGwdwTCRYKlWc9WY6lac9WCVCFWUgkSoQAJEqRAxUiEqA1H6aqkj5j3Dq3enJTVHpFulbb7zfzb7lXUJGmhjK1D5JZcnmvD0s+sv0UrXjWY67TvCZrqGOYWkGe5w53f+Sp1LVPiOsxxHT0HtCs+F4wyazXWa/6u53Z7lCSaOiwu0aOKXRVUk3wej7PTwZAYlhj4Dnm07HDZ2HoKwVsBzAQQQCN4O8KsYxgxiu+O5ZvG0x+8IjPmYNobIdJOpRzjxXFeq80QyEJFYeGKhCECBCEIAEiEIGCz8LoDMbnJoOfWegJiipTK8NH4j0BWqKIMaGtFgNi14TD9I96XyrzZbSp7zu9D0xoAAAsBsHQozFMV1Lsj5287m/7oxjEdT5Nh5R5x+qPeq8r8Vid34Id79++/S2rW3fhiK4km5NydvWkQheYZAQhCAFSIQgASpEJjBCEJCBCEIAEIQgAQQhKmBYcHxrZHMeprz6ne9WHMHoIWvFYcAxa1oZD1RuP+k/kqZx5HS7J2q21RrPsl9n9n3MYxzCOK+UjHIJzH+GfcoVbCLRYggEEWIO8KnYzhxgflzHZsPR9YHrCKc75Mq2xs3ovz6S+F6rk/R+T7SOQhCtOfBCEIAEAIUpgVLrP1zsZs63f7e5WUqbqTUVxJJXdiWwyk4pljzjm7t6PMkxOt4lmXOdk0fmspzgASTYAXPUFVK6pMry49jR0N3L1cTUVCmow14dXX745mmUtyNkMOJJuTmdvWUiELxjKbZ0K0Xwc4KcTxKOU6kzmvcx8wNjI2NlmMI3uCdp9D9H8XDosJqpIalrS5kcvGar7dUguR0lpJG2ySi/8ARc/lI/8AlwrWmjc8sdZTvhvxjamLi7bS7XaAPPe1t91Sk3d3Jlt4PNDmTYvJh+IxO+RikL2B7m2e0s1SHNIuCHXG4ghTtczRCGV8L4a3WikdG+zqkjWY4tNjr55hXiaNjdK4y22s/CCZPGErmgnrsAPMFTMa0c0YdUzumxWqZI6eUytGpZkpe4vaPkDkDcbUr7zzv3BYZ0G0XwatZiNVLFM6npJi6Cz5mvbTBjn2IDrk2G/NPYVgei2JyfFKR1VDPI08S5xmzcATYa5LTkCbG17Gyf4FooXYbijJZCyJxLZJBtZEYngvGRzAz2JjA26MYTMK6PEKmolhDuJj1SeWWkXsI2i9iQNYgZ9ib1eoEFozwXTVNZUQ1MgigoZCyomFuWQNYCPWyF2EOJPNBCm3s0MjPEnj3kGxnBrSLjInkkAjrDSOhSeleMyVOjD6yMapraouqQ0nksdO5oYT2MiYekZb7LRqaTlqw0NgcIPB+2hhZX0M3xijmIs+4c6HW5t3Nyc07L5WOR2qzx6MaPUmGUVZiEVRrVcMZJY+oOtK6MPdyWuyG1Y/Bo8y6PYpFNnBG2Qxk7GvMWu4C+yxDHdpU/imFYfVYHhbMRq3UzBDCY3DV5bzCBYkggZElJvgwRBSaGYHXUzq7DJJ9Sika6thcZbvp2kPlADuUHcWHlpabEi23ZJ6KaMaL4pI+OlhqHOiYHv1n1LAGk2FiXZpjSb4loxQTUNN8YlnxOJ3yrwNQRlpjJD2gN5IcSGi5u8E5EKO+Dl88qvJme0Ss7N3A9Ydh2i9bUQU1HFUl80wBDnVLQYwx7nZl2WwJ7HcP0SoaiSlnhrBJCQH6rqki5aHCx188iFSeCP6Zo/+o72Mi2HpvgWjsuITyVuJ1MU7nt46NurqsIY0AC8J3AHadqHkwK7o1ofhmKV9TNC6WPDqOKN7gS8Pe4su4FzrkNu15J22tbanK6n0TqIJRTyVFLLFGXRvdx7uOI2arHucH3JHJ5J7LEiJ0M0yhwWuqWRtdUUUz3MOzXfExzhHIAQASWuNxYXvusrLLoJg2MsfLgtVxczWlxp331QfEcNdgJNtYFzRlkm9cwRp0IKdqYHxPdHI0tfG8se07WvabOB7CCmlcQLdgOJcc3UeeWwZ/ebvPas6tpRNGYzsPNO5rvBJVIpp3RvD27Wm/b0hXqnnErA9ux/oO8LPUjuu6Oy2RjFiqLo1c2lZ/wDKPvJ9z1KJLEWOLXCxabFNqx6U0Wydo+6/r+qfy7lXFdGW8rnMY7CPC1nSemq609PR9aBCEKRlBWygg4uNrd9ru8Y7VAYTDryjobyj5tnpsrMvV2dTyc32L7ltJcSLx6ps0Rja7N3ij/f1KBT1dPxkjnbicuwZBMrBiKvSVHLhouz3mQnK7uCRSEWB1j2h7KSqc1wBa5sMxa5p2EENsR1r1+79d9irP5E/6Vn3kRsbU0LfQ1WjrsOqcRpKV8s7ideSEPYGzMkB4tz2nPUt514wui0ewJ3xx1eK+ePOBkRjcGvsbENYSAfvOdluF7LV37vVv2Ks/kT/AKUv7v132Ks/kT/pULLmO/UbA4PNLxUY9JX100MIlp5AC+RrI423YGRtc8gbB5zcp/FNAMKqJ5Z/3joG8fNJJq/2Y6uu8utfj87X2rV9Zh88P/Ogmjvs4yN7L/xAJ2DBKuRoeykqnNcLtc2GVzXDpBDbEJ2tmmFzZ+hVVR0NDjFIa6ldfjGU7jJEz40BC9odG3WOtc22ErUA2KU/d6u+xVn8if8ASk/d+u+xVn8if9KaaXETLjwa6b09LFLhuIsL6OqJuc3cS5wAdcDPUNgeTmCLjblOO4NcDeeOjxyJsG0tL6YuaOjjC4W87brWEuBVjGl76Sqa1oJc50Mwa1ozJJLbAdawLJbt9GO5s7T3TGiioRg+EA8QD/aJs/lbG5aCc3EuAJdsysMkcIGK002BYXDFUQPkiZHxsbZGOfFaCx12A3bnlmtYrPjwOrcA5tJVEOALSIZSHNIuCCG5g9Ke6kFzY+BYxS4xgz8Nr6iCGoowDRTTyMjDwAeLaXOO7mO+6QcyE1wE4nT0dXUmpqKeEGBrQZJY2Nc4SZhribO8y19+wK37HWfyJv0o/YFb9jq/5E36UrK1rhfqJbgvqY4MWpZZpGRsZI4ue9zWNYOKeM3OyGZAWwNLdEMKxGtmrP3goI+Pc06l6d2rZjW87jhfm32b1qafB6qNpfJTVLGt5znRSta0bMyRYLCsnbO6YXNm4Bh2A09TVYdW1EcwkY0U2INc0Rs1mNcWtsXNje13hkm+YNthsWjWB4PgEzq+TF4pyI3iCNnFaxa7byWPcZDaw3DO/ZpBP09DLJ/y4ZXeKx7vUEON+IX6h7HMQNXVTVJbq8fM+TV26uu4kC++11grInoZo+fDM3xmPb6wmAVMTBT+itXZxhOx3Kj8YbR3epQCcglLHteNrXAjtCjKO8rGnBYl4avGry17Hr/HWXyWISNcx2xw1SqFNEWOLXbW3B7Qr9HIHNDhsc3WHYVWNKYNWVrx/etz8ZnJPosqKMs7HS7fw6nRjWX6fNS087W7WQqEIWg5AnNHosnP6SAPNmfWs3E5tSJx3kWHacl4whmrC3rF+8rF0hk5LW9Lie4W/Ne5focJ17vm/wDPkXrKJBpEqF4iKDrjg/8Aomh8hp/ZNVgVe4P/AKJofIYPZNVhWQtBCEIAZqIGSNLJGNe1ws5rgHNcOgg5FYuE4ZFSx8TA3VjDnOYy5LY9Y3LWDc25JA2C+WVgpBCABCEIAxq6lbPE+F4BbLG5jxtu17S0juK42rKV0Ej4X86KR0b/ABmOLT6Qu0ly7wy4X8Wxiews2oDJ2/jFnf1serKbzIyKnhVC6pnip27Z5WRjte4Nv6V2TTwtjY2Nos1jQ1o6GtFgO4LmfgSwz4xjETjspo5Jz+EBjf6pGnzLp1FR52CIIQhVkjUfDviksjafCqZr3y1T+NkYwEudGw2jaQNxdc3/AMtQ+iPAg94EuJyll7HiIiC4dT5cwD1Nv2rcVJhEMc8lSG3mmsHyOsXCNos2Np8FgtsG03JuVJKSk0rIVivYNoThlGBxFFThzdj3NEkn8x93elT7QBkBZekKIzyRfIqqaZ6K4fPTTyyUdOZGU8jmyBjWyBzWOLTrts7IjpVtUbpL8yqfJZvZuQBxwEqRuxKtZUW7RubXp7b2OLfNm5vpv3I0mh1qcu3scCew8k+sdyjtEpLPkZ9Zgd/Bf9SsFZFrxPb9Zju/cscvhnc7jB3xWzNx67rj4XS+xQkJu6FrOC6ZFxpm2Y0dDQPQoXSB3yjR0M9ZPuU80ZKvY6flj4oXuY/KhbsNc/lI9CELxCk624PXA4TQ2IP9igHnEbQVYlyTgenWJ0MXE0tW9kYJIYWxPDSczq67TqjqGSkf+KuN/bj/ACqb9Co6Nk946lQtM8DGmeI4jXSw1lSZGMpS9rdSFtn8ZG292tB2E963MoNWdiSYIQo7H6h0VJPIw2dHTyuYcjquawkGx6wkBIoWlOB7hErKytdSV8/GcbETAS2JhEsfKc0ajRe7dY/g61utNqzsCYLSfwjsMypKsDYZIJD22fH6pO9bsVK4X8L+M4PUC2cDRO3q4o6zv6NfvRF2YmU74OeF2iqqsjnvZCw9TBrvt53t/hW5lT+CbC/iuD0rbZyx8c7rMx1x/SWjzK4Ik7saBCEJACEKG0p0hgwylfVTk6rMmtHOlkPNY0byfQATsCAJWSRrQXOIAAuSSAAOkk7FU8R4TMGgOq+vicf8oSTDvjBC590004rMWkJmeWRA/JwMJ4tgvlrfXd94+YDYqyrVT5kXI6noOE7BZzqtromn/MbJCO+RoCm8fla+gqHMc1zXUkxa5pBDhxbswRtXHqmsA0prKBskcEp4uZj2SxOu6Jwe0tJ1b8l2e0WOW8ZIdPkG8Qbdi9IAQriBJaOPtUt+814/pcfyVzZtHaFR8FNqmLx/XkruslfU7P8ApyT/ALeS5T+0Sl/skdaVWn4sEI6aXMq/AaP7UYwKruOD5Y+K31Kfp3XY09LAfQoTSBvygPSz1ErptoZ0L9a9Dl5/KRaEiVeEUghCCgDafwdvpKfyF3tYl0Muefg7fSU/kLvaxLoZUT+YsWgKL0o+Y1Xks3s3KUUXpR8xqvJZvZuURnI2CYk+kqIamPnQSNkb16puW9hFx512HhtcyphjnjN2TRtkYelrgCPWuL27F0PwBaQcfQvo3nl0b+R0mCQlze52uOoaqtqLiRibTTFXTtljfE/myMcx3W1wIPoKfQqiQ1TxCNjWN2MaGt7ALD1J1CEACEIQALm7hy0jdVYiaVp+SohqAXydO4AyOPWMm9Vj0rpFcdaUSF1fVOO11ZOT2mV5KnBZkZaEWhCFcQESpEoQAIQhAGZgovUxeOFeVTdHGXqWdQef6HK5M2jtCzVtTsv6cj/p5PnL7RGPjAQq1+1G9KEuifIl+N0f3rxJDCn60LOoW7slhaRR5Md0Ejvz/JetH5btc36rr+Y//iycXi14XdLeUPNt9F10z/Nwn/XzX8pnJawKwhCF4ZQCEIQBtP4O30lP5C72sS6GXPPwdvpKfyF3tYl0MqJ/MWLQFF6U/MaryWb2blKKL0o+Y1Xks3s3KIzjhuxXTglx/wCIYrC5zrR1B4ibo1ZCAwnsfqG/RdUtuxeloeaK9DtlCrPB3j/7Rw2CoJBfqak/VNHyXdl7B3Y4KzLOWAsesqmQxvlkcGsiY57yfBY0Ek9wWQtYcPWkHxbDxSsNn1r9V1jYiBlnP7zqN7HFCV3YCV4JNInYlS1E7+d8fmyNrtjcGPjHYGuDfwq9LQHwesbEVVNROOVTGJIv+rFfWA6y0k/gW/05KzEtAXKfCpg7qPFqlhB1ZpTPGelkxLzbqDi9v4V1YqDwsaD/ALWpw+EAVNMCYr5CVh50RPXa4O49pTi7MGcyITk8D43ujka5r2OLXtcCHMcDYgg7Cm1cQBCVACBCISL0mBOaJx3ke76rNXzvv7irHUSakbnfUYXdzVGaLw6sBcf7x1/wC4HpLk5pJLq07hvkLW/+R/0rLP4p2O4wD/tdmqo/2ufjdrysUuyF7QtdzguhRn4LNqSgbnjV8+0er0qy2uqYDYgjdmO1W6lnEjGvG8Z9R3jvXq7Nq3i6b4Z++/6muk+BVaqHi3uZ9U5dm0eiybU1pBTbJRu5LvyP5KFXnYil0VRx4cOzh6dqK5qzsCEIVJE2l8Hb6Sn8id7WJdDLnn4O/wBJT+Qu9rEuhlTPUsWgKL0o+Y1Xks3s3KUUXpT8xqvJZvZuURnHTNnmSry3Z5l6WgrZt74PWPcXPNh7zyZ28dD0CVgAeO0t1T/7a30uNsAxV9FVQ1Ud9aCVr7bNZoPKb2Obceddg0VUyaNk0bg5krGvY4bHMcAQe4qqazJxMhcr8LGP/tDFJntN44DxEPRqxkhzh2v1zfost+8JmkX7Nw2aZptI8cVB08dICAR4oDnfhXKICcFxFIzMJxGSkniqYTZ8EjXs22Jab2NtxzBG8ErrjRvG4sQpY6qE8mVt7ZXjfscw9YNwuPFeOC3T12ETlkus6lncOOaLkxP2CVg6bWBG8AbwE5xuJM6gQsejq4542yxPa9kjQ5jmkFrmnYQVkKomVXS7QGgxTlTxlstrNmjs2QAbATazx1OBWr8S4B6oE/Fq2neL5caySMgdZbr37lvpCabQrGg6DgGq3H+0VtMwb+LbJKbfi1FfKPg9oMLoql8LC+b4pMDNJZzxeN19XKzB2BbAUbpL8yqfJZvZuQ5NhY43bsTkbC4ho2usB2nIJtuxTujFHrSGY7Iub1vPuFz5wrm7IuwmHeIrRpLjr1LVv3xyLNBEI2tYNjWavcVWtK6i8jIx4DLntfY+oDvVldIGtLnc1t3HsCoVTOZHukO15ueo9Copq7udPt7EKnh1RX6vKMf5tbvG7oQhaDjhFL6P1ViYz4WbfG3j/wC9CiErHEEEbQbjqKso1XSmprgSi7O5cZIw9padjhYqpVMBjeWHd6RuKs9DVCVgcNuxw6HJjF6HjW6zRym7PvDoXrYuiq0FOGqz7V7z8UaJx3ldFaQlQvFMptL4O/0lP5C72sS6GXI+hOls2DzvqII4nukiMZEmvYNLmuuNUjPkhXb/AI74h9kov+/+pVyi2yaaOglF6UfMaryWb2blpH/jviH2Si/7/wCpY9fw2V08MkLqWjAljcxxHHXAe0tJHK25qO6x3Rq9uxegvIC9K25AF0XwD6QfGcPNK9130T9UdJgfd0Z8xD2/hC50Vu4MNKxhVdx0hdxUkT2TAXN8taM2A267QOoOKUldDiWbh/0g4+sjoWHkUjdaS2+eQA2Pist/GVqtZGI1slRNJPKbvmkdJId2s8km3VmsdNKyE2CRCVMC3aB8IFXhD9Vh42ncbyQOOVztdG7wHeg7xsI6A0U0+w/EwBBMGykZwSWZKDvsDk8dbSVyggHfvGzqPUoOCY0ztlC5RwXhGxejAbHWyOa3wJdWVtui7wXAdhCskHDlijcnQ0DuvUnaT3SW9ChuMlvI6KUbpL8yqfJZvZuWiJ+HLFDzYKBvXqTuI75LehVrG+EfFa1rmS1j2scLFkQbE0tO0EtGsR2ko3GG8irQRl5DWi5cAAOtXqipRDG2MeCeUfrPPOUVo1huo3jnjN45A+ow+F2n1dqmKiobEwvfzWek7mjrRN3yOs2Ng1QpuvVybXHhHXPt1fcnxRD6U1mqwQtOcmbupo2Dzn/SqynaqodK8vdtce4bgmlZFbqsc5tDFvFV3U4aLsXu4iEWSqRiEQlSJDMvDawwvv4JycOrp7QrSxwIBBuDmD0hUtSmEYjxZ1Hnkk5H6h9y34LEqn8EtOHU/fvldSnbJj+M4dtlYPHH/kFBq7BQuK4VtfEPGaPWPcrMXhM3Ugu1fdengTq0v1RIVIlSLzDMCEJEAKhCVACJUJEAIlQhACoSJEAKkSoQAIQhAApnAsJ4wiSQcgHIf4h9yMGwYyWkkFmbhvk9wVpAFrAdgG4KLkdBsrZbm1WrLLgufW+rkuPZquZPWVUsfxPjnajDyGHL77t7uxZmkOLXvBGduUrh/pH5quKMY8SW2do718PSeX6nz6vXm8uDv6QkSqw5wRCEIGCEIQAJEqEASmFYpxfIfm3cd7P9lYWuBFwQQdhG9UpZuH4i+E22t3t/MdC3YbGbi3J6c+RopVt3J6EviOEtk5TLNd6HdvQetV+eF0Z1Xgg+vs6VbKSrZKLsPaN47Qvc8DZBqvaCPV2Hcr62GhV+KDzfgy+dCNTOJTEimqvAnDOI3H1Tt8x3qIljcw2c0g9YsvNqU5U/mRknTlD5keUJEqgVglSIQAISJUAKhIlSARC9MYXGzQSeixJ7gpei0ee7OU8WOja4/kE7F9HDVaztTjf6d70IiKNzyGtBJOwBWTC8CDbPmsTubtA7ek+hSdHSRwizG26Ttce0pyonZE3We6w9fUBvQzosHsqnR/MrNNr/AMr17X4DuZPSVXsaxy944T1OePU33rDxXGXTXay7Wel/b1dSilGxm2htfeTp0Hlxl6evhzEQlQpHPghKhACIQhACpEqRIAQhCABCEqAFjkc06zSQRsIU1R45ulH4h+Y9yg0KynVnTd4snCpKHyl1hla8XY4EdS9SMa4WcAR0EXVJje5pu0kHpBspSnx2RvPAd6D3j3LbHGReUlbzXr9TfTxkXlJW8ySnwSF2zWaeo5dxWDLo+8c17T2gj3rOgxyF3O1m9ouO8LOiqo3817D50nCjPTyyLlSw9XS3c7Fafgs48AHsLU0cLqB/cv8AWrgB1IVcsNFcWS/Dab4vy9CnjDJ/8J/cnWYLUHwLdrme9W1LbqUOgRZHZVLm/L0K1Fo5IedIwdnK9ykKfR+FvOL3f0juHvUhJPGznPYO0rCnxuBuwl3ii3pKg4xiXrC4OjnNLvd/J+hIQwsYLMaGDqFl6ke1o1nHVA2kmwVbqNIXnJjQ3rPKPpyUVPUPkN3uLj17uzoUHJcBVdr0qatSV/Jevkiw12kLW5RDWP1jzR2Deq9U1D5Haz3En1dg3JpCgeLicbWxHzvLktP89bBCVIgyghCEAKhIhAAhKhACIQhACpEIQAIQhJgCVCEwEQhCABeHoQoz0Iy0JTCdisVKlQtlD5Uezs/5Ue59ir+K80pEJVi7H/7b7CFanEIWWOhz1PQEIQmWCpEIQAoSIQgAQhCABKhCSA8oQhMD/9k=" group-title="NACIONALES",DEPORTES TVC
-http://go.iptvhn.net:25461/5213/52132021/3433
-#EXTINF:-1 tvg-id="" tvg-name="DISCOVERY CHANNEL  4K" tvg-logo="https://pbs.twimg.com/profile_images/1189445364266553344/EAkpaQ7a.jpg" group-title="+ CANALES HD",DISCOVERY CHANNEL  4K
-http://go.iptvhn.net:25461/5213/52132021/1338
-#EXTINF:-1 tvg-id="" tvg-name="DISCOVERY THEATER  4K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/2015_Discovery_theater_HD_logo.svg/1280px-2015_Discovery_theater_HD_logo.svg.png" group-title="+ CANALES HD",DISCOVERY THEATER  4K
-http://go.iptvhn.net:25461/5213/52132021/1341
-#EXTINF:-1 tvg-id="" tvg-name="DISCOVERY ID  4K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d5/Idlogo2016.png" group-title="+ CANALES HD",DISCOVERY ID  4K
-http://go.iptvhn.net:25461/5213/52132021/1342
-#EXTINF:-1 tvg-id="" tvg-name="ANIMAL PLANET  4K" tvg-logo="https://4.bp.blogspot.com/-Q7cfaXgyF3Q/Ugmw-hPb7BI/AAAAAAAAAAk/hso2_DhjGO0/s1600/Animal_Planet_Europe_2003.png" group-title="+ CANALES HD",ANIMAL PLANET  4K
-http://go.iptvhn.net:25461/5213/52132021/1343
-#EXTINF:-1 tvg-id="" tvg-name="NAT GEO  4K" tvg-logo="https://variety.com/wp-content/uploads/2014/05/national-geographic-channel-logo.jpg?w=1000" group-title="+ CANALES HD",NAT GEO  4K
-http://go.iptvhn.net:25461/5213/52132021/1344
-#EXTINF:-1 tvg-id="" tvg-name="TNT SERIES 4K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/TNT_Series_Logo_2016.png" group-title="+ CANALES HD",TNT SERIES 4K
-http://go.iptvhn.net:25461/5213/52132021/1347
-#EXTINF:-1 tvg-id="" tvg-name="E" ENTERTAIRMENT  4K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/E%21_Logo.svg/1200px-E%21_Logo.svg.png" group-title="+ CANALES HD",E" ENTERTAIRMENT  4K
-http://go.iptvhn.net:25461/5213/52132021/1351
-#EXTINF:-1 tvg-id="" tvg-name="WARNER 4K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c2/Warner-azul.png" group-title="+ CANALES HD",WARNER 4K
-http://go.iptvhn.net:25461/5213/52132021/1948
-#EXTINF:-1 tvg-id="" tvg-name="HOLA TV  4K" tvg-logo="https://laguia.tv/_nuxt/img/HolaTV_256.25422fa.png" group-title="+ CANALES HD",HOLA TV  4K
-http://go.iptvhn.net:25461/5213/52132021/1961
-#EXTINF:-1 tvg-id="" tvg-name="STAR TVE 4K" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/7/7c/Star_TVE_%282016-.n.v.%29.png/revision/latest?cb=20180831084140" group-title="+ CANALES HD",STAR TVE 4K
-http://go.iptvhn.net:25461/5213/52132021/1963
-#EXTINF:-1 tvg-id="" tvg-name="AZ CLICK  4K" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/ce/TV_Azteca_Clic_logo_2021.png/revision/latest/scale-to-width-down/200?cb=20220316004010&path-prefix=es" group-title="+ CANALES HD",AZ CLICK  4K
-http://go.iptvhn.net:25461/5213/52132021/1964
-#EXTINF:-1 tvg-id="" tvg-name="FILM  &  ARTS  4K" tvg-logo="https://cdn.mitvstatic.com/channels/ar_film-arts_m.png" group-title="+ CANALES HD",FILM  &  ARTS  4K
-http://go.iptvhn.net:25461/5213/52132021/1970
