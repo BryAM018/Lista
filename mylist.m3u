@@ -162,8 +162,6 @@ http://186.33.57.100:8000/play/a2lc/index.m3u8
 https://streaming.onnethn.com/LAS_ESTRELLAS_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="LaRed.cl@SD" tvg-name="CL | LA RED " tvg-logo="http://redworld.pro:8880/images/bcfd743e350fccf33546292fffc48b26.png" group-title="CHILE",La Red 
 https://tv-mgmt.gtd.cl/bpk-tv/LARED/default/index.m3u8
-#EXTINF:-1 tvg-id="MakroDigitalTelevision.ec@SD" tvg-name="MakroDigital Television " tvg-logo="https://makrodigitaltelevision.com/logo.jpg" group-title="ECUADOR",MakroDigital Television (1080p)
-http://205.235.6.29:8000/play/a0wp/index.m3u8
 #EXTINF:-1 tvg-id="mega.cl" tvg-name="MEGA (HD)" tvg-logo="https://i.postimg.cc/FHz0t4yc/mega.png" group-title="CHILE",MEGA 
 https://unlimited2-cl-isp.dps.live/mega/mega.smil/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="Mega.cl@SD" tvg-name="CL | MEGA" tvg-logo="https://i.imgur.com/2OL8sHD.png" group-title="CHILE",Mega (1080p)
@@ -228,7 +226,7 @@ https://streaming.onnethn.com/TCM_HD/playlist.m3u8
 http://190.121.140.222:8081/TCM/index.m3u8
 #EXTINF:-1 tvg-id="CanalTDC.ar@SD" tvg-name="TDC TV Santa Fe" tvg-logo="https://i.imgur.com/nPG38B2.png" group-title="Argentina",Canal TDC
 https://tdcserver.com:19360/tdconlione-2/tdconlione-2.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="TeleFormula.mx@SD" tvg-name="MX Teleformula" tvg-logo="https://i.imgur.com/y0a0xwY.png" group-title="MEXICO",TeleFórmula (720p)
+#EXTINF:-1 tvg-id="TeleFormula.mx@SD" tvg-name="Teleformula" tvg-logo="https://i.imgur.com/y0a0xwY.png" group-title="MEXICO",TeleFórmula (720p)
 https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
 #EXTINF:-1 tvg-id="Telelima.pe@SD" tvg-name="Telelima (720p)" tvg-logo="https://i.imgur.com/HzWRvXc.png" group-title="PERU",Telelima (1080p)
 https://live.telelima.net/web/index.m3u8
@@ -244,8 +242,6 @@ https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master_1080.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Noticias Telemundo Ahora" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3000005RS_20260421T142020SQUARE.png" group-title="USA",Telemundo Noticias Ahora (1080p)
 https://xumo-xumoent-ch827-uj0ch.fast.nbcuni.com/live/master.m3u8
-#EXTINF:-1 tvg-id="Teletica7.cr@SD" tvg-name="CR | TELETICA 7" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8b/Teletica_%28Canal_7_2015_con_eslogan%29.svg/revision/latest/scale-to-width-down/200?cb=20211222005729&path-prefix=es" group-title="COSTA RICA",Teletica 7 (1080p)
-http://190.61.101.11:7050/play/a07t/index.m3u8
 #EXTINF:-1 tvg-id="Teletica7.cr@SD" tvg-name="CR | Teletica 7 " tvg-logo="http://redworld.pro:8880/images/aa7753b36872cd299835880f126002d8.png" group-title="COSTA RICA",Teletica 7 (720p)
 http://181.119.177.253:8000/play/a0da
 #EXTINF:-1 tvg-id="TeleOnce.pr@HD" tvg-name="PR | TeleOnce" tvg-logo="https://i.imgur.com/Crt3P4N.png" group-title="PUERTO RICO",TeleOnce (1080p)
@@ -260,10 +256,6 @@ https://streaming.onnethn.com/TELENOVELAS/index.m3u8
 http://15.204.246.24:8080/TNTHD/index.m3u8
 #EXTINF:-1 tvg-id="TNTLatinAmerica.us@Pacific" tvg-name="TNT " tvg-logo="http://apkip.tv/logos/USA/TNT.us.png" group-title="LATINO",TNT Latin America Pacific (1080p)
 http://190.121.140.222:8081/TNT/index.m3u8
-#EXTINF:-1 tvg-id="TNTSportsPremium.cl@HD" tvg-name="TNT SPORTS PREMIUM" tvg-logo="https://i.postimg.cc/wMmydQdY/descarga-2.png" group-title="CHILE",TNT Sports Premium HD (1080p)
-http://205.235.6.29:8000/play/a104/index.m3u8
-#EXTINF:-1 tvg-id="TVC.ec@SD" tvg-name="TVC " tvg-logo="http://redworld.pro:8880/images/65aa8c5cbbd669df1c69e46c155326f5.png" group-title="ECUADOR",TVC (720p)
-http://157.100.248.242:8080/TVCHD/index.m3u8
 #EXTINF:-1 tvg-id="tvmas.cl" tvg-name="TV+ " tvg-logo="https://i.postimg.cc/RFM1qHr6/tv.png" group-title="CHILE",TV+ (HD)
 https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="TVN.cl@SD" tvg-name="CL | TVN" tvg-logo="http://imgfz.com/i/0WQmyHa.png" group-title="CHILE",TVN
@@ -318,14 +310,10 @@ https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/playlist.m3u8
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalGuapa.py@SD",Canal Guapa (1080p)
 https://guapa-live.argosworkspace.com/guapa/index.m3u8
-#EXTINF:-1 tvg-id="ConstanzaTV.do@SD" group-title="REP. DOMINICANA",ConstanzaTV (720p) [Not 24/7]
-https://183.giatvcdn.com/ssh101/ssh101/ctv8hd/playlist.m3u8
 #EXTINF:-1 tvg-id="DAZN1.uk@Spain" tvg-name="D4ZN 1" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/49/DAZN_1.svg/revision/latest?cb=20220119155737" group-title="ALEMANIA",DAZN 1 Spain
 http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8
 #EXTINF:-1 tvg-id="DAZN3.uk@Spain" tvg-name="D4ZN 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/ba/DAZN_3.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="DAZN",DAZN 3 Spain (1080p)
 http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8
-#EXTINF:-1 tvg-id="DigiSport1.ro@HD",Digi Sport 1 HD (1080p)
-http://92.83.151.161:8808/play/a041/index.m3u8
 #EXTINF:-1 tvg-id="HogarTV.co@SD",Hogar TV (1080p)
 http://181.78.211.244:8005/play/a06w/index.m3u8
 #EXTINF:-1 tvg-id="HolaTVLatinAmerica.us@Panregional",Hola! TV Latin America (720p)
@@ -358,13 +346,13 @@ http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_5/index.m3u8
 http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_6/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Canal 2 de San Antonio | CL" tvg-logo="https://cdn.m3u.cl/logo/76_Canal_2_de_San_Antonio.png" group-title="CHILE",Canal 2 de San Antonio 
 https://unlimited1-cl-isp.dps.live/canal2/canal2.smil/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="Canal 2 Misiones | AR" tvg-logo="https://cdn.m3u.cl/logo/1182_Canal_2_Misiones.png" group-title="ARGENTINA",Canal 2 Misiones | AR
+#EXTINF:-1 tvg-id="" tvg-name="Canal 2 Misiones | AR" tvg-logo="https://cdn.m3u.cl/logo/1182_Canal_2_Misiones.png" group-title="ARGENTINA",Canal 2 Misiones
 https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="Canal 9 Bío Bí­o TV | CL" tvg-logo="https://cdn.m3u.cl/logo/353_Canal_9_Bio_Bi­o_TV.png" group-title="CHILE",Canal 9 Bío Bí­o TV 
 https://unlimited1-cl-isp.dps.live/c9/c9.smil/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="Central TV  | CL" tvg-logo="https://cdn.m3u.cl/logo/1706_Central_TV.png" group-title="CHILE",Central TV 
+#EXTINF:-1 tvg-id="" tvg-name="Central TV  " tvg-logo="https://cdn.m3u.cl/logo/1706_Central_TV.png" group-title="CHILE",Central TV 
 https://freya.mivideo.pro/centraltv/video.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="C y G TV | CL" tvg-logo="https://cdn.m3u.cl/logo/1626_C_y_G_TV.png" group-title="CHILE",C y G TV 
+#EXTINF:-1 tvg-id="" tvg-name="C y G TV " tvg-logo="https://cdn.m3u.cl/logo/1626_C_y_G_TV.png" group-title="CHILE",C y G TV 
 https://stream.cygtv.cl/live/cygtv/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="El 3 de Conce | CL" tvg-logo="https://cdn.m3u.cl/logo/65_El_3_de_Conce.png" group-title="CHILE",El 3 de Conce
 https://5ff3d9babae13.streamlock.net:443/xedkektnqj/xedkektnqj/playlist.m3u8?PlaylistM3UCL
@@ -384,7 +372,7 @@ https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e3
 https://eu1.servers10.com:8081/laureltv/index.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="Radio Mágica TV Señal 2  " tvg-logo="https://cdn.m3u.cl/logo/1802_Radio_Magica_TV_Senal_2.png" group-title="CHILE",Radio Mágica TV Señal 2 
 https://stmv5.voxtvhd.com.br/radiomagicatv2/radiomagicatv2/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="Región Televisión Ñuble | CL" tvg-logo="https://cdn.m3u.cl/logo/903_Region_Television_Nuble.png" group-title="CHILE",Región Televisión Ñuble 
+#EXTINF:-1 tvg-id="" tvg-name="Región Televisión Ñuble " tvg-logo="https://cdn.m3u.cl/logo/903_Region_Television_Nuble.png" group-title="CHILE",Región Televisión Ñuble 
 https://tv.arkeo.cl:1936/canalrtv/canalrtv/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="Retro Plus TV Señal 3 | CL" tvg-logo="https://cdn.m3u.cl/logo/465_Retro_Plus_TV_Senal_3.png" group-title="CHILE",Retro Plus TV Señal 3 
 https://srt01.logicahost.com.br/senal3/index.m3u8?PlaylistM3UCL
@@ -451,8 +439,6 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/47624.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/183600.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="SPORT TV 3" tvg-name="PT | Sport TV 3" tvg-logo="https://1.bp.blogspot.com/-5VEMXsL8q9Y/WT2FMruoncI/AAAAAAAAGhk/1RBFbRfw4m4CdlwfXpX1jxSkdYCu3w9XQCLcB/s1600/sport_tv_pt.png" group-title="ALL SPORTS",PT | Sport TV 3
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/40681.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="PT | ELEVEN SPORTS 2 FHD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/26437584021.png" group-title="PORTUGAL+",PT | ELEVEN SPORTS 2 FHD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/635298.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="24/7 | TOY STORY ⭐️" tvg-logo="http://panel.tured.live:8080/images/1069f1aba07d6c26f72572038b9f3ade.png" group-title="24/7",24/7 | TOY STORY ⭐️
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/177367.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="24/7 | LAS CHICAS SUPERPODEROSAS" tvg-logo="http://assets.stickpng.com/thumbs/59cfc96ed3b1936210a5ddde.png" group-title="24/7",24/7 | LAS CHICAS SUPERPODEROSAS
@@ -477,90 +463,32 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/479290.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/576541.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="unimas46kftr.us" tvg-name="USA LAT | UNIMÁS LOS ÁNGELES" tvg-logo="https://neulionsmbnyc-a.akamaihd.net/u/univisionnow2/thumbs/channels/23_es.png" group-title="USA UNIVISIÓN  - UNIMAS - TELEMUNDO ⭐️",USA LAT | UNIMÁS LOS ÁNGELES
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/467619.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="aztecauno.mx" tvg-name="MX | AZTECA UNO" tvg-logo="http://i.ibb.co/nQtT1fZ/aztecauno.png" group-title="MÉXICO",MX | AZTECA UNO
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/9599.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="BO | RED GIGAVISIÓN HD" tvg-logo="https://d1yjjnpx0p53s8.cloudfront.net/styles/logo-thumbnail/s3/092024/gggg.png?vLyuUUBtLFKz1rraoG0VKHc0QkKWMmaE&itok=1utOSn8s" group-title="BOLIVIA",BO | RED GIGAVISIÓN HD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/501860.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="americatelevision.pe" tvg-name="PE | AMÉRICA TV FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7b/Am%C3%A9rica_Televisi%C3%B3n_2016.svg/revision/latest/scale-to-width-down/175?cb=20240207225027&path-prefix=es" group-title="PERÚ",PE | AMÉRICA TV FHD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/102641.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Jurassic World: Dominion" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sXeWfpT1EhG7f4uBouqraOhmouH.jpg" group-title="ESTRENOS 2022",Jurassic World: Dominion
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/394890.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Cruella" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tNFBP5OTmKm7CTc5ptUwgmepd8G.jpg" group-title="COMEDIA DUAL AUDIO",Cruella
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/414728.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scary Movie 2" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/r4qTydYjntbb5TfZKV229NpSaCt.jpg" group-title="COMEDIA DUAL AUDIO",Scary Movie 2
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/233358.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Titanes del Pacifico" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qGu6CHagpxv1XW6Bn3sUJ9SFaH0.jpg" group-title="FICCIÓN DUAL AUDIO",Titanes del Pacifico
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/236443.mp4
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Blade Runner 2049" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cOt8SQwrxpoTv9Bc3kyce3etkZX.jpg" group-title="FICCIÓN DUAL AUDIO",Blade Runner 2049
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/224901.mp4
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Stargate: Puerta a las estrellas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3mKvXGYCjoSv3FJN85iislnlD1d.jpg" group-title="FICCIÓN",Stargate: Puerta a las estrellas
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/14311.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Superman II" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3ymtd76B8SkEcd51tQ1mzNf36s3.jpg" group-title="FICCIÓN",Superman II
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/14313.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El rey escorpión" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aKuouKg9pHiWe1Nu1YsEREBdGsM.jpg" group-title="FICCIÓN",El rey escorpión
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/14257.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Cincuenta sombras de Grey" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mNZcZOIlTwDKd30xLnRR4p0ZELg.jpg" group-title="DRAMA DUAL AUDIO",Cincuenta sombras de Grey
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/225546.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Cincuenta sombras liberadas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sM8hwgWZlmZf0h4aOkNopb3HBIo.jpg" group-title="DRAMA DUAL AUDIO",Cincuenta sombras liberadas
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/225544.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Cincuenta sombras más oscuras" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jvBAQOg2ObZKYXZGxYSz3Fkr7Qt.jpg" group-title="DRAMA DUAL AUDIO",Cincuenta sombras más oscuras
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/225543.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="La Liga de la Justicia: La nueva frontera" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AmaSvf4Muh0tERE6qNZZaiTN1Rr.jpg" group-title="ANIMACIÓN DUAL AUDIO",La Liga de la Justicia: La nueva frontera
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/227048.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="La Liga de la Justicia: Perdición" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n8V3EJxD78JZvKputjBCAgPjB3x.jpg" group-title="ANIMACIÓN DUAL AUDIO",La Liga de la Justicia: Perdición
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/227044.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Injustice" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kgHNxYZc6vXzb9i91Y3cie6fDFi.jpg" group-title="ANIMACIÓN DUAL AUDIO",Injustice
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/227032.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Frozen 2" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jnFCk7qGGWop2DgfnJXeKLZFuBq.jpg" group-title="ANIMACIÓN DUAL AUDIO",Frozen 2
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/226982.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Batman: Capucha Roja" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p8UzVTfi9ualTRzS7o8za8ctAAI.jpg" group-title="ANIMACIÓN DUAL AUDIO",Batman: Capucha Roja
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/226852.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viernes 13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wYQA4UwVLaI4Sf0d5IXEhGO2Ueh.jpg" group-title="SAGAS",Viernes 13
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/132134.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="American Pie" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bOTrvXIrfVzZa00I2AXCCGI2Nqp.jpg" group-title="SAGAS",American Pie
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/132013.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Leprechaun 3 (El duende 3)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/t7ruHSlWBUZphIxgUv8MD9xMv4K.jpg" group-title="SAGAS",Leprechaun 3 (El duende 3)
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/95366.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="300: El origen de un imperio" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cbt5wY4rCe63JBmNYnJytJpFhnm.jpg" group-title="60 FPS",300: El origen de un imperio
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/225356.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="300" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h7Lcio0c9ohxPhSZg42eTlKIVVY.jpg" group-title="60 FPS",300
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/225355.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Saw X" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nzVkXj1IX0BNoYzpTVogtkcCStf.jpg" group-title="4K",Saw X
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/514684.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="La matanza de Texas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6GVnIHoUDsqf1ICQR9ovRReuNke.jpg" group-title="TERROR",La matanza de Texas
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/14923.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="En busca del arca perdida" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tECLVwLCMexSkls33RTCwedRZ6d.jpg" group-title="AVENTURA",En busca del arca perdida
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/94916.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Titanes del Pacifico" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qGu6CHagpxv1XW6Bn3sUJ9SFaH0.jpg" group-title="FICCIÓN DUAL AUDIO",Titanes del Pacifico
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/236443.mp4
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Yu-Gi-Oh! La Película: Pirámide de la Luz" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cchfgNjkyEfjxdC7PLJzclitaNW.jpg" group-title="ANIMACIÓN",Yu-Gi-Oh! La Película: Pirámide de la Luz
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/95099.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Kickboxer" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tzEOkUn5708fQvF0bOPB5bLLRNk.jpg" group-title="ACCIÓN",Kickboxer
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/94931.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Punisher 2: Zona de guerra" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8X2r09vhgGc4dk0Es3jr2gFSD8o.jpg" group-title="ACCIÓN",Punisher 2: Zona de guerra
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/13590.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Karate Kid II, la historia continúa" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fOfjKdFdzDbbArgxk1sOLpQ211g.jpg" group-title="ACCIÓN",Karate Kid II, la historia continúa
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/13474.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Blade" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dCsTsFX4PT9wewpKYaddwPHYI3A.jpg" group-title="PELÍCULAS RETRO",Blade
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/233795.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Godzilla Minus One" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q35kdC8ci9Fm2gVQazJdsohtGpD.jpg" group-title="ESTRENOS 2024",Godzilla Minus One
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/544952.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Mortal Kombat Legends: La venganza de Scorpion" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sqBl12v4AXVoc5PmeGnd8oZ7HHY.jpg" group-title="ANIMACIÓN DUAL AUDIO",Mortal Kombat Legends: La venganza de Scorpion
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/227145.mp4
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Rocky III" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sHI45vT6yGST06JtzZ5UFcySysN.jpg" group-title="ACCIÓN",Rocky III
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/13548.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Alita: Ángel de combate" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gn2OqceeLGLrPy5Abz2dceB0po8.jpg" group-title="FICCIÓN DUAL AUDIO",Alita: Ángel de combate
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/224692.mp4
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Superman II: El montaje de Richard Donner" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uqYl0YV4PeKPZfhjwlO9wu2VvRh.jpg" group-title="PELÍCULAS RETRO",Superman II: El montaje de Richard Donner
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/235179.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Superman vs. La Élite" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8uAe1Zb8kMQOaRnCmXaoaAyGwNN.jpg" group-title="DC UNIVERSE",Superman vs. La Élite
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/132117.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Superman viaja al sol" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/30GAgK0SvrRoopHlEcrchXqD0hf.jpg" group-title="DC UNIVERSE",Superman viaja al sol
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/132116.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Superman: Sin límites" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yNuYHiZTr1zl4qPcTVXTW8QAxT6.jpg" group-title="DC UNIVERSE",Superman: Sin límites
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/132115.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Acorralado" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sYHRcd9p3rV3t3w8MHGaA7wdIBl.jpg" group-title="PELÍCULAS RETRO",Acorralado
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/415097.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Terminator" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kbPqRWsGS1siVUeEFVtLKloTG0Y.jpg" group-title="PELÍCULAS RETRO",Terminator
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/235565.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Rápidos y Furiosos 9" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/TX1T3c3CDBN0y8iDNvlQbtiA5Z.jpg" group-title="VERSIONES ESPECIALES",Rápidos y Furiosos 9
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/214239.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Barry S02 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/gtDpbcAmovEM311c7LPdmS3T482.jpg" group-title="ZONA HBO MAX",Barry S02 E01
@@ -651,6 +579,56 @@ http://livetv-plus.com:8880/series/CR70706134/CPTJD/285387.mkv
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/285388.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="(Des)encanto S04 E10" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/jREoudMNIhrlDUUO3iy3HmVHwmX.jpg" group-title="ZONA NETFLIX",(Des)encanto S04 E10
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/285389.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Karate Kid II, la historia continúa" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fOfjKdFdzDbbArgxk1sOLpQ211g.jpg" group-title="ACCIÓN",Karate Kid II, la historia continúa
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/13474.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Blade" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dCsTsFX4PT9wewpKYaddwPHYI3A.jpg" group-title="PELÍCULAS RETRO",Blade
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/233795.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El rey escorpión" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aKuouKg9pHiWe1Nu1YsEREBdGsM.jpg" group-title="FICCIÓN",El rey escorpión
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/14257.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Cincuenta sombras de Grey" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mNZcZOIlTwDKd30xLnRR4p0ZELg.jpg" group-title="DRAMA DUAL AUDIO",Cincuenta sombras de Grey
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/225546.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Cincuenta sombras liberadas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sM8hwgWZlmZf0h4aOkNopb3HBIo.jpg" group-title="DRAMA DUAL AUDIO",Cincuenta sombras liberadas
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/225544.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Cincuenta sombras más oscuras" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jvBAQOg2ObZKYXZGxYSz3Fkr7Qt.jpg" group-title="DRAMA DUAL AUDIO",Cincuenta sombras más oscuras
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/225543.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="La Liga de la Justicia: La nueva frontera" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AmaSvf4Muh0tERE6qNZZaiTN1Rr.jpg" group-title="ANIMACIÓN DUAL AUDIO",La Liga de la Justicia: La nueva frontera
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/227048.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="La Liga de la Justicia: Perdición" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n8V3EJxD78JZvKputjBCAgPjB3x.jpg" group-title="ANIMACIÓN DUAL AUDIO",La Liga de la Justicia: Perdición
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/227044.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Injustice" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kgHNxYZc6vXzb9i91Y3cie6fDFi.jpg" group-title="ANIMACIÓN DUAL AUDIO",Injustice
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/227032.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Batman: Capucha Roja" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p8UzVTfi9ualTRzS7o8za8ctAAI.jpg" group-title="ANIMACIÓN DUAL AUDIO",Batman: Capucha Roja
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/226852.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viernes 13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wYQA4UwVLaI4Sf0d5IXEhGO2Ueh.jpg" group-title="SAGAS",Viernes 13
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/132134.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="American Pie" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bOTrvXIrfVzZa00I2AXCCGI2Nqp.jpg" group-title="SAGAS",American Pie
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/132013.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="300: El origen de un imperio" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cbt5wY4rCe63JBmNYnJytJpFhnm.jpg" group-title="60 FPS",300: El origen de un imperio
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/225356.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="300" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h7Lcio0c9ohxPhSZg42eTlKIVVY.jpg" group-title="60 FPS",300
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/225355.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="La matanza de Texas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6GVnIHoUDsqf1ICQR9ovRReuNke.jpg" group-title="TERROR",La matanza de Texas
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/14923.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="En busca del arca perdida" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tECLVwLCMexSkls33RTCwedRZ6d.jpg" group-title="AVENTURA",En busca del arca perdida
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/94916.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Kickboxer" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tzEOkUn5708fQvF0bOPB5bLLRNk.jpg" group-title="ACCIÓN",Kickboxer
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/94931.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Godzilla Minus One" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q35kdC8ci9Fm2gVQazJdsohtGpD.jpg" group-title="ESTRENOS 2024",Godzilla Minus One
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/544952.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Mortal Kombat Legends: La venganza de Scorpion" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sqBl12v4AXVoc5PmeGnd8oZ7HHY.jpg" group-title="ANIMACIÓN DUAL AUDIO",Mortal Kombat Legends: La venganza de Scorpion
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/227145.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Alita: Ángel de combate" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gn2OqceeLGLrPy5Abz2dceB0po8.jpg" group-title="FICCIÓN DUAL AUDIO",Alita: Ángel de combate
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/224692.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Superman vs. La Élite" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8uAe1Zb8kMQOaRnCmXaoaAyGwNN.jpg" group-title="DC UNIVERSE",Superman vs. La Élite
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/132117.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Superman viaja al sol" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/30GAgK0SvrRoopHlEcrchXqD0hf.jpg" group-title="DC UNIVERSE",Superman viaja al sol
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/132116.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Superman: Sin límites" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yNuYHiZTr1zl4qPcTVXTW8QAxT6.jpg" group-title="DC UNIVERSE",Superman: Sin límites
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/132115.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Acorralado" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sYHRcd9p3rV3t3w8MHGaA7wdIBl.jpg" group-title="PELÍCULAS RETRO",Acorralado
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/415097.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Terminator" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kbPqRWsGS1siVUeEFVtLKloTG0Y.jpg" group-title="PELÍCULAS RETRO",Terminator
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/235565.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Love, Death + Robots S02 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlrRI2b6RvM9I9xOBTKqcTaehkE.jpg" group-title="ANIME",Love, Death + Robots S02 E01
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/294038.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Love, Death + Robots S02 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlrRI2b6RvM9I9xOBTKqcTaehkE.jpg" group-title="ANIME",Love, Death + Robots S02 E02
@@ -731,6 +709,8 @@ http://go.iptvhn.net:25461/5213/52132021/2461
 http://go.iptvhn.net:25461/5213/52132021/2462
 #EXTINF:-1 tvg-id="" tvg-name="UNIVERSAL CRIME " tvg-logo="https://iili.io/JKgZg87.md.png" group-title="PELICULAS",UNIVERSAL CRIME 
 http://go.iptvhn.net:25461/5213/52132021/2732
+#EXTINF:-1 tvg-id="" tvg-name="UNIVERSAL PREMIER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/Universal_Premiere_2021.png" group-title="PELICULAS",UNIVERSAL PREMIER
+http://go.iptvhn.net:25461/5213/52132021/3426
 #EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 4K (R)" tvg-logo="https://s3.sky.ch/img/images/sky/logos/sport-neg.png" group-title="DEPORTES HD",SKY BUNDESLIGA 4K (R)
 http://go.iptvhn.net:25461/5213/52132021/2504
 #EXTINF:-1 tvg-id="" tvg-name="BEIN SPORT 4K" tvg-logo="https://play-lh.googleusercontent.com/jBDZq3aBmCXuvtuJHEasqsdYPRxMBGzYmEha4dMlgoIk19Zlh6BGQC08Zt6Ifrmzhg" group-title="DEPORTES HD",BEIN SPORT 4K
@@ -741,8 +721,6 @@ http://go.iptvhn.net:25461/5213/52132021/2733
 http://go.iptvhn.net:25461/5213/52132021/2735
 #EXTINF:-1 tvg-id="" tvg-name="GOLDEN PREMIER 2 4K" tvg-logo="https://claroperupoc.vtexassets.com/arquivos/golden-premier-2hd-v2.png" group-title="+ CANALES HD",GOLDEN PREMIER 2 4K
 http://go.iptvhn.net:25461/5213/52132021/3362
-#EXTINF:-1 tvg-id="" tvg-name="UNIVERSAL PREMIER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/Universal_Premiere_2021.png" group-title="PELICULAS",UNIVERSAL PREMIER
-http://go.iptvhn.net:25461/5213/52132021/3426
 #EXTINF:-1 tvg-id="" tvg-name="DIREC TV 4k" tvg-logo="https://1.bp.blogspot.com/-JY2BGd_8ikw/X6yAFyIzoYI/AAAAAAAAAIQ/avoT814P-lkSvX9AKpRgmBbigknojKBQgCLcBGAsYHQ/w480/directv%2Bsport.png" group-title="DEPORTES HD",DIREC TV 4k
 http://go.iptvhn.net:25461/5213/52132021/3431
 #EXTINF:-1 tvg-id="" tvg-name="TV AZTECA HONDURAS " tvg-logo="https://yt3.googleusercontent.com/rfH4xcB5QR-0TSH3ruvBvCzHYC4CW8O1qzJMqjKtdkyG4qQYjhZjtJUW-7et_fv2mqO47YTr=s900-c-k-c0x00ffffff-no-rj" group-title="NACIONALES",TV AZTECA HONDURAS 
@@ -814,7 +792,13 @@ http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/191426.mkv
 #EXTINF:-1 tvg-name="My Hero Academia: Vigilantes S01E12" tvg-logo="https://image.tmdb.org/t/p/w1280/qRBJuraXeqnuBAUpRWnxT1bTliw.jpg" group-title="SERIES RETRO ¦ ANIMACIÓN",My Hero Academia: Vigilantes S01E12
 http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/191427.mkv
 #EXTINF:-1 tvg-name="My Hero Academia: Vigilantes S01E13" tvg-logo="https://image.tmdb.org/t/p/w1280/cr24iejjmWRjcunpV3AYKceLOaS.jpg" group-title="SERIES RETRO ¦ ANIMACIÓN",My Hero Academia: Vigilantes S01E13
-http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/191428.mkv
+http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/191428.mkvmkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="EN | WARNER TV SUR" tvg-logo="http://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/526px-Warner2018LA.png" group-title="ENTRETENIMIENTO",EN | WARNER TV SUR
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/439740.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="hgtv.us" tvg-name="USA | HGTV UHD" tvg-logo="http://apkip.tv/logos/USA/HGTV.us.png" group-title="USA  ⭐️PREMIUM⭐️",USA | HGTV UHD
+http://livetv-plus.com:8880/live/CR70706134/CPTJD/481898.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El reino del planeta de los simios" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kkFn3KM47Qq4Wjhd8GuFfe3LX27.jpg" group-title="ESTRENOS 2024",El reino del planeta de los simios
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/543233.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pingüino S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mW2qLgX1Z336obi5rWKQFaKw98n.jpg" group-title="ZONA HBO MAX",El Pingüino S01 E01
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/573916.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pingüino S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mW2qLgX1Z336obi5rWKQFaKw98n.jpg" group-title="ZONA HBO MAX",El Pingüino S01 E02
@@ -830,7 +814,15 @@ http://livetv-plus.com:8880/series/CR70706134/CPTJD/573917.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pingüino S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mW2qLgX1Z336obi5rWKQFaKw98n.jpg" group-title="ZONA HBO MAX",El Pingüino S01 E07
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/573914.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pingüino S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mW2qLgX1Z336obi5rWKQFaKw98n.jpg" group-title="ZONA HBO MAX",El Pingüino S01 E08
-http://livetv-plus.com:8880/series/CR70706134/CPTJD/573915.mkv
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/573915.
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Atlantis: El imperio perdido" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uR7AKWMDTwyAub5r4QoPPiJImvx.jpg" group-title="ANIMACIÓN",Atlantis: El imperio perdido
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/89410.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Death Race (2008) 1080  DUAL" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5A79GeOb3uChQ0l0ZDjDyODKQp3.jpg" group-title="ACCIÓN",Death Race (2008) 1080  DUAL
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/2871.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Pesadilla en Elm Street" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/u5LGy3TK6nMcXfefxucjaBnLjg5.jpg" group-title="PELÍCULAS RETRO",Pesadilla en Elm Street
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/233640.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Muñeco diabólico" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7GfrMFZuxqq1FdSZRtKflPOwoAv.jpg" group-title="SAGAS",Muñeco diabólico
+http://livetv-plus.com:8880/movie/CR70706134/CPTJD/92899.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El tren infinito S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jbobEBeSyPs2gPa2Kwz8FuDfWl9.jpg" group-title="ANIMACION",El tren infinito S01 E01
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/292764.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El tren infinito S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jbobEBeSyPs2gPa2Kwz8FuDfWl9.jpg" group-title="ANIMACION",El tren infinito S01 E02
@@ -1399,19 +1391,6 @@ http://livetv-plus.com:8880/series/CR70706134/CPTJD/292399.mkv
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/292400.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Bob's Burgers S09 E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/joPhJJblNtFDOpp6zQlx0xJWsmM.jpg" group-title="ANIMACION",Bob's Burgers S09 E22
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/292401.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El reino del planeta de los simios" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kkFn3KM47Qq4Wjhd8GuFfe3LX27.jpg" group-title="ESTRENOS 2024",El reino del planeta de los simios
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/543233.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Muñeco diabólico" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7GfrMFZuxqq1FdSZRtKflPOwoAv.jpg" group-title="SAGAS",Muñeco diabólico
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/92899.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Superman II: El montaje de Richard Donner" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uqYl0YV4PeKPZfhjwlO9wu2VvRh.jpg" group-title="FICCIÓN",Superman II: El montaje de Richard Donner
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/14317.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Blade" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dCsTsFX4PT9wewpKYaddwPHYI3A.jpg" group-title="ACCIÓN",Blade
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/90054.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Rocky III" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sHI45vT6yGST06JtzZ5UFcySysN.jpg" group-title="PELÍCULAS RETRO",Rocky III
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/234981.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Pesadilla en Elm Street" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/u5LGy3TK6nMcXfefxucjaBnLjg5.jpg" group-title="PELÍCULAS RETRO",Pesadilla en Elm Street
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/233640.mkv
-
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Peaky Blinders S01 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/dYAeYkRqDfQrMGHdY7hrtllSPTu.jpg" group-title="ZONA NETFLIX",Peaky Blinders S01 E01
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/117207.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Peaky Blinders S01 E02" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/dYAeYkRqDfQrMGHdY7hrtllSPTu.jpg" group-title="ZONA NETFLIX",Peaky Blinders S01 E02
@@ -1484,3 +1463,459 @@ http://livetv-plus.com:8880/series/CR70706134/CPTJD/273663.mkv
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/273664.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Peaky Blinders S06 E06" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/dYAeYkRqDfQrMGHdY7hrtllSPTu.jpg" group-title="ZONA NETFLIX",Peaky Blinders S06 E06
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/273665.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S01 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294480.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S01 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294481.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S01 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294482.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S01 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294483.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S01 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294484.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S01 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294485.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S01 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294486.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S01 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294487.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S01 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294488.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S01 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294489.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S01 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S01 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294490.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S01 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S01 E12
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294491.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S01 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S01 E13
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294492.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S01 E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S01 E14
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294493.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S01 E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S01 E15
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294494.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S01 E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S01 E16
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294495.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S01 E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S01 E17
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294496.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S01 E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S01 E18
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294497.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S01 E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S01 E19
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294498.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S01 E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S01 E20
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294499.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S01 E21" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S01 E21
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294500.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S01 E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S01 E22
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294501.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S01 E23" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S01 E23
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294502.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S01 E24" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S01 E24
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294503.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S01 E25" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S01 E25
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294504.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S01 E26" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S01 E26
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294505.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S02 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S02 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294506.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S02 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S02 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294507.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S02 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S02 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294508.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S02 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S02 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294509.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S02 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S02 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294510.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S02 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S02 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294511.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S02 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S02 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294512.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S02 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S02 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294513.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S02 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S02 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294514.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S02 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S02 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294515.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S02 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S02 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294516.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S02 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S02 E12
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294517.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S02 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S02 E13
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294518.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S02 E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S02 E14
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294519.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S02 E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S02 E15
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294520.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S02 E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S02 E16
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294521.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S02 E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S02 E17
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294522.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S02 E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S02 E18
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294523.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S02 E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S02 E19
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294524.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S02 E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S02 E20
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294525.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S02 E21" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S02 E21
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294526.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S02 E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S02 E22
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294527.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S02 E23" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S02 E23
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294528.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S02 E24" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S02 E24
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294529.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scooby-Doo! Misterios, S. A. S02 E25" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg" group-title="ANIMACION",Scooby-Doo! Misterios, S. A. S02 E25
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/294530.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Edens Zero S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yazZKn0Yb1Nf25ULAK7PT2r9E7M.jpg" group-title="ANIMACION",Edens Zero S01 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/285418.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Edens Zero S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yazZKn0Yb1Nf25ULAK7PT2r9E7M.jpg" group-title="ANIMACION",Edens Zero S01 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/285419.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Edens Zero S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yazZKn0Yb1Nf25ULAK7PT2r9E7M.jpg" group-title="ANIMACION",Edens Zero S01 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/285420.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Edens Zero S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yazZKn0Yb1Nf25ULAK7PT2r9E7M.jpg" group-title="ANIMACION",Edens Zero S01 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/285421.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Edens Zero S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yazZKn0Yb1Nf25ULAK7PT2r9E7M.jpg" group-title="ANIMACION",Edens Zero S01 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/285422.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Edens Zero S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yazZKn0Yb1Nf25ULAK7PT2r9E7M.jpg" group-title="ANIMACION",Edens Zero S01 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/285423.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Edens Zero S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yazZKn0Yb1Nf25ULAK7PT2r9E7M.jpg" group-title="ANIMACION",Edens Zero S01 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/285424.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Edens Zero S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yazZKn0Yb1Nf25ULAK7PT2r9E7M.jpg" group-title="ANIMACION",Edens Zero S01 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/285425.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Edens Zero S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yazZKn0Yb1Nf25ULAK7PT2r9E7M.jpg" group-title="ANIMACION",Edens Zero S01 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/285426.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Edens Zero S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yazZKn0Yb1Nf25ULAK7PT2r9E7M.jpg" group-title="ANIMACION",Edens Zero S01 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/285427.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Edens Zero S01 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yazZKn0Yb1Nf25ULAK7PT2r9E7M.jpg" group-title="ANIMACION",Edens Zero S01 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/285428.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Edens Zero S01 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yazZKn0Yb1Nf25ULAK7PT2r9E7M.jpg" group-title="ANIMACION",Edens Zero S01 E12
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/285429.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Edens Zero S01 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yazZKn0Yb1Nf25ULAK7PT2r9E7M.jpg" group-title="ANIMACION",Edens Zero S01 E13
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/394003.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Edens Zero S01 E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yazZKn0Yb1Nf25ULAK7PT2r9E7M.jpg" group-title="ANIMACION",Edens Zero S01 E14
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/394004.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Edens Zero S01 E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yazZKn0Yb1Nf25ULAK7PT2r9E7M.jpg" group-title="ANIMACION",Edens Zero S01 E15
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/394005.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Edens Zero S01 E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yazZKn0Yb1Nf25ULAK7PT2r9E7M.jpg" group-title="ANIMACION",Edens Zero S01 E16
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/394006.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Edens Zero S01 E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yazZKn0Yb1Nf25ULAK7PT2r9E7M.jpg" group-title="ANIMACION",Edens Zero S01 E17
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/394007.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Edens Zero S01 E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yazZKn0Yb1Nf25ULAK7PT2r9E7M.jpg" group-title="ANIMACION",Edens Zero S01 E18
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/394008.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Edens Zero S01 E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yazZKn0Yb1Nf25ULAK7PT2r9E7M.jpg" group-title="ANIMACION",Edens Zero S01 E19
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/394009.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Edens Zero S01 E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yazZKn0Yb1Nf25ULAK7PT2r9E7M.jpg" group-title="ANIMACION",Edens Zero S01 E20
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/394010.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Edens Zero S01 E21" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yazZKn0Yb1Nf25ULAK7PT2r9E7M.jpg" group-title="ANIMACION",Edens Zero S01 E21
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/394011.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Edens Zero S01 E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yazZKn0Yb1Nf25ULAK7PT2r9E7M.jpg" group-title="ANIMACION",Edens Zero S01 E22
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/394012.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Edens Zero S01 E23" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yazZKn0Yb1Nf25ULAK7PT2r9E7M.jpg" group-title="ANIMACION",Edens Zero S01 E23
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/394013.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Edens Zero S01 E24" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yazZKn0Yb1Nf25ULAK7PT2r9E7M.jpg" group-title="ANIMACION",Edens Zero S01 E24
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/394014.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Edens Zero S01 E25" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yazZKn0Yb1Nf25ULAK7PT2r9E7M.jpg" group-title="ANIMACION",Edens Zero S01 E25
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/394015.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E01" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298944.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E02" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298945.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E03" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298946.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E04" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298947.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E05" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298948.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E06" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298949.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E07" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298950.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E08" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298951.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E09" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298952.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E10" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298953.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E11" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298954.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E12" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E12
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298955.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E13" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E13
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298956.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E14" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E14
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298957.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E15" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E15
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298958.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E16" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E16
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298959.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E17" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E17
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298960.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E18" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E18
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298961.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E19" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E19
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298962.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E20" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E20
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298963.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E21" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E21
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298964.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E22" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E22
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298965.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E23" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E23
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298966.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E24" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E24
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298967.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E25" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E25
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298968.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E26" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E26
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298969.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E27" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E27
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298970.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E28" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E28
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298971.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E29" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E29
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298972.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E30" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E30
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298973.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E31" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E31
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298974.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E32" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E32
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298975.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E33" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E33
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298976.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E34" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E34
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298977.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E35" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E35
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298978.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E36" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E36
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298979.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E37" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E37
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298980.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E38" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E38
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298981.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E39" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E39
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298982.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E40" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E40
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298983.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E41" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E41
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298984.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E42" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E42
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298985.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E43" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E43
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298986.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E44" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E44
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298987.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E45" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E45
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298988.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E46" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E46
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298989.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E47" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E47
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298990.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E48" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E48
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298991.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E49" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E49
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298992.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E50" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E50
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298993.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E51" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E51
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298994.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E52" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E52
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298995.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E53" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E53
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298996.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E54" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E54
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298997.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E55" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E55
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298998.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E56" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E56
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/298999.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E57" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E57
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/299000.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E58" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E58
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/299001.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E59" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E59
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/299002.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E60" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E60
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/299003.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E61" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E61
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/299004.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E62" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E62
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/299005.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E63" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E63
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/299006.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E64" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E64
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/299007.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E65" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E65
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/299008.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E66" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E66
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/299009.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Zoids S01 E67" tvg-logo="https://pics.filmaffinity.com/Zoids_Serie_de_TV-239559808-mmed.jpg" group-title="ANIMACION",Zoids S01 E67
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/299010.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Mindhunter S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qqD3GUTC6F1Y81oqTQBv3RdUJlz.jpg" group-title="ZONA NETFLIX",Mindhunter S01 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/204576.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Mindhunter S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qqD3GUTC6F1Y81oqTQBv3RdUJlz.jpg" group-title="ZONA NETFLIX",Mindhunter S01 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/204577.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Mindhunter S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qqD3GUTC6F1Y81oqTQBv3RdUJlz.jpg" group-title="ZONA NETFLIX",Mindhunter S01 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/204578.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Mindhunter S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qqD3GUTC6F1Y81oqTQBv3RdUJlz.jpg" group-title="ZONA NETFLIX",Mindhunter S01 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/204579.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Mindhunter S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qqD3GUTC6F1Y81oqTQBv3RdUJlz.jpg" group-title="ZONA NETFLIX",Mindhunter S01 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/204580.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Mindhunter S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qqD3GUTC6F1Y81oqTQBv3RdUJlz.jpg" group-title="ZONA NETFLIX",Mindhunter S01 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/204581.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Mindhunter S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qqD3GUTC6F1Y81oqTQBv3RdUJlz.jpg" group-title="ZONA NETFLIX",Mindhunter S01 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/204582.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Mindhunter S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qqD3GUTC6F1Y81oqTQBv3RdUJlz.jpg" group-title="ZONA NETFLIX",Mindhunter S01 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/204583.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Mindhunter S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qqD3GUTC6F1Y81oqTQBv3RdUJlz.jpg" group-title="ZONA NETFLIX",Mindhunter S01 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/204584.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Mindhunter S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qqD3GUTC6F1Y81oqTQBv3RdUJlz.jpg" group-title="ZONA NETFLIX",Mindhunter S01 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/204585.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Mindhunter S02 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qqD3GUTC6F1Y81oqTQBv3RdUJlz.jpg" group-title="ZONA NETFLIX",Mindhunter S02 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/395720.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Mindhunter S02 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qqD3GUTC6F1Y81oqTQBv3RdUJlz.jpg" group-title="ZONA NETFLIX",Mindhunter S02 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/395721.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Mindhunter S02 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qqD3GUTC6F1Y81oqTQBv3RdUJlz.jpg" group-title="ZONA NETFLIX",Mindhunter S02 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/395722.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Mindhunter S02 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qqD3GUTC6F1Y81oqTQBv3RdUJlz.jpg" group-title="ZONA NETFLIX",Mindhunter S02 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/395723.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Mindhunter S02 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qqD3GUTC6F1Y81oqTQBv3RdUJlz.jpg" group-title="ZONA NETFLIX",Mindhunter S02 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/395724.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Mindhunter S02 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qqD3GUTC6F1Y81oqTQBv3RdUJlz.jpg" group-title="ZONA NETFLIX",Mindhunter S02 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/395725.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Mindhunter S02 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qqD3GUTC6F1Y81oqTQBv3RdUJlz.jpg" group-title="ZONA NETFLIX",Mindhunter S02 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/395726.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Mindhunter S02 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qqD3GUTC6F1Y81oqTQBv3RdUJlz.jpg" group-title="ZONA NETFLIX",Mindhunter S02 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/395727.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Mindhunter S02 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qqD3GUTC6F1Y81oqTQBv3RdUJlz.jpg" group-title="ZONA NETFLIX",Mindhunter S02 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/395728.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S01 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S01 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99284.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S01 E02" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S01 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99285.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S01 E03" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S01 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99286.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S01 E04" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S01 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99287.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S01 E05" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S01 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99288.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S01 E06" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S01 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99289.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S01 E07" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S01 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99290.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S01 E08" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S01 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99291.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S01 E09" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S01 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99292.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S01 E10" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S01 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99293.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S01 E11" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S01 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99294.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S01 E12" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S01 E12
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99295.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S03 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S03 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99308.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S03 E02" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S03 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99309.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S03 E03" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S03 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99310.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S03 E04" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S03 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99311.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S03 E05" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S03 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99312.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S03 E06" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S03 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99313.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S03 E07" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S03 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99314.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S03 E08" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S03 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99315.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S03 E09" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S03 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99316.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S04 E01" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S04 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99317.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S04 E02" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S04 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99318.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S04 E03" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S04 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99319.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S04 E04" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S04 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99320.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S04 E05" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S04 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99321.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S04 E06" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S04 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99322.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S04 E07" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S04 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99323.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S04 E08" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S04 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99324.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S04 E09" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S04 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99325.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Spartacus S04 E10" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kAUI0oOWZbGAQMmv7WM6scvoE34.jpg" group-title="ZONA NETFLIX",Spartacus S04 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/99326.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S01 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123294.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S01 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123295.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S01 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123296.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S01 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123297.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S01 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123298.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S01 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123299.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S01 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123300.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S01 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123301.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S01 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123302.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S01 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123303.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S01 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S01 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123304.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S01 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S01 E12
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123305.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S02 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S02 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123306.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S02 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S02 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123307.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S02 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S02 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123308.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S02 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S02 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123309.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S02 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S02 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123310.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S02 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S02 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123311.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S02 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S02 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123312.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S02 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S02 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123313.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S02 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S02 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123314.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S02 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S02 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123315.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S02 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S02 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123316.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S02 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S02 E12
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123317.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S03 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S03 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123318.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S03 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S03 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123319.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S03 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S03 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123320.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S03 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S03 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123321.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S03 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S03 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123322.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S03 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S03 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123323.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S03 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S03 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123324.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S03 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S03 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/123325.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Jurassic world: Renace" tvg-logo="https://i.pinimg.com/736x/73/58/03/735803f35b98b043ff0e0c64d1f24ca0.jpg" group-title="AVENTURA ",Jurassic world: Renace
+http://go.iptvhn.net:25461/movie/5213/52132021/3242.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Enola Holmes  2020" tvg-logo="https://images.squarespace-cdn.com/content/v1/51b3dc8ee4b051b96ceb10de/1597865304955-6I27DKHEQO018S6E2Y7X/ke17ZwdGBToddI8pDm48kCXTVg0ByO0p77g6bpZL7-t7gQa3H78H3Y0txjaiv_0fDoOvxcdMmMKkDsyUqMSsMWxHk725yiiHCCLfrh8O1z5QHyNOqBUUEtDDsRWrJLTmT2Rk9u7KA3hFIM978bk877VmOHOCSpdsNlW7GlpXIXYQVtHu55YcHOEzPLgr3oRG/new-poster-for-millie-bobby-browns-sherlock-holmes-inspired-film-enola-holmes3" group-title="AVENTURA ",Enola Holmes  2020
+http://go.iptvhn.net:25461/movie/5213/52132021/427.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Frozen  2  2019" tvg-logo="https://i.pinimg.com/originals/be/6d/f2/be6df2fc26429c9740756bad0b57e172.jpg" group-title="INFANTIL",Frozen  2  2019
+http://go.iptvhn.net:25461/movie/5213/52132021/690.mp4
