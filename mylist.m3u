@@ -212,17 +212,15 @@ http://15.204.246.24:8080/SonyMoviesHD/index.m3u8
 http://190.121.140.222:8081/SPACE/index.m3u8
 #EXTINF:-1 tvg-id="SportitaliaSolocalcio.it@SD" tvg-name="|IT| SPORTITALIA CALCIO" tvg-logo="https://raw.githubusercontent.com/maginetweb-arch/TVITALIA/refs/heads/main/TVL/sportitalia.png" group-title="ITALIA",Sportitalia Solocalcio (1080p)
 https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@Panregional" tvg-name="STAR CHANNEL" tvg-logo="https://seeklogo.com/images/S/star-channel-logo-21915A5369-seeklogo.com.png" group-title="LATINO",Star Channel Latin America (1080p)
-http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
 #EXTINF:-1 tvg-id="StarzEdge.us@East" tvg-name="US: STARZ EDGE" tvg-logo="http://restreamlatam.online:80/images/8uStHqx6XBm2WBfeN1XPida4uGljdjBREW0qZHLONxPbkxnu-vvydddjvUjTOciY_anE0VwqdGE_oMH5wmqXEw.png" group-title="USA",Starz Edge (480p)
 http://edge02.cdn.omxx.net/live/en/us/unit/starz_edge/index.m3u8
+#EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@Panregional" tvg-name="STAR CHANNEL" tvg-logo="https://seeklogo.com/images/S/star-channel-logo-21915A5369-seeklogo.com.png" group-title="LATINO",Star Channel Latin America (1080p)
+http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
 #EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Panregional" tvg-name="STUDIO UNIVERSAL " tvg-logo="https://btv.mx/posters/1721513873275.png" group-title="LATINO",Studio Universal Latin 
 http://15.204.246.24:8080/StudioUniversalHD/index.m3u8
 #EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Panregional" tvg-name="STUDIO UNIVERSAL" tvg-logo="https://i.ibb.co/jL5S1mw/STUDIO.png" group-title="USA",Studio Universal Latin America (1080p)
 http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8
-#EXTINF:-1 tvg-id="TCMLatinAmerica.us@Chile" tvg-name="CINE | TCM " tvg-logo="https://logos.xbots.com.mx/3936.png" group-title="CHILE",TCM Latin America Chile (1080p)
-https://streaming.onnethn.com/TCM_HD/playlist.m3u8  
-#EXTINF:-1 tvg-id="TCMLatinAmerica.us@Panregional" tvg-name="TCM HD" tvg-logo="http://ltv.ddns.net:8080/images/1d5b5e61-27e7-41d7-972d-97cd8f79da92.jpg" group-title="LATINO",TCM Latin America (1080p)
+#EXTINF:-1 tvg-id="TCMLatinAmerica.us@Chile" tvg-name="CINE | TCM " tvg-logo="https://logos.xbots.com.mx/3936.png" group-title="LATINO",TCM Latin America (1080p)
 http://190.121.140.222:8081/TCM/index.m3u8
 #EXTINF:-1 tvg-id="CanalTDC.ar@SD" tvg-name="TDC TV Santa Fe" tvg-logo="https://i.imgur.com/nPG38B2.png" group-title="Argentina",Canal TDC
 https://tdcserver.com:19360/tdconlione-2/tdconlione-2.m3u8?PlaylistM3UCL
@@ -409,10 +407,6 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/198741.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/469057.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | EUROPA EUROPA" tvg-logo="https://ewsat.com/img/EUROPA_EUROPA.png" group-title="CINE PREMIUM",CINE | EUROPA EUROPA
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/473708.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | ENT COMEDY" tvg-logo="https://www.40mediagroup.com/channels/sm/ent-comedy.webp" group-title="CINE PREMIUM",CINE | ENT COMEDY
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/680811.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | ENT EXTREME" tvg-logo="https://www.40mediagroup.com/channels/sm/ent-extreme.webp" group-title="CINE PREMIUM",CINE | ENT EXTREME
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/680814.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | ENT MOVIES" tvg-logo="https://www.40mediagroup.com/channels/ent-movies.webp" group-title="CINE PREMIUM",CINE | ENT MOVIES
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/680801.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="CINE | ENT CHANNEL" tvg-logo="https://static.elektamedia.com/ch/entch.png" group-title="CINE PREMIUM",CINE | ENT CHANNEL
@@ -447,8 +441,6 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/108055.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/177328.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="USA | USA NETWORK" tvg-logo="http://apkip.tv/logos/USA/USANetwork.us.png" group-title="USA  ⭐️PREMIUM⭐️",USA | USA NETWORK
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/481992.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="telefe.ar" tvg-name="AR | TELEFÉ HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ac/Telefe.png" group-title="ARGENTINA",AR | TELEFÉ HD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/12933.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="claro.sports.co" tvg-name="DEP | CLARO SPORTS HD" tvg-logo="https://static.epg.best/co/ClaroSports.co.png" group-title="DEPORTES",DEP | CLARO SPORTS HD
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/164262.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="aztecamundo.mx" tvg-name="MX | AZ MUNDO" tvg-logo="https://cdn.storage.foromedios.com/gallery/category_2/large.gallery_1163_2_32434.png.09476cd90d78c2f0ab3a71f63cac5cf6.png" group-title="MÉXICO",MX | AZ MUNDO
@@ -469,8 +461,6 @@ http://livetv-plus.com:8880/live/CR70706134/CPTJD/501860.ts
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/102641.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Scary Movie 2" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/r4qTydYjntbb5TfZKV229NpSaCt.jpg" group-title="COMEDIA DUAL AUDIO",Scary Movie 2
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/233358.mkv
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Blade Runner 2049" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cOt8SQwrxpoTv9Bc3kyce3etkZX.jpg" group-title="FICCIÓN DUAL AUDIO",Blade Runner 2049
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/224901.mp4
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Stargate: Puerta a las estrellas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3mKvXGYCjoSv3FJN85iislnlD1d.jpg" group-title="FICCIÓN",Stargate: Puerta a las estrellas
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/14311.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Frozen 2" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jnFCk7qGGWop2DgfnJXeKLZFuBq.jpg" group-title="ANIMACIÓN DUAL AUDIO",Frozen 2
@@ -617,8 +607,6 @@ http://livetv-plus.com:8880/movie/CR70706134/CPTJD/94931.mkv
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/544952.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Mortal Kombat Legends: La venganza de Scorpion" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sqBl12v4AXVoc5PmeGnd8oZ7HHY.jpg" group-title="ANIMACIÓN DUAL AUDIO",Mortal Kombat Legends: La venganza de Scorpion
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/227145.mp4
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Alita: Ángel de combate" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gn2OqceeLGLrPy5Abz2dceB0po8.jpg" group-title="FICCIÓN DUAL AUDIO",Alita: Ángel de combate
-http://livetv-plus.com:8880/movie/CR70706134/CPTJD/224692.mp4
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Superman vs. La Élite" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8uAe1Zb8kMQOaRnCmXaoaAyGwNN.jpg" group-title="DC UNIVERSE",Superman vs. La Élite
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/132117.mp4
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Superman viaja al sol" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/30GAgK0SvrRoopHlEcrchXqD0hf.jpg" group-title="DC UNIVERSE",Superman viaja al sol
@@ -721,8 +709,6 @@ http://go.iptvhn.net:25461/5213/52132021/2733
 http://go.iptvhn.net:25461/5213/52132021/2735
 #EXTINF:-1 tvg-id="" tvg-name="GOLDEN PREMIER 2 4K" tvg-logo="https://claroperupoc.vtexassets.com/arquivos/golden-premier-2hd-v2.png" group-title="+ CANALES HD",GOLDEN PREMIER 2 4K
 http://go.iptvhn.net:25461/5213/52132021/3362
-#EXTINF:-1 tvg-id="" tvg-name="DIREC TV 4k" tvg-logo="https://1.bp.blogspot.com/-JY2BGd_8ikw/X6yAFyIzoYI/AAAAAAAAAIQ/avoT814P-lkSvX9AKpRgmBbigknojKBQgCLcBGAsYHQ/w480/directv%2Bsport.png" group-title="DEPORTES HD",DIREC TV 4k
-http://go.iptvhn.net:25461/5213/52132021/3431
 #EXTINF:-1 tvg-id="" tvg-name="TV AZTECA HONDURAS " tvg-logo="https://yt3.googleusercontent.com/rfH4xcB5QR-0TSH3ruvBvCzHYC4CW8O1qzJMqjKtdkyG4qQYjhZjtJUW-7et_fv2mqO47YTr=s900-c-k-c0x00ffffff-no-rj" group-title="NACIONALES",TV AZTECA HONDURAS 
 http://go.iptvhn.net:25461/5213/52132021/3432
 #EXTINF:-1 tvg-id="" tvg-name="DEPORTES TVC" tvg-logo="data:image/jpeg;base64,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" group-title="NACIONALES",DEPORTES TVC
@@ -795,8 +781,6 @@ http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/191427.mkv
 http://ltv.ddns.net:8080/series/DEMO6444/DEMO64443/191428.mkvmkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="EN | WARNER TV SUR" tvg-logo="http://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/526px-Warner2018LA.png" group-title="ENTRETENIMIENTO",EN | WARNER TV SUR
 http://livetv-plus.com:8880/live/CR70706134/CPTJD/439740.ts
-#EXTINF:-1 xm-ott="{ID}" tvg-id="hgtv.us" tvg-name="USA | HGTV UHD" tvg-logo="http://apkip.tv/logos/USA/HGTV.us.png" group-title="USA  ⭐️PREMIUM⭐️",USA | HGTV UHD
-http://livetv-plus.com:8880/live/CR70706134/CPTJD/481898.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El reino del planeta de los simios" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kkFn3KM47Qq4Wjhd8GuFfe3LX27.jpg" group-title="ESTRENOS 2024",El reino del planeta de los simios
 http://livetv-plus.com:8880/movie/CR70706134/CPTJD/543233.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El Pingüino S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mW2qLgX1Z336obi5rWKQFaKw98n.jpg" group-title="ZONA HBO MAX",El Pingüino S01 E01
@@ -1913,9 +1897,273 @@ http://livetv-plus.com:8880/series/CR70706134/CPTJD/123323.mkv
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/123324.mkv
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Viajeros S03 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgIRsrkSRFIA00RvSqhSUhePbAf.jpg" group-title="ZONA NETFLIX",Viajeros S03 E08
 http://livetv-plus.com:8880/series/CR70706134/CPTJD/123325.mkv
+#EXTINF:-1 tvg-id="" tvg-name="MX | FOX ONE 1 HD" tvg-logo="https://i.postimg.cc/rmVymFH4/file-00000000b11072099f369b5111f56d63.png" group-title="⚽ FOX ONE (SOLO EVENTOS)",MX | FOX ONE 1 HD
+http://ltv.ddns.net:8080/DEMO6444/DEMO64443/282622
+#EXTINF:-1 tvg-id="" tvg-name="MLS 1" tvg-logo="https://logos-world.net/wp-content/uploads/2022/01/Major-League-Soccer-Symbol.png" group-title="⚽  EVENTOS MLS",MLS 1
+http://ltv.ddns.net:8080/DEMO6444/DEMO64443/141418
 #EXTINF:-1 tvg-id="" tvg-name="Jurassic world: Renace" tvg-logo="https://i.pinimg.com/736x/73/58/03/735803f35b98b043ff0e0c64d1f24ca0.jpg" group-title="AVENTURA ",Jurassic world: Renace
 http://go.iptvhn.net:25461/movie/5213/52132021/3242.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Enola Holmes  2020" tvg-logo="https://images.squarespace-cdn.com/content/v1/51b3dc8ee4b051b96ceb10de/1597865304955-6I27DKHEQO018S6E2Y7X/ke17ZwdGBToddI8pDm48kCXTVg0ByO0p77g6bpZL7-t7gQa3H78H3Y0txjaiv_0fDoOvxcdMmMKkDsyUqMSsMWxHk725yiiHCCLfrh8O1z5QHyNOqBUUEtDDsRWrJLTmT2Rk9u7KA3hFIM978bk877VmOHOCSpdsNlW7GlpXIXYQVtHu55YcHOEzPLgr3oRG/new-poster-for-millie-bobby-browns-sherlock-holmes-inspired-film-enola-holmes3" group-title="AVENTURA ",Enola Holmes  2020
 http://go.iptvhn.net:25461/movie/5213/52132021/427.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Frozen  2  2019" tvg-logo="https://i.pinimg.com/originals/be/6d/f2/be6df2fc26429c9740756bad0b57e172.jpg" group-title="INFANTIL",Frozen  2  2019
 http://go.iptvhn.net:25461/movie/5213/52132021/690.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S01 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650515.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S01 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650516.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S01 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650517.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S01 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650518.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S01 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650519.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S01 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650520.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S01 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650521.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S01 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650522.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S01 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650523.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S01 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650524.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S01 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S01 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650525.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S02 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S02 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650529.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S02 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S02 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650530.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S02 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S02 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650531.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S02 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S02 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650532.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S02 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S02 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650533.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S02 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S02 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650534.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S02 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S02 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650535.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S03 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S03 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650539.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S03 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S03 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650540.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S03 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S03 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650541.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S03 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S03 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650542.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S03 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S03 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650543.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S03 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S03 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650544.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S03 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S03 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650545.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S04 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S04 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650546.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S04 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S04 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650547.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S04 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S04 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650548.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S04 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S04 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650549.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S04 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S04 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650550.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S04 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S04 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650551.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="El encargado (2022) S04 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg" group-title="ZONA DISNEY+",El encargado (2022) S04 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650552.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Leyendas de Marvel Studios S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/apFUonh1wVE3LWxbAjJC2zJqZOC.jpg" group-title="ZONA DISNEY+",Leyendas de Marvel Studios S01 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/302858.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Leyendas de Marvel Studios S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/apFUonh1wVE3LWxbAjJC2zJqZOC.jpg" group-title="ZONA DISNEY+",Leyendas de Marvel Studios S01 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/302859.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Leyendas de Marvel Studios S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/apFUonh1wVE3LWxbAjJC2zJqZOC.jpg" group-title="ZONA DISNEY+",Leyendas de Marvel Studios S01 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/273293.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Leyendas de Marvel Studios S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/apFUonh1wVE3LWxbAjJC2zJqZOC.jpg" group-title="ZONA DISNEY+",Leyendas de Marvel Studios S01 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/273294.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Leyendas de Marvel Studios S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/apFUonh1wVE3LWxbAjJC2zJqZOC.jpg" group-title="ZONA DISNEY+",Leyendas de Marvel Studios S01 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/273295.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Leyendas de Marvel Studios S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/apFUonh1wVE3LWxbAjJC2zJqZOC.jpg" group-title="ZONA DISNEY+",Leyendas de Marvel Studios S01 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/273296.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Leyendas de Marvel Studios S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/apFUonh1wVE3LWxbAjJC2zJqZOC.jpg" group-title="ZONA DISNEY+",Leyendas de Marvel Studios S01 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/273297.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Leyendas de Marvel Studios S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/apFUonh1wVE3LWxbAjJC2zJqZOC.jpg" group-title="ZONA DISNEY+",Leyendas de Marvel Studios S01 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/273298.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Leyendas de Marvel Studios S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/apFUonh1wVE3LWxbAjJC2zJqZOC.jpg" group-title="ZONA DISNEY+",Leyendas de Marvel Studios S01 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/273300.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Leyendas de Marvel Studios S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/apFUonh1wVE3LWxbAjJC2zJqZOC.jpg" group-title="ZONA DISNEY+",Leyendas de Marvel Studios S01 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/273301.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Leyendas de Marvel Studios S01 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/apFUonh1wVE3LWxbAjJC2zJqZOC.jpg" group-title="ZONA DISNEY+",Leyendas de Marvel Studios S01 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/273302.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Leyendas de Marvel Studios S01 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/apFUonh1wVE3LWxbAjJC2zJqZOC.jpg" group-title="ZONA DISNEY+",Leyendas de Marvel Studios S01 E12
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/273303.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Leyendas de Marvel Studios S01 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/apFUonh1wVE3LWxbAjJC2zJqZOC.jpg" group-title="ZONA DISNEY+",Leyendas de Marvel Studios S01 E13
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/273304.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Leyendas de Marvel Studios S01 E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/apFUonh1wVE3LWxbAjJC2zJqZOC.jpg" group-title="ZONA DISNEY+",Leyendas de Marvel Studios S01 E14
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/273305.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Leyendas de Marvel Studios S01 E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/apFUonh1wVE3LWxbAjJC2zJqZOC.jpg" group-title="ZONA DISNEY+",Leyendas de Marvel Studios S01 E15
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/273306.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Leyendas de Marvel Studios S01 E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/apFUonh1wVE3LWxbAjJC2zJqZOC.jpg" group-title="ZONA DISNEY+",Leyendas de Marvel Studios S01 E16
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/273307.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Leyendas de Marvel Studios S01 E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/apFUonh1wVE3LWxbAjJC2zJqZOC.jpg" group-title="ZONA DISNEY+",Leyendas de Marvel Studios S01 E17
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/287601.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Leyendas de Marvel Studios S01 E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/apFUonh1wVE3LWxbAjJC2zJqZOC.jpg" group-title="ZONA DISNEY+",Leyendas de Marvel Studios S01 E18
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/287602.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Leyendas de Marvel Studios S01 E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/apFUonh1wVE3LWxbAjJC2zJqZOC.jpg" group-title="ZONA DISNEY+",Leyendas de Marvel Studios S01 E19
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/287603.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Leyendas de Marvel Studios S01 E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/apFUonh1wVE3LWxbAjJC2zJqZOC.jpg" group-title="ZONA DISNEY+",Leyendas de Marvel Studios S01 E20
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/390595.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Leyendas de Marvel Studios S01 E21" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/apFUonh1wVE3LWxbAjJC2zJqZOC.jpg" group-title="ZONA DISNEY+",Leyendas de Marvel Studios S01 E21
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/390596.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Leyendas de Marvel Studios S01 E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/apFUonh1wVE3LWxbAjJC2zJqZOC.jpg" group-title="ZONA DISNEY+",Leyendas de Marvel Studios S01 E22
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/390597.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Leyendas de Marvel Studios S01 E23" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/apFUonh1wVE3LWxbAjJC2zJqZOC.jpg" group-title="ZONA DISNEY+",Leyendas de Marvel Studios S01 E23
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/390598.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Leyendas de Marvel Studios S01 E24" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/apFUonh1wVE3LWxbAjJC2zJqZOC.jpg" group-title="ZONA DISNEY+",Leyendas de Marvel Studios S01 E24
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/390599.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvel Studios: Unidos S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/u4qEqKw6ESuMDV5kko6lTVkJlJo.jpg" group-title="ZONA DISNEY+",Marvel Studios: Unidos S01 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/232055.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvel Studios: Unidos S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/u4qEqKw6ESuMDV5kko6lTVkJlJo.jpg" group-title="ZONA DISNEY+",Marvel Studios: Unidos S01 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/232056.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvel Studios: Unidos S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/u4qEqKw6ESuMDV5kko6lTVkJlJo.jpg" group-title="ZONA DISNEY+",Marvel Studios: Unidos S01 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/232057.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvel Studios: Unidos S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/u4qEqKw6ESuMDV5kko6lTVkJlJo.jpg" group-title="ZONA DISNEY+",Marvel Studios: Unidos S01 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/232058.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvel Studios: Unidos S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/u4qEqKw6ESuMDV5kko6lTVkJlJo.jpg" group-title="ZONA DISNEY+",Marvel Studios: Unidos S01 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/232059.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvel Studios: Unidos S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/u4qEqKw6ESuMDV5kko6lTVkJlJo.jpg" group-title="ZONA DISNEY+",Marvel Studios: Unidos S01 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/612821.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvel Studios: Unidos S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/u4qEqKw6ESuMDV5kko6lTVkJlJo.jpg" group-title="ZONA DISNEY+",Marvel Studios: Unidos S01 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/612822.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvel Studios: Unidos S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/u4qEqKw6ESuMDV5kko6lTVkJlJo.jpg" group-title="ZONA DISNEY+",Marvel Studios: Unidos S01 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/242056.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvel Studios: Unidos S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/u4qEqKw6ESuMDV5kko6lTVkJlJo.jpg" group-title="ZONA DISNEY+",Marvel Studios: Unidos S01 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/395937.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Marvel Studios: Unidos S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/u4qEqKw6ESuMDV5kko6lTVkJlJo.jpg" group-title="ZONA DISNEY+",Marvel Studios: Unidos S01 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/395938.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S01 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663819.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S01 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663820.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S01 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663821.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S01 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663822.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S01 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663823.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S01 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663824.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S01 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663825.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S01 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663826.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S01 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663827.mkv
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S01 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663828.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S02 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S02 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663829.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S02 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S02 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663830.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S02 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S02 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663831.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S02 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S02 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663832.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S02 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S02 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663833.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S02 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S02 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663834.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S02 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S02 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663835.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S02 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S02 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663836.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S02 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S02 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663837.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S02 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S02 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663838.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S02 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S02 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663840.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S02 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S02 E12
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663841.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S03 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S03 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663886.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S03 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S03 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663887.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S03 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S03 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663888.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S03 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S03 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663889.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S03 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S03 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663890.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S03 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S03 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663891.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S03 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S03 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663892.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S03 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S03 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663893.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S03 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S03 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663894.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S03 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S03 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663895.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S03 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S03 E11
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663896.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S03 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S03 E12
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/663897.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S04 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S04 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/664281.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S04 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S04 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/664949.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S04 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S04 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/666023.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S04 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S04 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/666930.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S04 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S04 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/668336.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S04 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S04 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/668842.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S04 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S04 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/670077.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S04 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S04 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/671525.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S04 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S04 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/672365.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Ted Lasso (2020) S04 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6YUzArR2TElmGMj1HmnnfVlgunL.jpg" group-title="ZONA APPLE TV+",Ted Lasso (2020) S04 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/673873.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Monarch: Legado de monstruos (2023) S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/66Ofbs8H1ZiYVjxaG6OWIev4xrR.jpg" group-title="ZONA APPLE TV+",Monarch: Legado de monstruos (2023) S01 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/638300.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Monarch: Legado de monstruos (2023) S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/66Ofbs8H1ZiYVjxaG6OWIev4xrR.jpg" group-title="ZONA APPLE TV+",Monarch: Legado de monstruos (2023) S01 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/638301.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Monarch: Legado de monstruos (2023) S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/66Ofbs8H1ZiYVjxaG6OWIev4xrR.jpg" group-title="ZONA APPLE TV+",Monarch: Legado de monstruos (2023) S01 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/638302.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Monarch: Legado de monstruos (2023) S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/66Ofbs8H1ZiYVjxaG6OWIev4xrR.jpg" group-title="ZONA APPLE TV+",Monarch: Legado de monstruos (2023) S01 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/638303.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Monarch: Legado de monstruos (2023) S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/66Ofbs8H1ZiYVjxaG6OWIev4xrR.jpg" group-title="ZONA APPLE TV+",Monarch: Legado de monstruos (2023) S01 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/638304.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Monarch: Legado de monstruos (2023) S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/66Ofbs8H1ZiYVjxaG6OWIev4xrR.jpg" group-title="ZONA APPLE TV+",Monarch: Legado de monstruos (2023) S01 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/638305.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Monarch: Legado de monstruos (2023) S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/66Ofbs8H1ZiYVjxaG6OWIev4xrR.jpg" group-title="ZONA APPLE TV+",Monarch: Legado de monstruos (2023) S01 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/638306.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Monarch: Legado de monstruos (2023) S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/66Ofbs8H1ZiYVjxaG6OWIev4xrR.jpg" group-title="ZONA APPLE TV+",Monarch: Legado de monstruos (2023) S01 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/638307.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Monarch: Legado de monstruos (2023) S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/66Ofbs8H1ZiYVjxaG6OWIev4xrR.jpg" group-title="ZONA APPLE TV+",Monarch: Legado de monstruos (2023) S01 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/638308.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Monarch: Legado de monstruos (2023) S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/66Ofbs8H1ZiYVjxaG6OWIev4xrR.jpg" group-title="ZONA APPLE TV+",Monarch: Legado de monstruos (2023) S01 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/638309.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Monarch: Legado de monstruos (2023) S02 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/66Ofbs8H1ZiYVjxaG6OWIev4xrR.jpg" group-title="ZONA APPLE TV+",Monarch: Legado de monstruos (2023) S02 E01
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/638310.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Monarch: Legado de monstruos (2023) S02 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/66Ofbs8H1ZiYVjxaG6OWIev4xrR.jpg" group-title="ZONA APPLE TV+",Monarch: Legado de monstruos (2023) S02 E02
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/638822.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Monarch: Legado de monstruos (2023) S02 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/66Ofbs8H1ZiYVjxaG6OWIev4xrR.jpg" group-title="ZONA APPLE TV+",Monarch: Legado de monstruos (2023) S02 E03
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/639894.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Monarch: Legado de monstruos (2023) S02 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/66Ofbs8H1ZiYVjxaG6OWIev4xrR.jpg" group-title="ZONA APPLE TV+",Monarch: Legado de monstruos (2023) S02 E04
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/641454.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Monarch: Legado de monstruos (2023) S02 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/66Ofbs8H1ZiYVjxaG6OWIev4xrR.jpg" group-title="ZONA APPLE TV+",Monarch: Legado de monstruos (2023) S02 E05
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/642778.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Monarch: Legado de monstruos (2023) S02 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/66Ofbs8H1ZiYVjxaG6OWIev4xrR.jpg" group-title="ZONA APPLE TV+",Monarch: Legado de monstruos (2023) S02 E06
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/644330.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Monarch: Legado de monstruos (2023) S02 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/66Ofbs8H1ZiYVjxaG6OWIev4xrR.jpg" group-title="ZONA APPLE TV+",Monarch: Legado de monstruos (2023) S02 E07
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/645612.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Monarch: Legado de monstruos (2023) S02 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/66Ofbs8H1ZiYVjxaG6OWIev4xrR.jpg" group-title="ZONA APPLE TV+",Monarch: Legado de monstruos (2023) S02 E08
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/647400.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Monarch: Legado de monstruos (2023) S02 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/66Ofbs8H1ZiYVjxaG6OWIev4xrR.jpg" group-title="ZONA APPLE TV+",Monarch: Legado de monstruos (2023) S02 E09
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/648590.mp4
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Monarch: Legado de monstruos (2023) S02 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/66Ofbs8H1ZiYVjxaG6OWIev4xrR.jpg" group-title="ZONA APPLE TV+",Monarch: Legado de monstruos (2023) S02 E10
+http://livetv-plus.com:8880/series/CR70706134/CPTJD/650476.mp4
